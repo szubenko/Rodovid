@@ -423,6 +423,14 @@
       "portraitId": "media-i183-owner-avatar"
     },
     {
+      "id": "person-media-i41",
+      "personId": "I41",
+      "photoIds": [
+        "media-wedding-zemlianska-kravchyk-1946"
+      ],
+      "portraitId": "media-i41-illia-avatar"
+    },
+    {
       "id": "person-media-i43",
       "personId": "I43",
       "photoIds": [
@@ -450,6 +458,13 @@
         "media-i105-kateryna-photo-2"
       ],
       "portraitId": "media-i105-kateryna-photo-1"
+    },
+    {
+      "id": "person-media-i179",
+      "personId": "I179",
+      "photoIds": [
+        "media-wedding-zemlianska-kravchyk-1946"
+      ]
     },
     {
       "id": "person-media-i47",
@@ -8264,21 +8279,41 @@
       ]
     },
     {
-      "id": "media-wedding-zemlianska-kravchyk-1946",
-      "path": "assets/photos/весілля-землянської-кравчика-1946-виправлене.png",
-      "sha256": "bcc2af226441c4c94b159bcc4751cebb81884b2db58246330bb6cf5adef2542b",
-      "dimensions": {
-        "width": 1086,
-        "height": 1448
-      },
+      "id": "media-i41-illia-avatar",
+      "path": "assets/photos/чабан-ілля-i41-аватар.png",
+      "sha256": "82048575fb147f76b594a5798e2b0638afe386f5d469d315e95992d879f70e3f",
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/весілля-землянської-кравчика-1946-виправлене.png",
+        "path": "assets/photos/чабан-ілля-i41-аватар.png",
         "mimeType": "image/png"
       },
-      "title": "Весілля Антоніни Івановни Землянської та Володимира Кравчика, 1946 рік",
-      "description": "Весілля Антоніни Івановни Землянської та Володимира Кравчика\nІлля Степанович Чабан (бітько ц. Касі дідусь Наталі Іванівни Чабан)\nсвати - батьки нареченого\nцеця Кася з чоловіком Іваном\n1946 рік",
+      "title": "Ілля Степанович Чабан — аватар",
+      "description": "Портрет надано власником 24.11.2026.",
       "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/чабан-ілля-степанович-i41/чабан-ілля-аватар-наданий-власником.png",
+          "entryId": "owner-i41-avatar-2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "media-wedding-zemlianska-kravchyk-1946",
+      "path": "assets/photos/stara-sil-unidentified-7ed9b076be11fa5d830a.jpg",
+      "sha256": "7ed9b076be11fa5d830a3304ccb9f31f145e8c6fb60899ae5f18fd2dafb0caf5",
+      "mimeType": "image/jpeg",
+      "thumbnail": {
+        "path": "assets/photos/stara-sil-unidentified-7ed9b076be11fa5d830a.jpg",
+        "mimeType": "image/jpeg"
+      },
+      "title": "Весілля Антоніни Івановни Землянської та Володимира Кравчика, 1946 рік",
+      "description": "Весілля Антоніни Івановни Землянської та Володимира Кравчика\nІлля Степанович Чабан (бітько ц. Касі дідусь Наталі Іванівни Чабан)\nсвати - батьки нареченого\nцеця Кася з чоловіком Іваном\nНаречена — Катерина Іллівна Чабан, її чоловік — Іван Землянський\n1946 рік",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/WorkFoto/Скановані фото Chabani/FILTERED/unic/rest2/img006C1 (2) .jpg",
+          "entryId": "media-unidentified-stara-sil-7ed9b076be11fa5d830a"
+        },
         {
           "kind": "supplement",
           "file": "E:/RodovidZubenko/People/чабан-катерина-іллівна/весілля-землянської-кравчика-1946-виправлене-фото.png",
@@ -10530,36 +10565,6 @@
           "kind": "supplement",
           "file": "C:/WorkFoto/Скановані фото Chabani/FILTERED/unic/rest2/img006C1 (1) .jpg",
           "entryId": "media-unidentified-stara-sil-6194fbd4166fd8904e62"
-        }
-      ]
-    },
-    {
-      "id": "media-unidentified-stara-sil-7ed9b076be11fa5d830a",
-      "path": "assets/photos/stara-sil-unidentified-7ed9b076be11fa5d830a.jpg",
-      "sha256": "7ed9b076be11fa5d830a3304ccb9f31f145e8c6fb60899ae5f18fd2dafb0caf5",
-      "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "C:/WorkFoto/Скановані фото Chabani/FILTERED/unic/rest2/img006C1 (2) .jpg",
-          "entryId": "media-unidentified-stara-sil-7ed9b076be11fa5d830a"
-        }
-      ]
-    },
-    {
-      "id": "media-unidentified-stara-sil-60b8f40df0a976cc8ec6",
-      "path": "assets/photos/stara-sil-unidentified-60b8f40df0a976cc8ec6.jpg",
-      "sha256": "60b8f40df0a976cc8ec62bfa0e00e0ce2ec8bbe5ec80377a3193228368b4cab1",
-      "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "C:/WorkFoto/Скановані фото Chabani/FILTERED/unic/rest2/img006C1 (3) .jpg",
-          "entryId": "media-unidentified-stara-sil-60b8f40df0a976cc8ec6"
         }
       ]
     },

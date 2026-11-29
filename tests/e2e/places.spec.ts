@@ -37,6 +37,25 @@ test('область без точної точки показується на 
   await expect(choice).not.toContainText('Точне розташування не вказано')
 })
 
+for (const [personId, name, regionIndex] of [
+  ['I259', 'Львівська область', 11],
+  ['I273', 'Івано-Франківська область', 12],
+] as const) {
+  test(`${name} виділяється повним контуром`, async ({ page }) => {
+    await page.goto(`/person/${personId}`)
+    const places = page.locator('#places')
+    await places.scrollIntoViewIfNeeded()
+    const choice = places.getByLabel('Список місць').getByRole('button', { name })
+    const area = places.locator('.rodovid-place-area')
+    await expect(area).toBeVisible()
+    await expect(area).toHaveAttribute('d', (await places.locator('.rodovid-place-region').nth(regionIndex).getAttribute('d'))!)
+    await choice.click()
+    await expect(choice).toHaveAttribute('aria-pressed', 'true')
+    await expect(area).toHaveAttribute('fill-opacity', '0.32')
+    await expect(choice).not.toContainText('Точне розташування не вказано')
+  })
+}
+
 test('місця народження дітей видно на карті батька', async ({ page }) => {
   await page.goto('/person/I183')
   const places = page.locator('#places')

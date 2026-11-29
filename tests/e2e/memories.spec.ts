@@ -17,5 +17,5 @@ test('prepared memories are formatted, inert and scoped to their people', async 
   expect(await page.locator('html').evaluate(el => el.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width)
   await memories.screenshot({ path: info.outputPath('memory.png') })
   await page.goto('/person/I2')
-  await expect(memories).toContainText('Підготовлених спогадів поки немає.')
+  await expect(memories).toHaveCount(0)
 })

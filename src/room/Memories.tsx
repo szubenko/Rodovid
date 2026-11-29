@@ -8,11 +8,11 @@ const MemoryText = lazy(() => import('./MemoryText'))
 export function Memories({ personId, headingExtra }: { personId: string; headingExtra?: ReactNode }) {
   const family = useFamily()
   const memories = family.memories.filter(memory => memory.personIds.includes(personId))
+  if (memories.length === 0) return null
   const displayedPortraitPaths = new Set<string>()
   return <section className={`${styles.paper} ${styles.memorySection}`} id="memories" aria-label="Спогади">
     <h2 className={headingExtra ? styles.memoryHeadingWithPerson : undefined}>{headingExtra ?? 'Спогади'}</h2>
-    {memories.length === 0 ? <p className={styles.empty}>Підготовлених спогадів поки немає.</p> : <>
-      {memories.map(memory => {
+    {memories.map(memory => {
         const portraitPersonIds = memory.id === 'biography-i103-chaban-yaroslav-ivanovych' ? [] : memory.personIds
         const imageIds = [...portraitPersonIds.flatMap(id => {
           const portraitId = family.people.find(person => person.id === id)?.portraitId
@@ -33,6 +33,5 @@ export function Memories({ personId, headingExtra }: { personId: string; heading
           </a>)}
         <Suspense fallback={<p>Відкриваємо спогад…</p>}><MemoryText markdown={withoutRepeatedMemoryName(memory.markdown, [personFullName(family, personId), personName(family, personId), ...(memory.personIds.length === 1 && /^біографія:\s*/iu.test(memory.title) ? [memory.title.replace(/^біографія:\s*/iu, '')] : [])], memory.personIds.length === 1)} /></Suspense>
       </article>})}
-    </>}
   </section>
 }

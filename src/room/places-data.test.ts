@@ -78,6 +78,20 @@ it('shows the governorate as an area for I78 without turning corrected places in
   expect(areaBoundary(corrected!)).toBeUndefined()
 })
 
+it('uses regional boundaries for records naming only Lviv or Ivano-Frankivsk oblast', () => {
+  const family = familyDataSchema.parse(actualFamily)
+  for (const [personId, name, boundary] of [
+    ['I259', 'Львівська область', 'lviv'],
+    ['I273', 'Івано-Франківська область', 'ivano-frankivsk'],
+  ]) {
+    const place = personPlaces(family, personId!).find(entry => entry.place.originalName === name)?.place
+    expect(place).toBeDefined()
+    expect(place!.coordinates).toBeUndefined()
+    expect(areaBoundary(place!)).toBe(boundary)
+    expect(areaBoundary({ ...place!, coordinates: { latitude: 1, longitude: 1 } })).toBeUndefined()
+  }
+})
+
 it('keeps uncertainty, ranges and missing years instead of inventing an exact year', () => {
   const date = { kind: 'point' as const, raw: 'ABT 1918', calendar: 'gregorian', qualifier: 'about' as const, value: { precision: 'day' as const, year: 1918, month: 10, day: 7 } }
   expect(formatPlaceYear(date)).toBe('близько 1918')

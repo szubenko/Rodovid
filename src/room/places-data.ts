@@ -5,9 +5,11 @@ import { biographyTimeline } from '../graph/person-tooltip-data'
 import { personName } from '../data/person-name'
 
 export type PlaceEvents = { place: Place; events: { event: FamilyEvent; primary: boolean; label?: string }[] }
-export function areaBoundary(place: Place): 'chelyabinsk' | 'kharkiv-governorate' | undefined {
+export function areaBoundary(place: Place): 'chelyabinsk' | 'kharkiv-governorate' | 'lviv' | 'ivano-frankivsk' | undefined {
   if (place.originalName === 'Челябинская область, Росія, Радянський Союз') return 'chelyabinsk'
   if (!place.coordinates && place.displayName === 'Харківська губернія, Російська імперія') return 'kharkiv-governorate'
+  if (!place.coordinates && place.originalName === 'Львівська область') return 'lviv'
+  if (!place.coordinates && place.originalName === 'Івано-Франківська область') return 'ivano-frankivsk'
 }
 export function hasAreaBoundary(place: Place): boolean { return areaBoundary(place) !== undefined }
 export function personPlaces(family: FamilyData, personId: string): PlaceEvents[] {

@@ -27,7 +27,7 @@ export default function PlacesMap({ entries, selectedPlaceId, onSelect }: {
       style: { className: 'rodovid-place-region', color: '#cbcdbb', weight: 0.8, fillColor: '#f6f4e9', fillOpacity: 1, opacity: 1 },
     })
     const bounds = outline.getBounds()
-    const outsideUkraine = entries.some(({ place }) => hasAreaBoundary(place) || (place.coordinates && !bounds.contains([place.coordinates.latitude, place.coordinates.longitude])))
+    const outsideUkraine = entries.some(({ place }) => ['chelyabinsk', 'kharkiv-governorate'].includes(areaBoundary(place) ?? '') || (place.coordinates && !bounds.contains([place.coordinates.latitude, place.coordinates.longitude])))
     if (outsideUkraine) L.geoJSON(easternContext as GeoJsonObject, {
       interactive: false,
       style: { className: 'rodovid-place-country', color: '#cbcdbb', weight: 0.8, fillColor: '#f6f4e9', fillOpacity: 1, opacity: 1 },
@@ -35,7 +35,13 @@ export default function PlacesMap({ entries, selectedPlaceId, onSelect }: {
     outline.addTo(map)
     for (const { place } of entries) if (place.coordinates) bounds.extend([place.coordinates.latitude, place.coordinates.longitude])
     for (const { place } of entries) if (hasAreaBoundary(place)) {
-      const area = L.geoJSON((areaBoundary(place) === 'kharkiv-governorate' ? kharkivGovernorate : chelyabinsk) as GeoJsonObject, {
+      const boundary = areaBoundary(place)
+      const regionCode = boundary === 'lviv' ? 'UA-46' : boundary === 'ivano-frankivsk' ? 'UA-26' : undefined
+      const geometry = regionCode ? ukraineRegions.features.find(feature => feature.properties.shapeISO === regionCode)
+        : boundary === 'kharkiv-governorate' ? kharkivGovernorate
+          : boundary === 'chelyabinsk' ? chelyabinsk : undefined
+      if (!geometry) continue
+      const area = L.geoJSON(geometry as GeoJsonObject, {
         style: { className: 'rodovid-place-area', color: '#b4443c', weight: 2, fillColor: '#b4443c', fillOpacity: 0.2 },
       }).addTo(map)
       area.on('click', () => onSelect(place.id))

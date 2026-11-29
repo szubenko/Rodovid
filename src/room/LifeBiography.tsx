@@ -1,6 +1,8 @@
 import { useId } from 'react'
 import { useFamily } from '../navigation/context'
 import { personOccupationEvents, personStatusEvents, tooltipLifeYears, tooltipPersonTitle } from '../graph/person-tooltip-data'
+import { personCardSkin } from '../graph/person-card-skin'
+import { PersonCardArtwork } from '../graph/SkinnedPersonCard'
 import { eventClaims, orderBiographyClaims } from './biography'
 import { BiographyClaim } from './BiographyClaim'
 import { BiographyEvents } from './BiographyEvents'
@@ -11,6 +13,11 @@ export function LifeBiography({ personId, showHeader = true }: { personId: strin
   const family = useFamily()
   const headingId = useId()
   const person = family.people.find(person => person.id === personId)!
+  const portrait = family.media.find(media => media.id === person.portraitId && media.mimeType.startsWith('image/'))
+  const skin = personCardSkin(family, personId)
+  const artworkId = `biography-artwork-${headingId.replaceAll(':', '')}`
+  const illustration = skin.portrait
+  const radius = illustration?.radius ?? 100
   const externalIds = person.externalIds.filter(({ system }) => !system.endsWith('-UID'))
   const claims = family.claims.filter(claim => claim.target.kind === 'person' && claim.target.id === personId)
   const statuses = personStatusEvents(family, personId)
@@ -25,6 +32,14 @@ export function LifeBiography({ personId, showHeader = true }: { personId: strin
     </header>}
     <div className={styles.biographyBody}>
       <section className={styles.biographySection} aria-label="Відомості">
+        <div className={styles.biographyOverview}>
+        {portrait ? <img className={styles.biographyAvatar} src={`${import.meta.env.BASE_URL}${portrait.thumbnail?.path ?? portrait.path}`} alt="" />
+          : illustration ? <svg className={styles.biographyAvatar} aria-hidden="true" viewBox={`${illustration.x - radius} ${illustration.y - radius} ${radius * 2} ${radius * 2}`} preserveAspectRatio="xMidYMid slice">
+            <defs><PersonCardArtwork id={artworkId} skins={[skin]} /></defs>
+            <use href={`#${artworkId}${illustration.artwork ? `-${illustration.artwork}` : ''}`} />
+          </svg>
+          : <div className={styles.biographyAvatarPlaceholder} aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="17" r="8" /><path d="M9 41c0-9 6-15 15-15s15 6 15 15" /></svg></div>}
+        <div className={styles.biographyOverviewContent}>
         <h3 className={styles.biographySectionTitle}>Відомості</h3>
         <div className={styles.biographyFacts}>{claims.map(claim => <BiographyClaim key={claim.id} claim={claim} />)}</div>
         {statuses.map(event => <div key={event.id} id={`event-${event.id}`} data-event-id={event.id} className={styles.biographyStatus}>
@@ -43,6 +58,8 @@ export function LifeBiography({ personId, showHeader = true }: { personId: strin
             <BiographyRecord event={event} personId={personId} />
           </div>
         })}
+        </div>
+        </div>
       </section>
       <BiographyEvents personId={personId} />
       {import.meta.env.DEV && externalIds.length > 0 && <section className={styles.biographySection} aria-label="Дані вихідного запису">

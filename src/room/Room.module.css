@@ -137,6 +137,13 @@
 }
 .biography .biographySection { padding: 18px 0; border-radius: 0; background: transparent; }
 .biography .biographySection + .biographySection { border-top: 1px solid #e7ebdf; }
+.biography .biographyOverview { display: flex; align-items: flex-start; gap: 18px; }
+.biography .biographyOverviewContent { flex: 1; min-width: 0; }
+.biography .biographyAvatar, .biography .biographyAvatarPlaceholder { flex: 0 0 72px; width: 72px; height: 88px; border: 1px solid #d1ddc7; border-radius: 9px; }
+.biography .biographyAvatar { object-fit: cover; }
+.biography .biographyAvatarPlaceholder { display: grid; place-items: center; background: #edf3e7; color: #91a58b; }
+.biography .biographyAvatarPlaceholder svg { width: 44px; fill: currentColor; }
+@media (max-width: 400px) { .biography .biographyOverview { gap: 12px; } .biography .biographyAvatar, .biography .biographyAvatarPlaceholder { flex-basis: 56px; width: 56px; height: 70px; } }
 .biography .biographySectionTitle { margin: 0 0 12px; color: #426344; font: 650 11px/1.4 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; }
 .biography .biographyFacts { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 24px; }
 .biography .biographyFacts > .biographyFact { flex: 0 0 100%; min-width: 0; }

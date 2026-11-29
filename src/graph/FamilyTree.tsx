@@ -113,7 +113,7 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
   const measureRole = useMemo(() => (text: string) => measure(text, 22) * 13 / 22, [measure])
   const settings = state.current.map
   const allIds = useMemo(() => [...graph.personIds], [graph])
-  const expandedChildren = useMemo(() => settings.expandedChildPersonIds ?? [], [settings.expandedChildPersonIds])
+  const expandedChildren = useMemo(() => settings.expandedChildPersonIds ?? (isiRelatives ? ['I213', 'I214', 'I215', 'I216'] : []), [settings.expandedChildPersonIds, isiRelatives])
   const expandedHalfParents = useMemo(() => settings.expandedHalfSiblingParentIds ?? [], [settings.expandedHalfSiblingParentIds])
   const expandedSiblingIds = useMemo(() => includeRelatives
     ? [...graph.personIds].filter(id => !settings.collapsedSiblingIds?.includes(id))

@@ -1,5 +1,44 @@
 import { expect, test } from '@playwright/test'
 
+test('із центром на Сергієві обидва сини Наталії розташовані під нею', async ({ page }) => {
+  test.setTimeout(120_000)
+  await page.goto('/isi-relatives/I1')
+  const toggle = page.locator('[data-children-person-id="I216"]')
+  const card = (id: string) => page.locator(`[data-person-id="${id}"] rect`).first().evaluate(el => {
+    const { x, y, width, height } = (el as SVGGraphicsElement).getBBox()
+    return { left: x, right: x + width, top: y, bottom: y + height }
+  })
+  const checkRow = async () => {
+    const [mother, andrii, danyl] = await Promise.all([card('I216'), card('I218'), card('I219')])
+    expect(andrii.top).toBeGreaterThan(mother.bottom)
+    expect(danyl.top).toBeCloseTo(andrii.top)
+    expect(Math.min(andrii.right, danyl.right)).toBeLessThan(Math.max(andrii.left, danyl.left))
+    const midpoint = (Math.min(andrii.left, danyl.left) + Math.max(andrii.right, danyl.right)) / 2
+    expect(midpoint).toBeCloseTo((mother.left + mother.right) / 2)
+  }
+  await checkRow()
+  await toggle.press('Enter')
+  await expect(page.locator('[data-person-id="I218"], [data-person-id="I219"]')).toHaveCount(0)
+  await toggle.press('Enter')
+  await checkRow()
+  await page.getByRole('button', { name: 'Компактні картки' }).click()
+  await checkRow()
+})
+
+test('гілки дітей зазначених осіб початково розгорнуті й можуть згортатися', async ({ page }) => {
+  test.setTimeout(120_000)
+  for (const [parent, children] of [['I213', ['I221', 'I222']], ['I215', ['I217']], ['I216', ['I218', 'I219']]] as const) {
+    await page.goto(`/isi-relatives/${parent}`)
+    const toggle = page.locator(`[data-children-person-id="${parent}"]`)
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+    for (const child of children) await expect(page.locator(`[data-person-id="${child}"]`)).toHaveCount(1)
+    await toggle.press('Enter')
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+    await page.reload()
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+  }
+})
+
 test('гілка Наді відкривається поруч із Яковом без розтягування дерева', async ({ page }) => {
   test.setTimeout(120_000)
   await page.goto('/isi-relatives/I1')

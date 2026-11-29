@@ -73,7 +73,10 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       if (together.some(item => overlaps(item, other))) continue
       together.push(other)
     }
-    const independent = [...placedGroups].filter(previous => together.every(current => !overlaps(previous, current)))
+    // Keep a distant branch in place only if its parent stays above the
+    // inserted row. Otherwise its children must move down with their parent.
+    const independent = [...placedGroups].filter(previous =>
+      visualByPerson.get(previous.personId)!.generation < row && together.every(current => !overlaps(previous, current)))
     together.forEach(other => placedGroups.add(other))
     const children = new Set(together.flatMap(other => other.addedPersonIds))
     // A visible spouse accompanies the child when a row is inserted. Without

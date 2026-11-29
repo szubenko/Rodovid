@@ -26,7 +26,7 @@ const view = z.object({
 })
 const snapshot = z.object({
   version: z.literal(1),
-  allBranchDefaultsVersion: z.literal(1).optional(),
+  allBranchDefaultsVersion: z.union([z.literal(1), z.literal(2)]).optional(),
   state: z.object({
     homePersonId: z.string(), initialGenerations: z.number().int().positive(), initialMapZoom: z.number().positive(),
     key: z.string(), current: view, entries: z.record(z.string(), view),
@@ -38,7 +38,7 @@ const snapshot = z.object({
 /** Only IDs and view settings are stored, separately for each browser tab. */
 export function saveViewSession(state: ViewState) {
   try {
-    sessionStorage.setItem(viewSessionKey, JSON.stringify({ version: 1, allBranchDefaultsVersion: 1, state }))
+    sessionStorage.setItem(viewSessionKey, JSON.stringify({ version: 1, allBranchDefaultsVersion: 2, state }))
   } catch { /* Denied storage or a full quota must not interrupt the diagram. */ }
 }
 
@@ -58,6 +58,17 @@ export function restoreViewSession(fallback: ViewState, personIds: ReadonlySet<s
       }
       for (const [key, map] of Object.entries(saved.diagramMaps)) {
         if (key.startsWith('isi-relatives/')) resetBranches(map)
+      }
+    }
+    if (result.data.allBranchDefaultsVersion === 1) {
+      const addDefaults = (map: typeof saved.current.map) => {
+        if (map.expandedChildPersonIds) map.expandedChildPersonIds = [...new Set([...map.expandedChildPersonIds, 'I213', 'I214', 'I215', 'I216'])]
+      }
+      for (const entry of [saved.current, ...Object.values(saved.entries)]) {
+        if (entry.mapScreen === 'isi-relatives') addDefaults(entry.map)
+      }
+      for (const [key, map] of Object.entries(saved.diagramMaps)) {
+        if (key.startsWith('isi-relatives/')) addDefaults(map)
       }
     }
     if (saved.homePersonId !== fallback.homePersonId || saved.initialGenerations !== fallback.initialGenerations

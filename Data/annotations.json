@@ -505,7 +505,12 @@
       "photoIds": [
         "media-kernytskyi-endzevych-stara-ropa-1957",
         "media-kernytskyi-visit-after-katorha-stara-ropa-1957"
-      ],
+      ]
+    },
+    {
+      "id": "person-media-i109",
+      "personId": "I109",
+      "photoIds": [],
       "portraitId": "media-i191-stefaniia-avatar"
     },
     {
@@ -2559,11 +2564,6 @@
       "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
     },
     {
-      "id": "review-place-45aa3012cd41c5c1688b0554",
-      "placeId": "place-45aa3012cd41c5c1688b0554",
-      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
-    },
-    {
       "id": "review-place-295d7d4d4f8d41af50b1eed1",
       "placeId": "place-295d7d4d4f8d41af50b1eed1",
       "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026.",
@@ -2574,6 +2574,381 @@
       "placeId": "place-50f4ef4eb6986f72cc93a97f",
       "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026.",
       "displayName": "Стара Сіль, Україна"
+    },
+    {
+      "id": "review-place-eadc15f02a681755400b811c",
+      "placeId": "place-eadc15f02a681755400b811c",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-3c2f939aabd9161e99580bf3",
+      "placeId": "place-3c2f939aabd9161e99580bf3",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-6156ed5ea36e1df313489720",
+      "placeId": "place-6156ed5ea36e1df313489720",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-1c4c5dfd8bf090c6cfe21372",
+      "placeId": "place-1c4c5dfd8bf090c6cfe21372",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-3c6c4ee6d5b80d185fe8cdbe",
+      "placeId": "place-3c6c4ee6d5b80d185fe8cdbe",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-1c60b72609dcbc4406796eb5",
+      "placeId": "place-1c60b72609dcbc4406796eb5",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-cd085bf0e7b60dc4cb4b996a",
+      "placeId": "place-cd085bf0e7b60dc4cb4b996a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-bbf3a2192823bc4eed59db9b",
+      "placeId": "place-bbf3a2192823bc4eed59db9b",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-2eecefec13bc20ae26be71da",
+      "placeId": "place-2eecefec13bc20ae26be71da",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-19847acda0bca010b289e568",
+      "placeId": "place-19847acda0bca010b289e568",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-2c9da40d4a9050bf27dbf11b",
+      "placeId": "place-2c9da40d4a9050bf27dbf11b",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-e24bdb0716ee8b488a8d88d2",
+      "placeId": "place-e24bdb0716ee8b488a8d88d2",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-03015652075e4eb16d4e4a5d",
+      "placeId": "place-03015652075e4eb16d4e4a5d",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-df419ab0e4d8f003208becef",
+      "placeId": "place-df419ab0e4d8f003208becef",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-e735ed93fe661fdb1649c598",
+      "placeId": "place-e735ed93fe661fdb1649c598",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-cf18694cfa9d44b54964a5b1",
+      "placeId": "place-cf18694cfa9d44b54964a5b1",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-d38940869705dfbf023774d4",
+      "placeId": "place-d38940869705dfbf023774d4",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-d5039df9ce09c6ef2d6b5dbf",
+      "placeId": "place-d5039df9ce09c6ef2d6b5dbf",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область, Росія",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-286a00e36bad5d563a314b2b",
+      "placeId": "place-286a00e36bad5d563a314b2b",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область, Росія",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-873a7a2a75c90fb263992686",
+      "placeId": "place-873a7a2a75c90fb263992686",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область, Росія",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-d75d4f51c82ba22cf6f91da0",
+      "placeId": "place-d75d4f51c82ba22cf6f91da0",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область, Росія",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-ab30dd7c8ae12a039d3f3380",
+      "placeId": "place-ab30dd7c8ae12a039d3f3380",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-be652e994808e68bb0b60ed5",
+      "placeId": "place-be652e994808e68bb0b60ed5",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026. Географічний орієнтир Копейська: https://herbariumle.ru/?id=1634&t=toponyms.",
+      "displayName": "Копейськ, Челябінська область, Росія",
+      "coordinates": {
+        "latitude": 55.117264,
+        "longitude": 61.614417
+      }
+    },
+    {
+      "id": "review-place-8d3fb4da263f00babb7ed1ae",
+      "placeId": "place-8d3fb4da263f00babb7ed1ae",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-d72b69748e7e7da604f5d8fd",
+      "placeId": "place-d72b69748e7e7da604f5d8fd",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ab048b1c0e96125d596de32a",
+      "placeId": "place-ab048b1c0e96125d596de32a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ac40dd13687869a1a7cd9950",
+      "placeId": "place-ac40dd13687869a1a7cd9950",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-062cd4d6a5a285e129b90c05",
+      "placeId": "place-062cd4d6a5a285e129b90c05",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-bef85ef97043f6b12265f2cd",
+      "placeId": "place-bef85ef97043f6b12265f2cd",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-f568521e40a076cd18cce764",
+      "placeId": "place-f568521e40a076cd18cce764",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-75e40fa84467f3748774ccb9",
+      "placeId": "place-75e40fa84467f3748774ccb9",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-7048846e0bf8fcbac794518a",
+      "placeId": "place-7048846e0bf8fcbac794518a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-9d77c3936600ac41667f09b3",
+      "placeId": "place-9d77c3936600ac41667f09b3",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-29b65480df49e2e6506e81e9",
+      "placeId": "place-29b65480df49e2e6506e81e9",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-5209bdd8de914deeb508e89c",
+      "placeId": "place-5209bdd8de914deeb508e89c",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-8bb6fc09834385dce60b51ec",
+      "placeId": "place-8bb6fc09834385dce60b51ec",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-04f46ff2acf28d81c1ddff70",
+      "placeId": "place-04f46ff2acf28d81c1ddff70",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-67d8dd7b759e7fbaf5b07b9f",
+      "placeId": "place-67d8dd7b759e7fbaf5b07b9f",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-690136f405aaf122631a804a",
+      "placeId": "place-690136f405aaf122631a804a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-beb55d56353825b74ead2c2a",
+      "placeId": "place-beb55d56353825b74ead2c2a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-8773ca5587663b22bdd740cc",
+      "placeId": "place-8773ca5587663b22bdd740cc",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-b08b4928cc9ed788ef73d16d",
+      "placeId": "place-b08b4928cc9ed788ef73d16d",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ba1e27bc9d3d9d194c686d30",
+      "placeId": "place-ba1e27bc9d3d9d194c686d30",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-3f7f5a21ba0d6b2dfc64cd16",
+      "placeId": "place-3f7f5a21ba0d6b2dfc64cd16",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-899bd66d5b3656484769752b",
+      "placeId": "place-899bd66d5b3656484769752b",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-36d2140603f116b787d3d290",
+      "placeId": "place-36d2140603f116b787d3d290",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-8101c6275b4a9429e1422986",
+      "placeId": "place-8101c6275b4a9429e1422986",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-80ce93e925d05e04df9f4454",
+      "placeId": "place-80ce93e925d05e04df9f4454",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-fd6b5b411ddeb7e40a95510b",
+      "placeId": "place-fd6b5b411ddeb7e40a95510b",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ae215ddc04159b130904734c",
+      "placeId": "place-ae215ddc04159b130904734c",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-e1959b532d41e49d57bca40f",
+      "placeId": "place-e1959b532d41e49d57bca40f",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-80c911f93a256c672f8f9f29",
+      "placeId": "place-80c911f93a256c672f8f9f29",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-6e26885497b13a73cfe783de",
+      "placeId": "place-6e26885497b13a73cfe783de",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-64361df21e12aede6351d11f",
+      "placeId": "place-64361df21e12aede6351d11f",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-c63a6a200c9b3e6cade17a91",
+      "placeId": "place-c63a6a200c9b3e6cade17a91",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-8a94e2c656a16ca143be0229",
+      "placeId": "place-8a94e2c656a16ca143be0229",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-b0d9d1649128acd413ed9880",
+      "placeId": "place-b0d9d1649128acd413ed9880",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-6c217e5851c1c9c817faa2d1",
+      "placeId": "place-6c217e5851c1c9c817faa2d1",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-2f9860562716e37b386ec102",
+      "placeId": "place-2f9860562716e37b386ec102",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-8c58b3822ded8d91541a3d98",
+      "placeId": "place-8c58b3822ded8d91541a3d98",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-417c1c61be1ecfca98db73e9",
+      "placeId": "place-417c1c61be1ecfca98db73e9",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ec797af0578b992624b1fd2f",
+      "placeId": "place-ec797af0578b992624b1fd2f",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-150845da5299ae84fc770bd2",
+      "placeId": "place-150845da5299ae84fc770bd2",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-09d9c36e73512edc7d2ad466",
+      "placeId": "place-09d9c36e73512edc7d2ad466",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-ae5e61bec5f482e45e641761",
+      "placeId": "place-ae5e61bec5f482e45e641761",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-a61113f1501acd334692414a",
+      "placeId": "place-a61113f1501acd334692414a",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-f0ea07f52a9772cd96b6bc92",
+      "placeId": "place-f0ea07f52a9772cd96b6bc92",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-7a0b6673ab4b154a38fdfc77",
+      "placeId": "place-7a0b6673ab4b154a38fdfc77",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
     }
   ],
   "sources": [
@@ -8379,7 +8754,7 @@
     },
     {
       "id": "media-i191-stefaniia-avatar",
-      "path": "assets/photos/пихуль-стефанія-i191-аватар.png",
+      "path": "assets/photos/сидір-христина-i109-аватар.png",
       "sha256": "649381cc0f852f50fe66d5d0835cd1d3691f7da80c08237a700a6256d9ed2d1d",
       "dimensions": {
         "width": 230,
@@ -8387,10 +8762,10 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/пихуль-стефанія-i191-аватар.png",
+        "path": "assets/photos/сидір-христина-i109-аватар.png",
         "mimeType": "image/png"
       },
-      "title": "Стефанія Пихуль — аватар",
+      "title": "Христина Сидір — аватар",
       "description": "Фотографію надано власником 20.11.2026.",
       "provenance": [
         {

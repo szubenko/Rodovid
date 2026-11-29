@@ -46,6 +46,13 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   const localGroups = new Set(allInsertedGroups.filter(group => halfDescendants.has(group.personId)))
   const insertedGroups = allInsertedGroups.filter(group => !localGroups.has(group))
   const insertedPeople = new Set(allInsertedGroups.flatMap(group => group.addedPersonIds))
+  // The projection adds a descendant group after the group that revealed
+  // its owner. Each fork has its own horizontal slot throughout the subtree.
+  const openedAncestors = new Map<string, SiblingGroup[]>()
+  for (const group of insertedGroups) {
+    const path = [...openedAncestors.get(group.personId) ?? [], group]
+    for (const id of group.addedPersonIds) openedAncestors.set(id, path)
+  }
   const baseAppearances = input.appearances.filter(node => !insertedPeople.has(node.personId))
   const baseIds = new Set(baseAppearances.map(node => node.appearanceId))
   const opensBesideCenter = options?.separateAncestorColumns && insertedGroups.some(group =>
@@ -67,6 +74,11 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     const width = (options?.cardWidth ?? 272) * (options?.lateralScale ?? .8)
     const span = (item: SiblingGroup) => item.addedPersonIds.length * width + Math.max(0, item.addedPersonIds.length - 1) * gap
     const overlaps = (a: SiblingGroup, b: SiblingGroup) => {
+      // Cousins as well as siblings fit side by side after their branches
+      // fork. Keep a parent's own descendants dependent when inserting a row.
+      const first = openedAncestors.get(a.personId), second = openedAncestors.get(b.personId)
+      if (options?.separateAncestorColumns && a !== b && first && second && first[0] === second[0]
+        && !first.includes(b) && !second.includes(a)) return false
       const x = basePositions.get(a.personId), y = basePositions.get(b.personId)
       return x === undefined || y === undefined || Math.abs(x - y) < (span(a) + span(b)) / 2 + gap
     }
@@ -662,7 +674,7 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     ? (input.childGroups ?? []).filter(group => !group.insertRow) : [])
   const halfBranchIds = new Set([...halfBranches].flatMap(group =>
     [...group.addedPersonIds, ...group.addedOtherParentIds ?? []]))
-  const pendingHalfCards = new Set(halfBranchIds)
+  const pendingCards = new Set(halfBranchIds)
   const insertedIds = new Set([
     // A co-parent revealed with the children is positioned beside their
     // partner below. Including them in the base layout spreads siblings apart.
@@ -692,10 +704,39 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   }
   const childGroups = [...projection.childGroups ?? []].sort((a, b) =>
     byPersonId.get(a.personId)!.generation - byPersonId.get(b.personId)!.generation)
-  const expandedWidths = new Map(childGroups.filter(group => group.insertRow).map(group => [
-    group.personId, group.addedPersonIds.reduce((span, id) => span + byPersonId.get(id)!.width,
-      (group.addedPersonIds.length - 1) * familyGap),
-  ]))
+  // Measure from the leaves up. A child's slot includes the spouse and
+  // descendants that will open with it, with their actual card widths.
+  const footprints = new Map<string, { left: number; right: number }>()
+  const cardFootprint = (id: string) => ({
+    left: byPersonId.get(id)!.width / 2, right: byPersonId.get(id)!.width / 2,
+  })
+  const footprint = (id: string) => footprints.get(id) ?? cardFootprint(id)
+  const childSlot = options?.separateAncestorColumns ? footprint : cardFootprint
+  const childSpan = (group: SiblingGroup) => group.addedPersonIds.reduce((span, id) => {
+    const { left, right } = childSlot(id)
+    return span + left + right
+  }, (group.addedPersonIds.length - 1) * familyGap)
+  const partnerOffsets = new Map<string, number>()
+  for (const group of [...childGroups].reverse()) {
+    if (!group.insertRow) continue
+    const parent = byPersonId.get(group.personId)!
+    let left = parent.width / 2, right = left, center = 0
+    if (options?.separateAncestorColumns) {
+      for (const id of group.addedPersonIds) pendingCards.add(id)
+      if (group.addedOtherParentIds?.length === 1) {
+        const id = group.addedOtherParentIds[0]!, partner = byPersonId.get(id)!
+        const side = graph.sexByPerson.get(parent.personId) === 'F' ? -1 : 1
+        const offset = side * ((parent.width + partner.width) / 2 + spouseGap)
+        partnerOffsets.set(parent.personId, offset)
+        pendingCards.add(id)
+        left = Math.max(left, partner.width / 2 - offset)
+        right = Math.max(right, partner.width / 2 + offset)
+        center = offset / 2
+      }
+    }
+    const halfSpan = childSpan(group) / 2
+    footprints.set(parent.personId, { left: Math.max(left, halfSpan - center), right: Math.max(right, halfSpan + center) })
+  }
   // Carry the opening through the pedigree before routing any connections.
   // A family entirely on one side translates as a unit. Shared ancestors
   // follow the midpoint of their children's span, keeping the join centered.
@@ -711,7 +752,9 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       const older = generation < sibling.generation
       const row = couples.filter(ids => byPersonId.get(ids[0]!)!.generation === generation).map(ids => {
         const cards = ids.map(id => byPersonId.get(id)!)
-        const x = cards.reduce((sum, card) => sum + card.x, 0) / cards.length
+        const placed = cards.filter(card => !pendingCards.has(card.personId))
+        const anchors = placed.length ? placed : cards
+        const x = anchors.reduce((sum, card) => sum + card.x, 0) / anchors.length
         const relatives = ids.flatMap(id => older ? childrenByParent.get(id) ?? []
           : (parentsByChild.get(id) ?? []).map(parent => parent.personId))
         const known = relatives.filter(id => offsets.has(id))
@@ -751,15 +794,16 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       const outward = siblings.addedPersonIds.map(id => byPersonId.get(id)!)
         .filter(node => side * (node.x - owner.x) > 0)
         .sort((a, b) => side * (a.x - b.x))
-      let edge = Math.max(side * owner.x + (expandedWidths.get(owner.personId) ?? owner.width) / 2,
+      const inner = side < 0 ? 'right' : 'left', outer = side < 0 ? 'left' : 'right'
+      let edge = Math.max(side * owner.x + footprint(owner.personId)[outer],
         ...ownerChildren.filter(child => !insertedIds.has(child.personId)).map(child => side * child.x + child.width / 2))
       for (const sibling of outward) {
-        const span = expandedWidths.get(sibling.personId)
-        if (span !== undefined) {
-          const shift = edge + familyGap - (side * sibling.x - span / 2)
+        const span = footprint(sibling.personId)
+        if (footprints.has(sibling.personId)) {
+          const shift = edge + familyGap - (side * sibling.x - span[inner])
           if (shift > 0) shiftBranches(sibling, side, shift)
         }
-        edge = Math.max(edge, side * sibling.x + (span ?? sibling.width) / 2)
+        edge = Math.max(edge, side * sibling.x + span[outer])
       }
     }
   }
@@ -780,34 +824,37 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     const parent = byPersonId.get(group.personId)!
     const localHalfBranch = halfBranches.has(group)
     const otherParents = group.addedOtherParentIds ?? []
-    if (localHalfBranch && otherParents.length) {
+    const partnerOffset = partnerOffsets.get(group.personId)
+    if ((localHalfBranch || partnerOffset !== undefined) && otherParents.length) {
       const side = graph.sexByPerson.get(parent.personId) === 'F' ? -1 : 1
       const row = nodes.filter(node => node.generation === parent.generation && side * (node.x - parent.x) > 0
-        && !pendingHalfCards.has(node.personId)).sort((a, b) => side * (a.x - b.x))
+        && !pendingCards.has(node.personId)).sort((a, b) => side * (a.x - b.x))
       let edge = side * parent.x + parent.width / 2
       for (const id of otherParents) {
         const otherParent = byPersonId.get(id)!
-        pendingHalfCards.delete(id)
+        pendingCards.delete(id)
         otherParent.x = side * (edge + spouseGap + otherParent.width / 2)
         edge = side * otherParent.x + otherParent.width / 2
       }
       makeRoom(row, side, edge)
     }
     const children = group.addedPersonIds.map(id => byPersonId.get(id)!)
-    const span = children.reduce((width, child) => width + child.width, (children.length - 1) * familyGap)
-    let left = parent.x - span / 2
+    const span = childSpan(group)
+    const center = parent.x + (partnerOffset ?? 0) / 2
+    let left = center - span / 2
     for (const child of children) {
-      pendingHalfCards.delete(child.personId)
-      child.x = left + child.width / 2
-      left += child.width + familyGap
+      pendingCards.delete(child.personId)
+      const slot = childSlot(child.personId)
+      child.x = left + slot.left
+      left += slot.left + slot.right + familyGap
     }
     const row = nodes.filter(node => node.generation === children[0]!.generation && !children.includes(node)
-      && !pendingHalfCards.has(node.personId))
+      && !pendingCards.has(node.personId))
       .sort((a, b) => a.x - b.x)
     for (const direction of [-1, 1]) {
-      const neighbors = direction < 0 ? row.filter(node => node.x < parent.x).reverse() : row.filter(node => node.x >= parent.x)
-      let edge = parent.x + direction * span / 2
-      if (localHalfBranch) {
+      const neighbors = direction < 0 ? row.filter(node => node.x < center).reverse() : row.filter(node => node.x >= center)
+      let edge = center + direction * span / 2
+      if (options?.separateAncestorColumns) {
         makeRoom(neighbors, direction, direction * edge)
         continue
       }
@@ -820,7 +867,7 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   }
   if (options?.separateAncestorColumns) {
     for (const group of childGroups) {
-      if (halfBranches.has(group)) continue
+      if (halfBranches.has(group) || partnerOffsets.has(group.personId)) continue
       const parent = byPersonId.get(group.personId)!
       const spouses = (graph.neighbors.get(parent.personId) ?? [])
         .filter(link => link.direction === 'spouses')

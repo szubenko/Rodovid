@@ -7,6 +7,74 @@ function cardBounds(page: Page, id: string) {
   })
 }
 
+test('правнуки Катерини Чабан стоять у найближчому ряду під своїми батьками', async ({ page }) => {
+  test.setTimeout(180_000)
+  await page.goto('/isi-relatives/I1')
+  const toggle = (id: string) => page.locator(`[data-children-person-id="${id}"]`).press('Enter')
+  for (const id of ['I105', 'I265', 'I271', 'I282', 'I287', 'I293', 'I274', 'I278', 'I289', 'I295']) await toggle(id)
+
+  const checkRows = async () => {
+    const families = [
+      ['I276', ['I274', 'I275']], ['I280', ['I278', 'I279']],
+      ['I290', ['I289']], ['I298', ['I295', 'I297']],
+    ] as const
+    const first = await cardBounds(page, 'I298')
+    let previousRight = -Infinity
+    const generation = (id: string) => page.locator(`[data-person-id="${id}"]`).getAttribute('data-generation')
+    for (const [child, parents] of families) {
+      const card = await cardBounds(page, child)
+      const adults = await Promise.all(parents.map(id => cardBounds(page, id)))
+      expect(Number(await generation(child))).toBe(Number(await generation(parents[0])) + 1)
+      expect(card.top).toBeCloseTo(first.top)
+      expect(card.top).toBeGreaterThan(Math.max(...adults.map(parent => parent.bottom)))
+      expect(card.left).toBeGreaterThan(previousRight)
+      const middle = adults.reduce((sum, parent) => sum + (parent.left + parent.right) / 2, 0) / adults.length
+      expect((card.left + card.right) / 2).toBeCloseTo(middle)
+      previousRight = card.right
+    }
+  }
+  await checkRows()
+  await toggle('I271')
+  await expect(page.locator('[data-person-id="I276"]')).toHaveCount(0)
+  await toggle('I271')
+  await checkRows()
+  await page.getByRole('button', { name: 'Компактні картки' }).click()
+  await checkRows()
+})
+
+test('діти Чабанів залишаються разом, коли розгорнуті родини Ольги й Галини', async ({ page }) => {
+  test.setTimeout(180_000)
+  await page.goto('/isi-relatives/I1')
+  const toggle = (id: string) => page.locator(`[data-children-person-id="${id}"]`).press('Enter')
+  for (const id of ['I105', 'I106', 'I54', 'I55', 'I210', 'I212']) await toggle(id)
+  const row = (ids: string[]) => Promise.all(ids.map(id => cardBounds(page, id)))
+  const midpoint = (first: { left: number }, last: { right: number }) => (first.left + last.right) / 2
+  const checkFamilies = async () => {
+    const chabans = await row(['I257', 'I258', 'I259', 'I260'])
+    const havals = await row(['I211', 'I210', 'I262', 'I212'])
+    const adults = [...chabans, ...havals]
+    for (const [i, next] of adults.slice(1).entries()) {
+      expect(next.top).toBeCloseTo(adults[i]!.top)
+      expect(next.left).toBeGreaterThan(adults[i]!.right)
+    }
+    const [mykhailo, stefania] = await row(['I54', 'I177'])
+    expect(midpoint(chabans[0]!, chabans[3]!)).toBeCloseTo(midpoint(mykhailo!, stefania!))
+    const [iryna, niece, nephew] = await row(['I261', 'I263', 'I264'])
+    expect(iryna!.top).toBeGreaterThan(havals[0]!.bottom)
+    expect(niece!.top).toBeCloseTo(iryna!.top)
+    expect(nephew!.top).toBeCloseTo(iryna!.top)
+    expect(midpoint(iryna!, iryna!)).toBeCloseTo(midpoint(havals[0]!, havals[1]!))
+    expect(midpoint(niece!, nephew!)).toBeCloseTo(midpoint(havals[2]!, havals[3]!))
+  }
+  await checkFamilies()
+  await toggle('I55')
+  await expect(page.locator('[data-person-id="I210"]')).toHaveCount(0)
+  await toggle('I55')
+  await checkFamilies()
+  await page.getByRole('button', { name: 'Компактні картки' }).click()
+  await checkFamilies()
+})
+
 test('сестри Ірини залишаються поруч, коли відкриті діти Олі та Любові', async ({ page }) => {
   test.setTimeout(120_000)
   await page.goto('/isi-relatives/I1')

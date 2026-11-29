@@ -7,6 +7,36 @@ function cardBounds(page: Page, id: string) {
   })
 }
 
+test('галочка «Розгорнути» відкриває всі гілки та повертає початкове дерево', async ({ page }) => {
+  test.setTimeout(180_000)
+  await page.goto('/isi-relatives/I1')
+  const checkbox = page.getByRole('checkbox', { name: 'Розгорнути', exact: true })
+  await expect(checkbox).not.toBeChecked()
+  const tree = page.locator('[data-layer="layout"]')
+  const visible = () => tree.evaluate(el => ({
+    cards: [...el.querySelectorAll('[data-person-id]')].map(node => node.getAttribute('data-person-id')).sort(),
+    links: [...el.querySelectorAll('[data-relationship-id]')].map(link => link.getAttribute('data-relationship-id')).sort(),
+  }))
+  const initial = await visible()
+  // Start from a manually folded tree, so resetting to the defaults is observable.
+  await page.locator('[data-ancestor-person-id="I1"]').press('Enter')
+  await expect(page.locator('[data-person-id="I105"]')).toHaveCount(0)
+  await checkbox.press('Space')
+  await expect(checkbox).toBeChecked()
+  await expect(tree.locator('[data-camera-control][aria-expanded="false"]')).toHaveCount(0)
+  for (const id of ['I105', 'I298', 'I276', 'I10', 'I69']) {
+    await expect(tree.locator(`[data-person-id="${id}"]`)).toHaveCount(1)
+  }
+  expect((await visible()).cards.length).toBeGreaterThan(initial.cards.length)
+  await page.reload()
+  await expect(checkbox).toBeChecked({ timeout: 90_000 })
+  await checkbox.uncheck()
+  await expect(checkbox).not.toBeChecked()
+  expect(await visible()).toEqual(initial)
+  await expect(page.locator('[data-children-person-id="I213"]')).toHaveAttribute('aria-expanded', 'true')
+  await expect(page.locator('[data-children-person-id="I105"]')).toHaveAttribute('aria-expanded', 'false')
+})
+
 test('правнуки Катерини Чабан стоять у найближчому ряду під своїми батьками', async ({ page }) => {
   test.setTimeout(180_000)
   await page.goto('/isi-relatives/I1')

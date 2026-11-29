@@ -118,6 +118,19 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
   const expandedSiblingIds = useMemo(() => includeRelatives
     ? [...graph.personIds].filter(id => !settings.collapsedSiblingIds?.includes(id))
     : settings.expandedSiblingIds ?? (isiRelatives ? allIds : undefined), [includeRelatives, graph, settings.collapsedSiblingIds, settings.expandedSiblingIds, isiRelatives, allIds])
+  const allBranchesOpen = useMemo(() => isiRelatives && !settings.collapsedAncestorIds?.length
+    && !settings.collapsedAppearanceIds.length && [expandedChildren, expandedHalfParents, expandedSiblingIds].every(ids => {
+      if (!ids || ids.length < allIds.length) return false
+      const open = new Set(ids)
+      return allIds.every(id => open.has(id))
+    }), [isiRelatives, settings.collapsedAncestorIds, settings.collapsedAppearanceIds, expandedChildren, expandedHalfParents, expandedSiblingIds, allIds])
+  const toggleAllBranches = (open: boolean) => dispatch({ type: 'map', settings: {
+    expandedChildPersonIds: open ? allIds : undefined,
+    expandedHalfSiblingParentIds: open ? allIds : undefined,
+    expandedSiblingIds: undefined,
+    collapsedAncestorIds: undefined,
+    collapsedAppearanceIds: [],
+  } })
   const compact = settings.compactCards === true
   const portraitMetrics = useMemo(() => portraitCardMetrics(labels.values(), dates.values(), compact,
     measureCardName, text => measure(text, 18) * 15 / 18, !minimalCards, Array.from(skins.values(), skin => skin.label)),
@@ -226,6 +239,10 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
       <button onClick={() => dispatch({ type: 'map', settings: { zoom: 1, pan: { x: 0, y: 0 } } })}>До центру</button>
       <button onClick={toggleExpansion} aria-pressed={expanded}>{expanded ? 'Згорнути діаграму' : 'На весь екран'}</button>
       <button onClick={() => { void savePng() }} disabled={exportState === 'exporting'}>{exportState === 'exporting' ? 'Готуємо PNG…' : 'Зберегти PNG'}</button>
+      {isiRelatives && <label className={styles.expandAll}>
+        <input type="checkbox" checked={allBranchesOpen} onChange={event => toggleAllBranches(event.target.checked)} />
+        Розгорнути
+      </label>}
       {!includeRelatives && !isiRelatives && <><label htmlFor={`${prefix}-generations`}>Покоління</label>
       <select id={`${prefix}-generations`} value={generations} onChange={event => dispatch({ type: 'map', settings: {
         generations: Number(event.target.value),

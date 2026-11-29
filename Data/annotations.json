@@ -916,6 +916,14 @@
       "personId": "I10",
       "photoIds": [],
       "portraitId": "media-young-girl-illustration"
+    },
+    {
+      "id": "chapliivka-school-reports-i27",
+      "personId": "I27",
+      "photoIds": [
+        "chapliivka-school-report-1",
+        "chapliivka-school-report-2"
+      ]
     }
   ],
   "placeEnrichments": [
@@ -13453,6 +13461,650 @@
           "kind": "supplement",
           "file": "C:/WorkFoto/Скановані фото Chabani/FILTERED/unic/rest2/img660.jpg",
           "entryId": "media-unidentified-stara-sil-710cc93c765d3cf3d03a"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-school-report-1",
+      "path": "assets/photos/chapliivka-school-report-1963-01.png",
+      "sha256": "7be2ebb1577ee50ea2baddcc39a28711c396ed707930aef8fa073c6a3ed616ff",
+      "dimensions": {
+        "width": 5303,
+        "height": 2452
+      },
+      "mimeType": "image/png",
+      "title": "Шкільний табель успішності, 1964–1965 навчальний рік",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-school-report-1"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-school-report-2",
+      "path": "assets/photos/chapliivka-school-report-1963-02.png",
+      "sha256": "b4303ecf3cc6019f9f051f6c27c63fb00677f309494a66cf62f326a38bdb8ef0",
+      "dimensions": {
+        "width": 5278,
+        "height": 2480
+      },
+      "mimeType": "image/png",
+      "title": "Шкільний табель успішності, 1963–1964 навчальний рік",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-school-report-2"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-65cc08806887af6b",
+      "path": "assets/photos/chapliivka-added-65cc08806887af6b.png",
+      "sha256": "65cc08806887af6b92b15731172c4efe0de36b7e6e56cf654c3340e0ff1f42d3",
+      "dimensions": {
+        "width": 1520,
+        "height": 1035
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img060 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-65cc08806887af6b"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-511304df3883428f",
+      "path": "assets/photos/chapliivka-added-511304df3883428f.png",
+      "sha256": "511304df3883428f496bce7ea4659d561fd284361540368ad9335693c8837ef9",
+      "dimensions": {
+        "width": 1047,
+        "height": 1502
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img060",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-511304df3883428f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-f3b83e150e9b4e4c",
+      "path": "assets/photos/chapliivka-added-f3b83e150e9b4e4c.png",
+      "sha256": "f3b83e150e9b4e4cfb90080e19c8b0a4747c97a36bdb53ccc2ea04b1044890ec",
+      "dimensions": {
+        "width": 1019,
+        "height": 1543
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img062 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-f3b83e150e9b4e4c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-03a24c9124b72b93",
+      "path": "assets/photos/chapliivka-added-03a24c9124b72b93.png",
+      "sha256": "03a24c9124b72b933130a24079d6230d54ce425d97162230126079d3b81a109e",
+      "dimensions": {
+        "width": 1482,
+        "height": 1062
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img062",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-03a24c9124b72b93"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d2c4d81f85216ae6",
+      "path": "assets/photos/chapliivka-added-d2c4d81f85216ae6.png",
+      "sha256": "d2c4d81f85216ae6f0cca52bfaeec60b7faa91bec3f24377b21b373315b46ef6",
+      "dimensions": {
+        "width": 1612,
+        "height": 975
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img064 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d2c4d81f85216ae6"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-b466b0f817279516",
+      "path": "assets/photos/chapliivka-added-b466b0f817279516.png",
+      "sha256": "b466b0f8172795166caef893652684ab7f9f672ff83d84370ef4a2786aa40dcd",
+      "dimensions": {
+        "width": 1051,
+        "height": 1497
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img064",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-b466b0f817279516"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-1547bd25ed58c9fe",
+      "path": "assets/photos/chapliivka-added-1547bd25ed58c9fe.png",
+      "sha256": "1547bd25ed58c9fe91d8906b23395172980fab6caa8d832bfade693819bb12df",
+      "dimensions": {
+        "width": 1502,
+        "height": 1047
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img065 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-1547bd25ed58c9fe"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d656bef6d922cfcf",
+      "path": "assets/photos/chapliivka-added-d656bef6d922cfcf.png",
+      "sha256": "d656bef6d922cfcf5dd658229c0a4e5821b61754d21fb4d693409f2dc5b75466",
+      "dimensions": {
+        "width": 1464,
+        "height": 1074
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img065",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d656bef6d922cfcf"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-724e2733fed4bfed",
+      "path": "assets/photos/chapliivka-added-724e2733fed4bfed.png",
+      "sha256": "724e2733fed4bfedf66ba0c844dda3cbbf63f896d15ca59c22bcaef0c0f694e3",
+      "dimensions": {
+        "width": 1604,
+        "height": 980
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img067 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-724e2733fed4bfed"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5c1265f3b4bcda42",
+      "path": "assets/photos/chapliivka-added-5c1265f3b4bcda42.png",
+      "sha256": "5c1265f3b4bcda4271ff6f436bf039e693a7a06e367edb926caf43ba4687791a",
+      "dimensions": {
+        "width": 1006,
+        "height": 1564
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img067",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5c1265f3b4bcda42"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-ec6d8751bc152e51",
+      "path": "assets/photos/chapliivka-added-ec6d8751bc152e51.png",
+      "sha256": "ec6d8751bc152e510918eb00adb02e124090acd6632d57b9c6d86cebd3f5b060",
+      "dimensions": {
+        "width": 1585,
+        "height": 992
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img068 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-ec6d8751bc152e51"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-bb40ef6b4937db1c",
+      "path": "assets/photos/chapliivka-added-bb40ef6b4937db1c.png",
+      "sha256": "bb40ef6b4937db1c49a2adbfeba1eac815a12fd440a97b3b2fa823f6342a35ab",
+      "dimensions": {
+        "width": 1610,
+        "height": 977
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img068",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-bb40ef6b4937db1c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-e1892ee79123ce15",
+      "path": "assets/photos/chapliivka-added-e1892ee79123ce15.png",
+      "sha256": "e1892ee79123ce1508124806ad2fd9b9105788322125d1fca5744ccc93009a11",
+      "dimensions": {
+        "width": 1597,
+        "height": 985
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img069 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-e1892ee79123ce15"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d061253922a2a8fa",
+      "path": "assets/photos/chapliivka-added-d061253922a2a8fa.png",
+      "sha256": "d061253922a2a8faed9f83e19a67db5cf18dc1a1988f6595495c3cb9309c6cdc",
+      "dimensions": {
+        "width": 1038,
+        "height": 1516
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img069",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d061253922a2a8fa"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-969f33b5c1cd81e0",
+      "path": "assets/photos/chapliivka-added-969f33b5c1cd81e0.png",
+      "sha256": "969f33b5c1cd81e0004de1d7e73f7d608bb0d293c3237bd9ba7dbd2b648e2659",
+      "dimensions": {
+        "width": 1450,
+        "height": 1085
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img070 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-969f33b5c1cd81e0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-1e67a11f83c248e7",
+      "path": "assets/photos/chapliivka-added-1e67a11f83c248e7.png",
+      "sha256": "1e67a11f83c248e7a245668ab506a2b1f0d06bca9560681e1fd31143566b0265",
+      "dimensions": {
+        "width": 1541,
+        "height": 1020
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img070",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-1e67a11f83c248e7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5fe5b7ad6e0c4bc5",
+      "path": "assets/photos/chapliivka-added-5fe5b7ad6e0c4bc5.png",
+      "sha256": "5fe5b7ad6e0c4bc5e13ad6e9fb776b445ff120e881b76e99d2b6e1ca9ebf566b",
+      "dimensions": {
+        "width": 1081,
+        "height": 1455
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img071 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5fe5b7ad6e0c4bc5"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d836ee0ec30da85b",
+      "path": "assets/photos/chapliivka-added-d836ee0ec30da85b.png",
+      "sha256": "d836ee0ec30da85b8d398e3dd43200c4232d5643202963adccc8999b4d729199",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img071 ( (2))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d836ee0ec30da85b"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-0a0ac23c2b63a00b",
+      "path": "assets/photos/chapliivka-added-0a0ac23c2b63a00b.png",
+      "sha256": "0a0ac23c2b63a00b00c66917b40d321bc7d62ecfde97196d7842cc22299edfcc",
+      "dimensions": {
+        "width": 1524,
+        "height": 1032
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img071",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-0a0ac23c2b63a00b"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-16e0f43eb83a6731",
+      "path": "assets/photos/chapliivka-added-16e0f43eb83a6731.png",
+      "sha256": "16e0f43eb83a67315ca8b965b9107b4a470253816a4a7318fc77296dd04807dd",
+      "dimensions": {
+        "width": 1583,
+        "height": 993
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img074 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-16e0f43eb83a6731"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-8b618e68b7d180e4",
+      "path": "assets/photos/chapliivka-added-8b618e68b7d180e4.png",
+      "sha256": "8b618e68b7d180e4a63d7ab3538f2e98845c31f595603bc42618355c3ae9543a",
+      "dimensions": {
+        "width": 998,
+        "height": 1576
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img074",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-8b618e68b7d180e4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-9a9798dac616473e",
+      "path": "assets/photos/chapliivka-added-9a9798dac616473e.png",
+      "sha256": "9a9798dac616473e6157b3ba82a8336eaa5691e4ca6938f7301aaeb9ecb15652",
+      "dimensions": {
+        "width": 1581,
+        "height": 995
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img075 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-9a9798dac616473e"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-3bb4eae53d719391",
+      "path": "assets/photos/chapliivka-added-3bb4eae53d719391.png",
+      "sha256": "3bb4eae53d7193913effe71eb6de08972f4719a386b322b16ece61ec1101f26e",
+      "dimensions": {
+        "width": 1575,
+        "height": 999
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img075",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-3bb4eae53d719391"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-4d9edaebf548af09",
+      "path": "assets/photos/chapliivka-added-4d9edaebf548af09.png",
+      "sha256": "4d9edaebf548af094ba96c56f6eb7f9d63f1d92f9f1147672eced55f6aa3028a",
+      "dimensions": {
+        "width": 1539,
+        "height": 1022
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img076 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-4d9edaebf548af09"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-245e0b5376f10647",
+      "path": "assets/photos/chapliivka-added-245e0b5376f10647.png",
+      "sha256": "245e0b5376f106474fb3058b8e7515d8cf42617d8bb5f3b665efd8de2114dfdd",
+      "dimensions": {
+        "width": 1503,
+        "height": 1047
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img076",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-245e0b5376f10647"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-0ecde78ba2e628ca",
+      "path": "assets/photos/chapliivka-added-0ecde78ba2e628ca.png",
+      "sha256": "0ecde78ba2e628ca123c6aed99543ce67c036d9f2c93681bbd8f86cf8776c961",
+      "dimensions": {
+        "width": 1507,
+        "height": 1044
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img078 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-0ecde78ba2e628ca"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-dd367786671a28d0",
+      "path": "assets/photos/chapliivka-added-dd367786671a28d0.png",
+      "sha256": "dd367786671a28d0eea8ad03ed08a0e4129b3dcca54434da0e6cc4da2063bd8c",
+      "dimensions": {
+        "width": 1457,
+        "height": 1080
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img078",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-dd367786671a28d0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-92fed041e2e25b54",
+      "path": "assets/photos/chapliivka-added-92fed041e2e25b54.png",
+      "sha256": "92fed041e2e25b54572558dd6f4f370394051e19bf0f0755e15b141301bc26d6",
+      "dimensions": {
+        "width": 1064,
+        "height": 1479
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img079 ( (1))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-92fed041e2e25b54"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d8866e50fbe609b4",
+      "path": "assets/photos/chapliivka-added-d8866e50fbe609b4.png",
+      "sha256": "d8866e50fbe609b49c92c55cae6d0c4171a59152f3561d25cac14dce0009b2c9",
+      "dimensions": {
+        "width": 1030,
+        "height": 1527
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img079 ( (2))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d8866e50fbe609b4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-b21811e5c109b4f0",
+      "path": "assets/photos/chapliivka-added-b21811e5c109b4f0.png",
+      "sha256": "b21811e5c109b4f0e3b64aa49988233f6d55f41986bd19a835c08b60fd1c1b41",
+      "dimensions": {
+        "width": 1008,
+        "height": 1561
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img079 ( (3))",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-b21811e5c109b4f0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-6d564ad51fec0cac",
+      "path": "assets/photos/chapliivka-added-6d564ad51fec0cac.png",
+      "sha256": "6d564ad51fec0caccf33d95561bd59cc5eada035054fb7444f9eeb3f934b4fbc",
+      "dimensions": {
+        "width": 1071,
+        "height": 1469
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img079",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-6d564ad51fec0cac"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-bbb8f71b825c0a59",
+      "path": "assets/photos/chapliivka-added-bbb8f71b825c0a59.png",
+      "sha256": "bbb8f71b825c0a596d83d74dee6177e86bb46a3ab80d6c38d1702abc6f783cd0",
+      "dimensions": {
+        "width": 1445,
+        "height": 1089
+      },
+      "mimeType": "image/png",
+      "title": "Чапліївка — img080",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-bbb8f71b825c0a59"
         }
       ]
     }

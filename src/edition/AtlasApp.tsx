@@ -13,6 +13,7 @@ import { VerticalTree } from '../graph/VerticalTree'
 import { VerticalMinimalTree } from '../graph/VerticalMinimalTree'
 import type { MapScreen } from '../navigation/view-state'
 import { PersonRoom } from '../room/PersonRoom'
+import { collectFamilyPhotos, collectUnidentifiedPhotos } from '../room/photo-collection'
 import { PhotoCollectionPage } from '../room/PhotoCollectionPage'
 import { PhotoAlbumPage } from '../room/PhotoAlbumPage'
 import { MemoryCollectionPage } from '../room/MemoryCollectionPage'
@@ -149,6 +150,11 @@ function Workspace() {
 
 function Sidebar() {
   const family = useFamily()
+  const familyPhotos = collectFamilyPhotos(family)
+  const kernytskiPhotos = collectUnidentifiedPhotos(family, 'kernytski', familyPhotos)
+  const zubenkoPhotos = collectUnidentifiedPhotos(family, 'zubenko', [...familyPhotos, ...kernytskiPhotos])
+  const photoCount = familyPhotos.length
+    + kernytskiPhotos.length + zubenkoPhotos.length
   const { state } = useView()
   const { pathname } = useLocation()
   const menu = useRef<HTMLDetailsElement>(null)
@@ -172,7 +178,7 @@ function Sidebar() {
           </Link>
         </div>
         <p className={styles.contact}>Для доповнення або виправлення інформації пишіть на sz.kievo@gmail.com</p>
-        <div className={styles.stats}><div><strong>{family.people.length}</strong><span>людей</span></div><div><strong>{family.events.filter(event => !isSocialStatus(event)).length}</strong><span>подій</span></div><div><strong>{family.places.length}</strong><span>місць</span></div></div>
+        <div className={styles.stats}><div><strong>{family.people.length}</strong><span>людей</span></div><div><strong>{family.events.filter(event => !isSocialStatus(event)).length}</strong><span>подій</span></div><div><strong>{family.places.length}</strong><span>місць</span></div><div><strong>{photoCount}</strong><span>фото</span></div></div>
         <PeopleDirectory />
         <div className={styles.sidebarFooter}><span className={styles.footerOrnament} aria-hidden="true">✳</span><p>Минуле живе,<br />поки ми пам’ятаємо.</p></div>
       </div>

@@ -334,6 +334,72 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i177",
+      "personId": "I177",
+      "photoIds": [],
+      "portraitId": "media-i177-stefaniia-avatar"
+    },
+    {
+      "id": "person-media-i258",
+      "personId": "I258",
+      "photoIds": [],
+      "portraitId": "media-i258-daria-avatar"
+    },
+    {
+      "id": "person-media-i282",
+      "personId": "I282",
+      "photoIds": [],
+      "portraitId": "media-i282-kazymyr-avatar"
+    },
+    {
+      "id": "person-media-i283",
+      "personId": "I283",
+      "photoIds": [],
+      "portraitId": "media-i283-mariia-avatar"
+    },
+    {
+      "id": "person-media-i284",
+      "personId": "I284",
+      "photoIds": [],
+      "portraitId": "media-i284-roman-avatar"
+    },
+    {
+      "id": "person-media-i274",
+      "personId": "I274",
+      "photoIds": [],
+      "portraitId": "media-i274-yaroslava-avatar"
+    },
+    {
+      "id": "person-media-i275",
+      "personId": "I275",
+      "photoIds": [],
+      "portraitId": "media-i275-yevhen-avatar"
+    },
+    {
+      "id": "person-media-i278",
+      "personId": "I278",
+      "photoIds": [],
+      "portraitId": "media-i278-stepan-avatar"
+    },
+    {
+      "id": "person-media-i279",
+      "personId": "I279",
+      "photoIds": [],
+      "portraitId": "media-i279-dariia-avatar"
+    },
+    {
+      "id": "person-media-i273",
+      "personId": "I273",
+      "photoIds": [],
+      "portraitId": "media-i273-bohdan-avatar"
+    },
+    {
+      "id": "person-media-i196",
+      "personId": "I196",
+      "photoIds": [],
+      "portraitId": "media-i196-stepan-avatar"
+    },
+    {
       "id": "person-media-i220",
       "personId": "I220",
       "photoIds": [
@@ -5440,6 +5506,215 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i177-stefaniia-avatar",
+      "path": "assets/photos/кудли-стефанія-i177-аватар.png",
+      "sha256": "82d0ca6bb24e800ba2f064ceb3ea0129d15a62da78ae027b7a0fa9f0735b8a1e",
+      "dimensions": {
+        "width": 186,
+        "height": 228
+      },
+      "mimeType": "image/png",
+      "title": "Стефанія Іванівна Кудли — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/кудли-стефанія-іванівна-i177/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i177-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i258-daria-avatar",
+      "path": "assets/photos/чабан-дарья-i258-аватар.png",
+      "sha256": "23da3c64268cc549fddb4a25d50ad6ff8267612c0c57d4450f7088e7997071ea",
+      "dimensions": {
+        "width": 173,
+        "height": 250
+      },
+      "mimeType": "image/png",
+      "title": "Дарья Чабан — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/чабан-дарья-i258/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i258-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i282-kazymyr-avatar",
+      "path": "assets/photos/землянський-казимир-i282-аватар.png",
+      "sha256": "8c79f149c7e1b2603a775129d680b4ff9e07f3ea0bf7e66782aee50c90d1ebd3",
+      "dimensions": {
+        "width": 190,
+        "height": 192
+      },
+      "mimeType": "image/png",
+      "title": "Казимир Землянський — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-казимир-i282/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i282-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i283-mariia-avatar",
+      "path": "assets/photos/марія-i283-аватар.png",
+      "sha256": "186340db517d64cfd129eb768b8308fbab1510da2d64c4197783ee192fbc9232",
+      "dimensions": {
+        "width": 191,
+        "height": 226
+      },
+      "mimeType": "image/png",
+      "title": "Марія — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/марія-i283/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i283-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i284-roman-avatar",
+      "path": "assets/photos/землянський-роман-i284-аватар.png",
+      "sha256": "90abd5be49c2a08255e9d78de31b073469483c5d7b7a9df444a1d3ff3f399e21",
+      "dimensions": {
+        "width": 215,
+        "height": 272
+      },
+      "mimeType": "image/png",
+      "title": "Роман Землянський — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-роман-i284/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i284-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i274-yaroslava-avatar",
+      "path": "assets/photos/пиріжок-ярослава-i274-аватар.png",
+      "sha256": "a1ebf38434cbb93ee72b0e577af7e47758d5d747c28be58ab3057d992f9a992e",
+      "dimensions": {
+        "width": 130,
+        "height": 185
+      },
+      "mimeType": "image/png",
+      "title": "Ярослава Пиріжок — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пиріжок-ярослава-i274/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i274-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i275-yevhen-avatar",
+      "path": "assets/photos/євген-i275-аватар.png",
+      "sha256": "e786159c8a6700e9b05ce04e7f7c0ef34e5e7502f7c936cf7bdbd754422f8a07",
+      "dimensions": {
+        "width": 223,
+        "height": 302
+      },
+      "mimeType": "image/png",
+      "title": "Євген — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/євген-i275/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i275-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i278-stepan-avatar",
+      "path": "assets/photos/пиріжок-степан-i278-аватар.png",
+      "sha256": "04e7e2406ab6b38039946ccd778656d6e104ce2aaa5f9d4227a0e3392270d4b1",
+      "dimensions": {
+        "width": 165,
+        "height": 217
+      },
+      "mimeType": "image/png",
+      "title": "Степан Пиріжок — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пиріжок-степан-i278/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i278-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i279-dariia-avatar",
+      "path": "assets/photos/дарія-i279-аватар.png",
+      "sha256": "0674bc7103a08778d4c8c1360d7bc1b49709bae9b66ad978e77489de1bb62f0b",
+      "dimensions": {
+        "width": 178,
+        "height": 233
+      },
+      "mimeType": "image/png",
+      "title": "Дарія — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/дарія-i279/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i279-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i273-bohdan-avatar",
+      "path": "assets/photos/пиріжок-богдан-i273-аватар.png",
+      "sha256": "dd0530f6460326c10fda7942de1986fd954cd26964e8461a8a262589cd042d83",
+      "dimensions": {
+        "width": 180,
+        "height": 220
+      },
+      "mimeType": "image/png",
+      "title": "Богдан Пиріжок — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пиріжок-богдан-i273/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i273-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i196-stepan-avatar",
+      "path": "assets/photos/чабан-степан-i196-аватар.png",
+      "sha256": "3f46ce3ced887745de29847ce45def2e6d75248e047428e32b96ef0eacdc9d6a",
+      "dimensions": {
+        "width": 210,
+        "height": 266
+      },
+      "mimeType": "image/png",
+      "title": "Степан Степанович Чабан — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/чабан-степан-степанович-i196/аватар-наданий-власником-2026-11-29.png",
+          "entryId": "owner-i196-avatar-2026-11-29"
+        }
+      ]
+    },
     {
       "id": "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
       "path": "assets/photos/stara-ropa-unidentified-teshcha-33af8842c4c6.jpg",

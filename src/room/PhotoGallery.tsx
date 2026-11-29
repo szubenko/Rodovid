@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { useLocation, useSearchParams } from 'react-router'
 import type { Media } from '../data/schema'
 import { useFamily } from '../navigation/context'
 import { PhotoLightbox } from './PhotoLightbox'
@@ -18,9 +19,18 @@ export function ImageGallery({ items, primaryId, layout = 'grid' }: { items: Med
   const family = useFamily()
   const collected = useMemo(() => collectFamilyPhotos(family), [family])
   const matchNames = useMemo(() => photoPersonMentionMatcher(family), [family])
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
+  const location = useLocation()
+  const [params, setParams] = useSearchParams()
   const [opened, setOpened] = useState<number | null>(null)
   const [selectedId, setSelectedId] = useState(items[0]?.id)
+  const photos = items.map(item => collected.find(photo => (photo.media.sha256 ?? photo.media.path) === (item.sha256 ?? item.path)) ?? { media: item, descriptions: item.description ? [item.description] : [], personIds: [] })
+  const lightboxIndex = layout === 'details' ? photos.findIndex(photo => photo.media.id === params.get('photo')) : -1
+  const updatePhoto = (id?: string) => {
+    const next = new URLSearchParams(params)
+    if (id) next.set('photo', id)
+    else next.delete('photo')
+    setParams(next, { state: location.state, preventScrollReset: true })
+  }
   const viewable = useMemo(() => items.filter(item => item.dimensions), [items])
   const showCaptions = layout === 'grid'
   const selectedIndex = Math.max(0, items.findIndex(item => item.id === selectedId))
@@ -37,7 +47,7 @@ export function ImageGallery({ items, primaryId, layout = 'grid' }: { items: Med
             selectPhoto(event.key === 'ArrowLeft' ? -1 : 1)
           }}>
             <div className={styles.photoFrame}>
-              <button className={styles.photoAdvance} type="button" aria-label={`Збільшити фото: ${item.title}`} onClick={() => setLightboxIndex(selectedIndex)}><Thumbnail key={item.id} item={item} /></button>
+              <button className={styles.photoAdvance} type="button" aria-label={`Збільшити фото: ${item.title}`} onClick={() => updatePhoto(photos[selectedIndex]?.media.id)}><Thumbnail key={item.id} item={item} /></button>
             </div>
             {canNavigate && <>
               <button className={`${styles.photoArrow} ${styles.photoPrevious}`} type="button" aria-label="Попередня фотографія" onClick={() => selectPhoto(-1)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg></button>
@@ -53,7 +63,7 @@ export function ImageGallery({ items, primaryId, layout = 'grid' }: { items: Med
         <a href={`/${item.path}`} target="_blank" rel="noopener noreferrer">Відкрити файл: {item.title}</a>
       </>}
     </figure>)}</div>
-    {lightboxIndex !== null && <PhotoLightbox showFilters={false} photos={items.map(item => collected.find(photo => (photo.media.sha256 ?? photo.media.path) === (item.sha256 ?? item.path)) ?? { media: item, descriptions: item.description ? [item.description] : [], personIds: [] })} index={lightboxIndex} onClose={() => setLightboxIndex(null)} />}
+    {lightboxIndex >= 0 && <PhotoLightbox showFilters={false} photos={photos} index={lightboxIndex} onSelectionChange={photo => updatePhoto(photo?.media.id)} onClose={() => updatePhoto()} />}
     {opened !== null && <PhotoViewer items={viewable} index={opened} showCaptions={showCaptions} onClose={() => setOpened(null)} />}
   </>
 }

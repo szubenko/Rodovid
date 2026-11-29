@@ -1,13 +1,51 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
+
+function cardBounds(page: Page, id: string) {
+  return page.locator(`[data-person-id="${id}"] rect`).first().evaluate(el => {
+    const { x, y, width, height } = (el as SVGGraphicsElement).getBBox()
+    return { left: x, right: x + width, top: y, bottom: y + height, width }
+  })
+}
+
+test('сестри Ірини залишаються поруч, коли відкриті діти Олі та Любові', async ({ page }) => {
+  test.setTimeout(120_000)
+  await page.goto('/isi-relatives/I1')
+  const card = (id: string) => cardBounds(page, id)
+  const checkFamily = async () => {
+    const [iryna, yevhen, olia, oksana, liubov] = await Promise.all([
+      card('I3'), card('I220'), card('I213'), card('I214'), card('I215'),
+    ])
+    const adults = [iryna, yevhen, olia, oksana, liubov]
+    for (const [index, next] of adults.slice(1).entries()) {
+      const previous = adults[index]!
+      expect(next.top).toBeCloseTo(previous.top)
+      expect(next.left - previous.right).toBeGreaterThan(0)
+      expect(next.left - previous.right).toBeLessThan(previous.width * 2)
+    }
+    const [taras, ivan, andriia] = await Promise.all([card('I221'), card('I222'), card('I217')])
+    expect(taras.top).toBeGreaterThan(olia.bottom)
+    expect(ivan.top).toBeCloseTo(taras.top)
+    expect(andriia.top).toBeGreaterThan(liubov.bottom)
+    const [serhii, natalia] = await Promise.all([card('I1'), card('I216')])
+    expect(serhii.top).toBeGreaterThan(iryna.bottom)
+    expect(serhii.top).toBeCloseTo(taras.top)
+    expect(natalia.top).toBeCloseTo(serhii.top)
+  }
+  await checkFamily()
+  const toggle = page.locator('[data-children-person-id="I213"]')
+  await toggle.press('Enter')
+  await expect(page.locator('[data-person-id="I220"]')).toHaveCount(0)
+  await toggle.press('Enter')
+  await checkFamily()
+  await page.getByRole('button', { name: 'Компактні картки' }).click()
+  await checkFamily()
+})
 
 test('із центром на Сергієві обидва сини Наталії розташовані під нею', async ({ page }) => {
   test.setTimeout(120_000)
   await page.goto('/isi-relatives/I1')
   const toggle = page.locator('[data-children-person-id="I216"]')
-  const card = (id: string) => page.locator(`[data-person-id="${id}"] rect`).first().evaluate(el => {
-    const { x, y, width, height } = (el as SVGGraphicsElement).getBBox()
-    return { left: x, right: x + width, top: y, bottom: y + height }
-  })
+  const card = (id: string) => cardBounds(page, id)
   const checkRow = async () => {
     const [mother, andrii, danyl] = await Promise.all([card('I216'), card('I218'), card('I219')])
     expect(andrii.top).toBeGreaterThan(mother.bottom)

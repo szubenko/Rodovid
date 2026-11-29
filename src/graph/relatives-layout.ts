@@ -48,7 +48,9 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   const insertedPeople = new Set(allInsertedGroups.flatMap(group => group.addedPersonIds))
   const baseAppearances = input.appearances.filter(node => !insertedPeople.has(node.personId))
   const baseIds = new Set(baseAppearances.map(node => node.appearanceId))
-  const basePositions = new Map(insertedGroups.length > 1 ? layoutRelatives({
+  const opensBesideCenter = options?.separateAncestorColumns && insertedGroups.some(group =>
+    visualByPerson.get(group.personId)!.generation === -1)
+  const basePositions = new Map(insertedGroups.length > 1 || opensBesideCenter ? layoutRelatives({
     appearances: baseAppearances,
     edges: input.edges.filter(edge => baseIds.has(edge.fromAppearanceId) && baseIds.has(edge.toAppearanceId)),
     siblingGroups: input.siblingGroups?.filter(group => !insertedPeople.has(group.personId)).map(group => ({
@@ -97,7 +99,18 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
         for (const childId of branch.addedPersonIds) protectedIds.add(childId)
       }
     }
-    if (!appearances.some(node => node.generation === row && !children.has(node.personId) && !protectedIds.has(node.personId))) continue
+    const occupants = appearances.filter(node => node.generation === row && !children.has(node.personId) && !protectedIds.has(node.personId))
+    if (!occupants.length) continue
+    // Cousins can share the center's row when their cards fit next to the
+    // existing family. Keep its descendants on the row immediately below.
+    if (options?.separateAncestorColumns && occupants.some(node => node.lane === 'center') && occupants.every(node => {
+      const x = basePositions.get(node.personId)
+      const cardWidth = directLine?.has(node.personId) ? options.cardWidth : width
+      return x !== undefined && together.every(item => {
+        const parentX = basePositions.get(item.personId)
+        return parentX !== undefined && Math.abs(x - parentX) >= (span(item) + cardWidth) / 2 + gap
+      })
+    })) continue
     for (const node of appearances) if (node.generation >= row && !children.has(node.personId) && !protectedIds.has(node.personId)) node.generation++
     for (const id of children) visualByPerson.get(id)!.generation = row
   }
@@ -651,7 +664,9 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     [...group.addedPersonIds, ...group.addedOtherParentIds ?? []]))
   const pendingHalfCards = new Set(halfBranchIds)
   const insertedIds = new Set([
-    ...(input.childGroups ?? []).filter(group => group.insertRow).flatMap(group => group.addedPersonIds),
+    // A co-parent revealed with the children is positioned beside their
+    // partner below. Including them in the base layout spreads siblings apart.
+    ...allInsertedGroups.flatMap(group => [...group.addedPersonIds, ...group.addedOtherParentIds ?? []]),
     ...halfBranchIds,
   ])
   if (insertedIds.size) {

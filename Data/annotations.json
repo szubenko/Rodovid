@@ -334,6 +334,14 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i220",
+      "personId": "I220",
+      "photoIds": [
+        "media-i220-yevhen-avatar"
+      ],
+      "portraitId": "media-i220-yevhen-avatar"
+    },
+    {
       "id": "person-media-i2",
       "personId": "I2",
       "photoIds": [
@@ -344,15 +352,19 @@
       "id": "person-media-i215",
       "personId": "I215",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-71420e1227dc"
-      ]
+        "media-unidentified-stara-ropa-teshcha-71420e1227dc",
+        "media-i215-liubov-avatar"
+      ],
+      "portraitId": "media-i215-liubov-avatar"
     },
     {
       "id": "person-media-i216",
       "personId": "I216",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-71420e1227dc"
-      ]
+        "media-unidentified-stara-ropa-teshcha-71420e1227dc",
+        "media-i216-nataliia-avatar"
+      ],
+      "portraitId": "media-i216-nataliia-avatar"
     },
     {
       "id": "person-media-i205",
@@ -710,8 +722,10 @@
       "personId": "I213",
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
-      ]
+        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
+        "media-i213-olia-avatar"
+      ],
+      "portraitId": "media-i213-olia-avatar"
     },
     {
       "id": "person-media-i214",
@@ -5790,7 +5804,7 @@
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
-      "description": "Михайло Чабан, Оля Іванівна Керницька, Ірина Іванівна Керницька, Петр Зубенко, Оксана Іванівна Керницька, Любов Іванівна Керницька, Іван Керницький, Марія Степанівна Чабан, Наталія Іванівна, Наташа Зубенко.\nБогачево, приблизно 1987 рік",
+      "description": "Михайло Чабан\nОля Іванівна Керницька\nІрина Іванівна Керницька\nПетр Зубенко\nОксана Іванівна Керницька\nЛюбов Іванівна Керницька\nІван Керницький\nМарія Степанівна Чабан\nНаталія Іванівна\nНаталія Зубенко\nБогачево, приблизно 1987 рік",
       "photoPlace": "Богачево",
       "provenance": [
         {
@@ -8703,6 +8717,82 @@
           "kind": "supplement",
           "file": "E:/RodovidZubenko/Restorations/2026-11-11/manifest.json",
           "entryId": "media-wedding-zemlianska-kravchyk-1946-restoration-2026-11-11"
+        }
+      ]
+    },
+    {
+      "id": "media-i213-olia-avatar",
+      "path": "assets/photos/керницька-оля-i213-аватар.png",
+      "sha256": "6ce46a57604111d00979b8eaafde8202d82ac11e49d13541789cf7e1efad9cfe",
+      "dimensions": {
+        "width": 170,
+        "height": 172
+      },
+      "mimeType": "image/png",
+      "title": "Оля Іванівна Керницька — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/керницька-оля-іванівна-i213/керницька-оля-аватар-наданий-власником.png",
+          "entryId": "owner-i213-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i215-liubov-avatar",
+      "path": "assets/photos/керницька-любов-i215-аватар.png",
+      "sha256": "bc05d871a99521224f22838da11b44d037c23d3d6815085335d539a743a5316c",
+      "dimensions": {
+        "width": 200,
+        "height": 200
+      },
+      "mimeType": "image/png",
+      "title": "Любов Іванівна Керницька — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/керницька-любов-іванівна-i215/керницька-любов-аватар-наданий-власником.png",
+          "entryId": "owner-i215-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i220-yevhen-avatar",
+      "path": "assets/photos/корой-євген-i220-аватар.png",
+      "sha256": "a9e2a24048ec14beaa37a9bfe8db6ae74658d414c511ba1741442fb90215eec5",
+      "dimensions": {
+        "width": 280,
+        "height": 267
+      },
+      "mimeType": "image/png",
+      "title": "Євген Корой — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/корой-євген-i220/корой-євген-аватар-наданий-власником.png",
+          "entryId": "owner-i220-avatar-2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "media-i216-nataliia-avatar",
+      "path": "assets/photos/зубенко-наталія-i216-аватар.png",
+      "sha256": "66877ccdbb955a9f1d5521a26d9ee70a15cf4023e24461fd7f1f342c8ed5161c",
+      "dimensions": {
+        "width": 320,
+        "height": 311
+      },
+      "mimeType": "image/png",
+      "title": "Наталія Зубенко — аватар",
+      "description": "Фотографію надано власником 29.11.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/зубенко-наталія-i216/зубенко-наталія-аватар-наданий-власником.png",
+          "entryId": "owner-i216-avatar-2026-11-29"
         }
       ]
     },

@@ -147,18 +147,20 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
       }
       people.set(id, node)
       queue.push(node)
+      return node
     }
     // Even at the depth boundary, the common parent supplies a truthful family line.
     for (const parent of graph.neighbors.get(owner.personId)!) if (parent.direction === 'parents') {
       if (lateral.length && !blockedParents.has(parent.personId)) add(parent.personId, owner.generation - 1, 'parents')
     }
+    const addedPartners: string[] = []
     if (options.includeChildOtherParent && directChildren.length) {
       const partners = new Set((graph.neighbors.get(owner.personId) ?? [])
         .filter(link => link.direction === 'spouses').map(link => link.personId))
       for (const child of directChildren) {
         for (const parent of graph.neighbors.get(child) ?? []) {
           if (parent.direction === 'parents' && partners.has(parent.personId)) {
-            add(parent.personId, owner.generation, 'relatives')
+            if (add(parent.personId, owner.generation, 'relatives')) addedPartners.push(parent.personId)
           }
         }
       }
@@ -169,7 +171,10 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
       add(id, owner.generation + 1, 'relatives')
       if (people.has(id)) addedChildren.push(id)
     }
-    if (addedChildren.length) childGroups.push({ personId: owner.personId, addedPersonIds: addedChildren, insertRow: true })
+    if (addedChildren.length) childGroups.push({
+      personId: owner.personId, addedPersonIds: addedChildren, insertRow: true,
+      ...(addedPartners.length ? { addedOtherParentIds: addedPartners } : {}),
+    })
     for (const group of groups) {
       const addedPersonIds: string[] = []
       for (const id of group.children) {

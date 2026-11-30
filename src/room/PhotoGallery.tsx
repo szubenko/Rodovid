@@ -12,7 +12,7 @@ import styles from './Room.module.css'
 
 function Thumbnail({ item }: { item: Media }) {
   const [failed, setFailed] = useState(false)
-  return item.thumbnail && !failed ? <img src={`/${item.thumbnail.path}`} alt="" loading="lazy" onError={() => setFailed(true)} /> : <span className={styles.empty}>{failed ? 'Мініатюра недоступна' : 'Переглянути зображення'}</span>
+  return !failed ? <img src={`/${item.thumbnail?.path ?? item.path}`} alt="" loading="lazy" onError={() => setFailed(true)} /> : <span className={styles.empty}>Зображення недоступне</span>
 }
 
 export function ImageGallery({ items, primaryId, layout = 'grid' }: { items: Media[]; primaryId?: string; layout?: 'grid' | 'details' }) {

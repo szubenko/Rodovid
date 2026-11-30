@@ -32,7 +32,7 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
   const [dragging, setDragging] = useState(false)
   const family = useFamily()
   const matchNames = useMemo(() => photoPersonMentionMatcher(family), [family])
-  const regularPhotos = branchChanged ? (branch === 'kernytski' ? collectFamilyPhotos(family) : []) : photos
+  const regularPhotos = branchChanged ? collectFamilyPhotos(family, branch) : photos
   const unidentifiedPhotos = collectUnidentifiedPhotos(family, branch, regularPhotos)
   const visiblePhotos = showUnidentified ? unidentifiedPhotos : regularPhotos
   const photo = visiblePhotos[current]
@@ -86,7 +86,7 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
           if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); event.currentTarget.value = String(current + 1); event.currentTarget.blur() }
         }}
       /> : '0'} / <span>{visiblePhotos.length}</span></div>
-        {showFilters && !albumPage && <label className={styles.branch}>Родина <select value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = nextBranch === 'kernytski' ? collectFamilyPhotos(family) : []; const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option></select></label>}
+        {showFilters && !albumPage && <label className={styles.branch}>Родина <select value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = collectFamilyPhotos(family, nextBranch); const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option></select></label>}
       </div>
       {showFilters && <label className={styles.unidentified}><input type="checkbox" checked={showUnidentified} onChange={event => { const checked = event.target.checked; setShowUnidentified(checked); select(0, checked ? unidentifiedPhotos : regularPhotos, branch, checked) }} />Не ідентиковані фотографії</label>}
       {!albumPage && <div className={styles.actions}>

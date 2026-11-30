@@ -20,7 +20,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
   const [params, setParams] = useSearchParams()
   const branch = params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
   const heading = useRef<HTMLHeadingElement>(null)
-  const photos = branch === 'kernytski' ? collectFamilyPhotos(family) : []
+  const photos = collectFamilyPhotos(family, branch)
   const unidentified = params.get('unidentified') === '1'
   const visiblePhotos = unidentified ? collectUnidentifiedPhotos(family, branch, photos) : photos
   const photoId = params.get('photo')

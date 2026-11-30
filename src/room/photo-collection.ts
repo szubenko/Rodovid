@@ -1,6 +1,7 @@
 import type { FamilyData, Media } from '../data/schema'
 import { sortPhotosChronologically } from './photo-chronology'
 import { photoDescriptionParts, photoDisplayDescription, photoYear } from './photo-description'
+import { memoryBranchPeople, type MemoryBranch } from './memory-branches'
 
 export type CollectedPhoto = { media: Media; descriptions: string[]; personIds: string[] }
 
@@ -34,10 +35,12 @@ export function photoCollectionCaption(photo: CollectedPhoto) {
   return { title, dates, descriptions: [...new Set(descriptions)] }
 }
 
-export function collectFamilyPhotos(family: FamilyData): CollectedPhoto[] {
+export function collectFamilyPhotos(family: FamilyData, branch?: MemoryBranch): CollectedPhoto[] {
   const mediaById = new Map(family.media.map(item => [item.id, item]))
   const photos = new Map<string, CollectedPhoto>()
+  const branchPeople = branch ? memoryBranchPeople(family, branch) : undefined
   for (const person of family.people) for (const id of person.photoIds) {
+    if (branchPeople && !branchPeople.has(person.id)) continue
     const media = mediaById.get(id)
     if (!media?.mimeType.startsWith('image/') || media.unidentifiedPhotoBranch) continue
     const key = media.sha256 ?? media.path

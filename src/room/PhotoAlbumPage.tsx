@@ -9,7 +9,6 @@ import styles from './PhotoCollectionPage.module.css'
 
 export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavigation?: boolean }) {
   const family = useFamily()
-  const photos = useMemo(() => collectFamilyPhotos(family), [family])
   useEffect(() => { document.title = `Фотоальбом — ${family.config.title}` }, [family.config.title])
   const [toolbarTarget, setToolbarTarget] = useState<HTMLDivElement | null>(null)
   const navigate = useNavigate()
@@ -19,7 +18,7 @@ export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavig
   const unidentified = params.get('unidentified') === '1'
   const viewerOpen = params.get('viewer') === '1'
   const selectedId = params.get('photo')
-  const regularPhotos = branch === 'kernytski' ? photos : []
+  const regularPhotos = useMemo(() => collectFamilyPhotos(family, branch), [family, branch])
   const visiblePhotos = unidentified ? collectUnidentifiedPhotos(family, branch, regularPhotos) : regularPhotos
   const index = Math.max(0, visiblePhotos.findIndex(photo => photo.media.id === selectedId))
   const currentId = visiblePhotos[index]?.media.id

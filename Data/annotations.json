@@ -411,7 +411,9 @@
       "id": "person-media-i2",
       "personId": "I2",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-71420e1227dc"
+        "media-unidentified-stara-ropa-teshcha-71420e1227dc",
+        "chapliivka-added-b21811e5c109b4f0",
+        "chapliivka-added-d8866e50fbe609b4"
       ]
     },
     {
@@ -922,7 +924,26 @@
       "personId": "I27",
       "photoIds": [
         "chapliivka-school-report-1",
-        "chapliivka-school-report-2"
+        "chapliivka-school-report-2",
+        "chapliivka-added-969f33b5c1cd81e0",
+        "chapliivka-added-1e67a11f83c248e7",
+        "chapliivka-added-5fe5b7ad6e0c4bc5",
+        "chapliivka-added-d836ee0ec30da85b",
+        "chapliivka-added-0a0ac23c2b63a00b",
+        "chapliivka-added-16e0f43eb83a6731",
+        "chapliivka-added-8b618e68b7d180e4",
+        "chapliivka-added-9a9798dac616473e",
+        "chapliivka-added-3bb4eae53d719391",
+        "chapliivka-added-dd367786671a28d0",
+        "chapliivka-added-0ecde78ba2e628ca",
+        "chapliivka-added-245e0b5376f10647"
+      ]
+    },
+    {
+      "id": "person-media-chapliivka-i5",
+      "personId": "I5",
+      "photoIds": [
+        "chapliivka-added-d656bef6d922cfcf"
       ]
     }
   ],
@@ -13642,8 +13663,8 @@
         "height": 1074
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img065",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
+      "description": "На фото — Яков Зубенко та його двоюрідний брат, дід Опанас (з 1 оком).",
       "provenance": [
         {
           "kind": "supplement",
@@ -13775,8 +13796,7 @@
         "height": 1085
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img070 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13794,8 +13814,7 @@
         "height": 1020
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img070",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13813,8 +13832,7 @@
         "height": 1455
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img071 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13832,8 +13850,7 @@
         "height": 1448
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img071 ( (2))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13851,8 +13868,7 @@
         "height": 1032
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img071",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13870,8 +13886,7 @@
         "height": 993
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img074 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13889,8 +13904,7 @@
         "height": 1576
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img074",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13908,8 +13922,7 @@
         "height": 995
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img075 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13927,8 +13940,7 @@
         "height": 999
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img075",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13965,8 +13977,7 @@
         "height": 1047
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img076",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -13984,8 +13995,7 @@
         "height": 1044
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img078 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -14003,8 +14013,7 @@
         "height": 1080
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img078",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -14041,8 +14050,7 @@
         "height": 1527
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img079 ( (2))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",
@@ -14060,8 +14068,7 @@
         "height": 1561
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img079 ( (3))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "",
       "provenance": [
         {
           "kind": "supplement",

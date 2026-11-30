@@ -5,6 +5,20 @@ const visit = (key: string, screen: MapScreen | 'person', personId: string, navi
   ({ type: 'visit', key, route: { screen, personId }, navigationType })
 
 describe('view history', () => {
+  it('keeps Усі and Усі 2 cameras and branches independent', () => {
+    let state = initialView('I1', 3, 'one', { screen: 'isi-relatives', personId: 'I1' }, .6)
+    state = viewReducer(state, { type: 'map', settings: { zoom: .7, collapsedAncestorIds: ['I2'] } })
+    const original = state.current.map
+    state = viewReducer(state, visit('two', 'isi-relatives-2', 'I1'))
+    expect(state.current.map).toMatchObject({ zoom: portraitMapBaseZoom })
+    expect(state.current.map.collapsedAncestorIds).toBeUndefined()
+    state = viewReducer(state, { type: 'map', settings: { zoom: .2, expandedChildPersonIds: ['I1'] } })
+    const copy = state.current.map
+    state = viewReducer(state, visit('one-again', 'isi-relatives', 'I1'))
+    expect(state.current.map).toEqual(original)
+    state = viewReducer(state, visit('two-again', 'isi-relatives-2', 'I1'))
+    expect(state.current.map).toEqual(copy)
+  })
   it('keeps old and new relatives cameras and folds independent when switching tabs', () => {
     let state = initialView('I1', 3, 'old', { screen: 'relatives', personId: 'I1' })
     state = viewReducer(state, { type: 'map', settings: { zoom: .7, collapsedSiblingIds: ['I32'] } })

@@ -40,7 +40,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
     : part.text)
   const returnTo: unknown = (location.state as { returnTo?: unknown } | null)?.returnTo
   const fromMemories = typeof returnTo === 'string' && /^\/memories(?:\?[^#]*)?$/.test(returnTo)
-  const hasReturn = typeof returnTo === 'string' && (fromMemories || (/^\/(?:person|tree|horizontal|vertical|vertical-design|isi-relatives|vertical-minimal|relatives|relatives-2)\/I\d+$/.test(returnTo) && family.people.some(person => person.id === returnTo.split('/').at(-1))))
+  const hasReturn = typeof returnTo === 'string' && (fromMemories || (/^\/(?:person|tree|horizontal|vertical|vertical-design|isi-relatives|isi-relatives-2|vertical-minimal|relatives|relatives-2)\/I\d+$/.test(returnTo) && family.people.some(person => person.id === returnTo.split('/').at(-1))))
   useEffect(() => {
     document.title = `Фотогалерея — ${family.config.title}`
     heading.current?.focus()

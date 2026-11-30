@@ -78,7 +78,7 @@ export function RadialMap({ personId, fitToViewport = false }: { personId: strin
     if (!svg.current) return
     setExportState('exporting')
     try {
-      await downloadSvgAsPng(svg.current, `rodovid-${personId}.png`, 3 / layout.textScale)
+      await downloadSvgAsPng(svg.current, `rodovid-${personId}.png`, 4 / layout.textScale)
       setExportState('saved')
     } catch {
       setExportState('error')

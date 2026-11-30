@@ -1,4 +1,32 @@
 import { expect, test, type Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+
+test('PNG вкладки «Усі» зберігає повну схему з підвищеною роздільністю', async ({ page }) => {
+  await page.goto('/isi-relatives/I1')
+  const drawing = page.locator('[data-layer="coordinates"]')
+  await expect(page.locator('[data-person-id="I1"]').first()).toBeVisible()
+  const { width, height } = await drawing.evaluate(element => {
+    const bounds = (element as SVGGraphicsElement).getBBox()
+    return { width: bounds.width + 48, height: bounds.height + 48 }
+  })
+  const pending = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Зберегти PNG', exact: true }).click()
+  const download = await pending
+  const file = readFileSync((await download.path())!)
+  const scale = Math.min(4, 32_000 / Math.max(width, height), Math.sqrt(260_000_000 / (width * height)))
+  const oldScale = Math.min(4, 32_000 / Math.max(width, height), Math.sqrt(200_000_000 / (width * height)))
+  expect(scale).toBeGreaterThan(oldScale)
+  expect(file.readUInt32BE(16)).toBe(Math.round(width * scale))
+  expect(file.readUInt32BE(20)).toBe(Math.round(height * scale))
+  const svgPending = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Зберегти SVG', exact: true }).click()
+  const svgDownload = await svgPending
+  expect(svgDownload.suggestedFilename()).toBe('rodovid-isi-relatives-I1.svg')
+  const svg = readFileSync((await svgDownload.path())!, 'utf8')
+  expect(svg).toContain('viewBox=')
+  expect(svg).toContain('data-person-id="I1"')
+  expect(svg).toContain('<text')
+})
 
 function cardBounds(page: Page, id: string) {
   return page.locator(`[data-person-id="${id}"] rect`).first().evaluate(el => {

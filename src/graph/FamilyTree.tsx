@@ -15,7 +15,7 @@ import { useMapViewport } from './useMapViewport'
 import { useMapExpansion } from './useMapExpansion'
 import { fitCamera, formatCameraZoom, maxZoom, minZoom, scaleCamera } from './camera'
 import { closestRelationship } from './closest-relationship'
-import { downloadSvgAsPng } from './export-png'
+import { downloadDiagramAsSvg, downloadSvgAsPng } from './export-png'
 import shared from './RadialMap.module.css'
 import styles from './FamilyTree.module.css'
 import { PersonTooltip } from './PersonTooltip'
@@ -90,6 +90,7 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
   const { width, height } = useMapViewport(container)
   const { expanded, toggleExpansion } = useMapExpansion(container)
   const [exportState, setExportState] = useState<'idle' | 'exporting' | 'saved' | 'error'>('idle')
+  const [exportFormat, setExportFormat] = useState<'PNG' | 'SVG'>('PNG')
   const prefix = useId()
   const graph = useMemo(() => buildFamilyGraph(family), [family])
   const separateHalfSiblings = vertical && !includeRelatives
@@ -217,11 +218,13 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
     const collapsed = settings.collapsedAncestorIds ?? []
     changeBranches(id, { collapsedAncestorIds: collapsed.includes(id) ? collapsed.filter(person => person !== id) : [...collapsed, id] })
   }
-  const savePng = async () => {
+  const saveImage = async (format: 'PNG' | 'SVG') => {
     if (!svg.current) return
+    setExportFormat(format)
     setExportState('exporting')
     try {
-      await downloadSvgAsPng(svg.current, `rodovid-${mapScreen}-${personId}.png`)
+      if (format === 'SVG') await downloadDiagramAsSvg(svg.current, `rodovid-${mapScreen}-${personId}.svg`)
+      else await downloadSvgAsPng(svg.current, `rodovid-${mapScreen}-${personId}.png`)
       setExportState('saved')
     } catch { setExportState('error') }
   }
@@ -238,7 +241,8 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
         width: layout.width, height: layout.height }, width, height) })}>Вмістити карту</button>
       <button onClick={() => dispatch({ type: 'map', settings: { zoom: 1, pan: { x: 0, y: 0 } } })}>До центру</button>
       <button onClick={toggleExpansion} aria-pressed={expanded}>{expanded ? 'Згорнути діаграму' : 'На весь екран'}</button>
-      <button onClick={() => { void savePng() }} disabled={exportState === 'exporting'}>{exportState === 'exporting' ? 'Готуємо PNG…' : 'Зберегти PNG'}</button>
+      <button onClick={() => { void saveImage('PNG') }} disabled={exportState === 'exporting'}>{exportState === 'exporting' && exportFormat === 'PNG' ? 'Готуємо PNG…' : 'Зберегти PNG'}</button>
+      {isiRelatives && <button onClick={() => { void saveImage('SVG') }} disabled={exportState === 'exporting'}>{exportState === 'exporting' && exportFormat === 'SVG' ? 'Готуємо SVG…' : 'Зберегти SVG'}</button>}
       {isiRelatives && <label className={styles.expandAll}>
         <input type="checkbox" checked={allBranchesOpen} onChange={event => toggleAllBranches(event.target.checked)} />
         Розгорнути
@@ -250,8 +254,8 @@ export function FamilyTree({ personId, orientation, includeRelatives = false, fu
         {Array.from({ length: maxGenerations }, (_, index) => index + 1).map(depth => <option key={depth} value={depth}>{depth}</option>)}
       </select></>}
     </div>
-    {exportState !== 'idle' && <p className={shared.exportStatus} role="status">{exportState === 'exporting' ? 'Створюємо PNG високої якості…'
-      : exportState === 'saved' ? 'PNG збережено у файл.' : 'Не вдалося створити PNG. Спробуйте ще раз.'}</p>}
+    {exportState !== 'idle' && <p className={shared.exportStatus} role="status">{exportState === 'exporting' ? `Створюємо ${exportFormat} високої якості…`
+      : exportState === 'saved' ? `${exportFormat} збережено у файл.` : `Не вдалося створити ${exportFormat}. Спробуйте ще раз.`}</p>}
     <div ref={container} className={styles.canvas} data-map-viewport>
       <svg ref={svg} viewBox={`0 0 ${width} ${height}`} role="group" aria-label={`${title}: ${labels.get(personId)}`}>
         {!minimalCards && <defs><PersonCardArtwork id={`${prefix}-skin-artwork`} skins={visibleSkins} /></defs>}

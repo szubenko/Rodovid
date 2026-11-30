@@ -61,7 +61,7 @@ test('downloads the entire diagram including offscreen branches independently of
   }
   const file = await save('full-diagram.png')
   expect(file.subarray(0, 8)).toEqual(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]))
-  const exportScale = Math.min(3, 12_000 / Math.max(size.width, size.height), Math.sqrt(32_000_000 / (size.width * size.height)))
+  const exportScale = Math.min(4, 32_000 / Math.max(size.width, size.height), Math.sqrt(260_000_000 / (size.width * size.height)))
   expect(file.readUInt32BE(16)).toBe(Math.round(size.width * exportScale))
   expect(file.readUInt32BE(20)).toBe(Math.round(size.height * exportScale))
 

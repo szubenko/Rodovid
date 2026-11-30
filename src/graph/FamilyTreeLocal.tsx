@@ -7,6 +7,7 @@ import { EvidenceForTarget } from '../room/Evidence'
 import { availableGenerations, buildFamilyGraph, directLinePersonIds, projectFamily } from './projection'
 import { layoutTree, type TreeOrientation } from './tree-layout'
 import { layoutRelatives } from './relatives-layout-local'
+import { tryLocalChildren } from './local-children-layout'
 import { projectAllRelatives } from './all-relatives-projection'
 import { ancestorPersonIds, availableVerticalGenerations, hiddenChildrenOutsideSiblingBranches, projectVerticalFamily, siblingBranches, siblingPersonIds } from './vertical-projection'
 import { lifeYears, relationshipName } from './presentation'
@@ -59,11 +60,15 @@ function createTextMeasure() {
 
 function createRelativeLayout(graph: Parameters<typeof layoutRelatives>[1], labels: Map<string, string>, dates: Map<string, string>, measure: Parameters<typeof layoutRelatives>[4]) {
   const cache = new Map<string, ReturnType<typeof layoutRelatives>>()
-  return (next: Parameters<typeof layoutRelatives>[0], line: ReadonlySet<string>, options: Parameters<typeof layoutRelatives>[6]) => {
+  return (next: Parameters<typeof layoutRelatives>[0], line: ReadonlySet<string>, options: Parameters<typeof layoutRelatives>[6],
+    expansion?: { previous: ReturnType<typeof layoutRelatives>; ownerId: string }) => {
     const key = JSON.stringify([next, [...line], options])
     let result = cache.get(key)
     if (!result) {
-      result = layoutRelatives(next, graph, labels, dates, measure, line, options)
+      const local = expansion && options
+        ? tryLocalChildren(expansion.previous, next, expansion.ownerId, graph, options, labels, dates, measure)
+        : undefined
+      result = local ?? layoutRelatives(next, graph, labels, dates, measure, line, options)
       if (cache.size >= 8) cache.delete(cache.keys().next().value!)
       cache.set(key, result)
     }
@@ -199,7 +204,9 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
         ? changes.expandedHalfSiblingParentIds ?? expandedHalfParents : undefined,
       collapsedAncestorPersonIds: collapsedAncestors,
     })
-    const nextLayout = relativeLayout(nextProjection, directLine, portraitLayout)
+    const openingChildren = changes.expandedChildPersonIds?.includes(id) && !expandedChildren.includes(id)
+    const nextLayout = relativeLayout(nextProjection, directLine, portraitLayout,
+      openingChildren ? { previous: layout, ownerId: id } : undefined)
     const before = layout.nodes.find(node => node.personId === id)!
     const after = nextLayout.nodes.find(node => node.personId === id)!
     const nextCenter = nextLayout.nodes.find(node => node.lane === 'center')!

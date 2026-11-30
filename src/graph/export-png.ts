@@ -75,7 +75,7 @@ async function embedImages(svg: SVGSVGElement) {
   }))
 }
 
-export async function downloadSvgAsPng(svg: SVGSVGElement, fileName: string, pixelsPerUnit = 3) {
+async function prepareDiagram(svg: SVGSVGElement) {
   // Bounds in drawing coordinates include sectors outside the screen and ignore
   // the parent camera's pan/zoom. Change only the exported copy, not the live map.
   const { copy, bounds } = snapshotDiagram(svg)
@@ -87,10 +87,31 @@ export async function downloadSvgAsPng(svg: SVGSVGElement, fileName: string, pix
   copy.setAttribute('viewBox', `${bounds.x - padding} ${bounds.y - padding} ${width} ${height}`)
   copy.setAttribute('width', String(width))
   copy.setAttribute('height', String(height))
+  return { copy, width, height }
+}
+
+function downloadBlob(blob: Blob, fileName: string) {
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = fileName
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(url), 0)
+}
+
+export async function downloadDiagramAsSvg(svg: SVGSVGElement, fileName: string) {
+  const { copy } = await prepareDiagram(svg)
+  const background = getComputedStyle(svg.parentElement ?? svg).backgroundColor
+  copy.style.backgroundColor = background === 'rgba(0, 0, 0, 0)' ? '#dcdede' : background
+  downloadBlob(new Blob([new XMLSerializer().serializeToString(copy)], { type: 'image/svg+xml;charset=utf-8' }), fileName)
+}
+
+export async function downloadSvgAsPng(svg: SVGSVGElement, fileName: string, pixelsPerUnit = 4) {
+  const { copy, width, height } = await prepareDiagram(svg)
 
   // Keep labels crisp even in an edition that initially fits the drawing to
   // the screen. Cap both dimensions and area to bound canvas memory usage.
-  const scale = Math.min(pixelsPerUnit, 12_000 / Math.max(width, height), Math.sqrt(32_000_000 / (width * height)))
+  const scale = Math.min(pixelsPerUnit, 32_000 / Math.max(width, height), Math.sqrt(260_000_000 / (width * height)))
   const canvas = document.createElement('canvas')
   canvas.width = Math.max(1, Math.round(width * scale))
   canvas.height = Math.max(1, Math.round(height * scale))
@@ -103,10 +124,5 @@ export async function downloadSvgAsPng(svg: SVGSVGElement, fileName: string, pix
   const image = await svgImage(new XMLSerializer().serializeToString(copy))
   context.drawImage(image, 0, 0, canvas.width, canvas.height)
 
-  const url = URL.createObjectURL(await pngBlob(canvas))
-  const link = document.createElement('a')
-  link.href = url
-  link.download = fileName
-  link.click()
-  setTimeout(() => URL.revokeObjectURL(url), 0)
+  downloadBlob(await pngBlob(canvas), fileName)
 }

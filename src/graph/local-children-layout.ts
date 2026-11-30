@@ -1,0 +1,111 @@
+import type { layoutRelatives, RelativeLayoutOptions, RelativeNode } from './relatives-layout-local'
+import type { FamilyGraph } from './projection'
+import { labelBlock, type TextMeasure } from './text-block'
+
+type Layout = ReturnType<typeof layoutRelatives>
+type Projection = Parameters<typeof layoutRelatives>[0]
+type Box = { left: number; right: number; top: number; bottom: number }
+
+function cardBox(node: RelativeNode): Box {
+  return { left: node.x - node.width / 2, right: node.x + node.width / 2,
+    top: node.y - node.height / 2, bottom: node.y + node.height / 2 }
+}
+
+function intersects(a: Box, b: Box, gap = 8) {
+  return a.left <= b.right + gap && b.left <= a.right + gap && a.top <= b.bottom + gap && b.top <= a.bottom + gap
+}
+
+// The router emits absolute M/H/V paths, including separate M commands at crossing gaps.
+function pathBoxes(path: string): Box[] {
+  const boxes: Box[] = []
+  let x = 0, y = 0
+  for (const match of path.matchAll(/([MHV])([^MHV]+)/g)) {
+    const values = match[2]!.trim().split(',').map(Number)
+    const nextX = match[1] === 'V' ? x : values[0]!
+    const nextY = match[1] === 'H' ? y : values.at(-1)!
+    if (match[1] !== 'M') boxes.push({ left: Math.min(x, nextX), right: Math.max(x, nextX),
+      top: Math.min(y, nextY), bottom: Math.max(y, nextY) })
+    x = nextX
+    y = nextY
+  }
+  return boxes
+}
+
+/** Attach a single newly visible family to the existing drawing when its cards and lines fit. */
+export function tryLocalChildren(previous: Layout, next: Projection, ownerId: string, graph: FamilyGraph,
+  options: RelativeLayoutOptions, labels: ReadonlyMap<string, string>, dates: ReadonlyMap<string, string>, measure: TextMeasure): Layout | undefined {
+  const owner = previous.nodes.find(node => node.personId === ownerId)
+  const group = next.childGroups?.find(item => item.personId === ownerId && item.insertRow)
+  if (!owner || !group) return
+  const partners = group.addedOtherParentIds ?? []
+  if (partners.length > 1) return
+  const old = new Map(previous.nodes.map(node => [node.appearanceId, node]))
+  const added = next.appearances.filter(node => !old.has(node.appearanceId))
+  const children = group.addedPersonIds
+  const expected = new Set([...children, ...partners])
+  if (!added.length || added.length !== expected.size || added.some(node => !expected.has(node.personId))
+    || next.appearances.length !== old.size + added.length) return
+
+  const scale = options.lateralScale ?? 1
+  const width = options.cardWidth * scale, height = options.cardHeight * scale
+  const partnerSide = graph.sexByPerson.get(ownerId) === 'F' ? -1 : 1
+  const partnerX = owner.x + partnerSide * ((owner.width + width) / 2 + options.spouseGap)
+  const center = partners.length ? (owner.x + partnerX) / 2 : owner.x
+  const row = previous.nodes.find(node => node.generation === owner.generation + 1)
+  const top = row ? cardBox(row).top : cardBox(owner).top + options.cardHeight + options.minimumRowGap
+  const join = cardBox(owner).bottom + options.joinOffset
+  const bus = join + options.joinOffset
+  if (top <= bus + 8) return
+  const fresh = added.map(node => {
+    const partner = partners.includes(node.personId)
+    const x = partner ? partnerX : center + (children.indexOf(node.personId) - (children.length - 1) / 2) * (width + options.familyGap)
+    const block = labelBlock(labels.get(node.personId) ?? '', dates.get(node.personId) ?? '', 20, 18, measure, 264)
+    return { ...node, x, y: (partner ? cardBox(owner).top : top) + height / 2, width, height,
+      generation: owner.generation + (partner ? 0 : 1), text: { width: block.width * scale, height: block.height * scale,
+        lines: block.lines.map(line => ({ ...line, y: line.y * scale, fontSize: line.fontSize * scale })) } }
+  })
+  const boxes = fresh.map(cardBox)
+  if (boxes.some(box => box.left < 8 || previous.nodes.some(node => intersects(box, cardBox(node))))) return
+  const byId = new Map([...previous.nodes, ...fresh].map(node => [node.appearanceId, node]))
+  const priorEdges = new Map(previous.edges.map(edge => [edge.relationshipId, edge]))
+  const edges: Layout['edges'] = []
+  const newSegments: Box[] = []
+  let retained = 0
+  for (const edge of next.edges) {
+    const prior = priorEdges.get(edge.relationshipId)
+    if (prior) {
+      if (edge.fromAppearanceId !== prior.fromAppearanceId || edge.toAppearanceId !== prior.toAppearanceId) return
+      edges.push(prior)
+      retained++
+      continue
+    }
+    const from = byId.get(edge.fromAppearanceId)!, to = byId.get(edge.toAppearanceId)!
+    const kind = graph.relationships.get(edge.relationshipId)!.kind
+    const parent = (id: string) => id === ownerId || partners.includes(id)
+    let path: string
+    if (kind === 'spouse' && parent(from.personId) && parent(to.personId)) {
+      path = `M${from.x},${cardBox(from).bottom} V${join} H${to.x} V${cardBox(to).bottom}`
+    } else if (kind === 'parent-child' && parent(from.personId) && children.includes(to.personId)) {
+      // Multiple unions require distinct ports; use the full router for mixed parentage.
+      if (partners.length && ![ownerId, partners[0]].every(id =>
+        graph.neighbors.get(to.personId)?.some(link => link.direction === 'parents' && link.personId === id))) return
+      path = `M${from.x},${cardBox(from).bottom} V${join} H${center} V${bus} H${to.x} V${top}`
+    } else return
+    newSegments.push(...pathBoxes(path))
+    edges.push({ ...edge, path })
+  }
+  if (retained !== previous.edges.length) return
+  const occupied = previous.nodes.filter(node => node !== owner).map(cardBox)
+  if (newSegments.some(segment => occupied.some(box => intersects(segment, box)))) return
+  for (const edge of previous.edges) {
+    if (pathBoxes(edge.path).some(segment => boxes.some(box => intersects(segment, box))
+      || newSegments.some(other => intersects(segment, other)))) return
+  }
+  // Refresh projection metadata (including the owner's controls) while retaining visual generations.
+  const nodes = next.appearances.map(node => {
+    const placed = byId.get(node.appearanceId)!
+    return { ...placed, ...node, generation: placed.generation }
+  })
+  return { nodes, edges, width: Math.max(previous.width, ...boxes.map(box => box.right + 28)),
+    height: Math.max(previous.height, ...boxes.map(box => box.bottom + 80)) }
+}

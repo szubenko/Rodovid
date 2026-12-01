@@ -19,7 +19,7 @@
 .previous { left: 8px; } .next { right: 8px; }
 .description { flex: 0 0 min(32%, 420px); overflow: auto; padding: 30px; color: #243b34; background: #f8faf4; overflow-wrap: anywhere; }
 .description h2 { margin: 0 0 18px; color: #35512b; font: 400 23px/1.35 var(--font-heading); }
-.description a { color: inherit; text-decoration: underline; text-decoration-color: #97af8d; }
+.description a { color: inherit; text-decoration: none; }
 .date { color: #58714f; font: 17px/1.4 var(--font-heading); }
 .body { white-space: pre-wrap; font: 17px/1.5 var(--font-heading); }
 @media (max-width: 760px) {

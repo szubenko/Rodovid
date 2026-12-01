@@ -114,3 +114,14 @@ it('only includes explicitly marked unlinked photos for the selected family, wit
   expect(collectUnidentifiedPhotos(family, 'zubenko', [{ media: unknown, descriptions: [], personIds: [] }])).toEqual([])
   expect(familyDataSchema.safeParse({ ...family, media: [...family.media, { ...unknown, id: 'bad', mimeType: 'application/pdf' }] }).success).toBe(false)
 })
+
+
+it('honors an explicit gallery branch for a photo linked across families', () => {
+  const family = familyDataSchema.parse(familyData)
+  const id = 'media-unidentified-stara-ropa-teshcha-71420e1227dc'
+  const media = family.media.find(item => item.id === id)!
+  media.identifiedPhotoBranch = 'kernytski'
+  expect(collectFamilyPhotos(family, 'kernytski').some(photo => photo.media.id === id)).toBe(true)
+  expect(collectFamilyPhotos(family, 'zubenko').some(photo => photo.media.id === id)).toBe(false)
+  expect(family.people.find(person => person.id === 'I2')!.photoIds).toContain(id)
+})

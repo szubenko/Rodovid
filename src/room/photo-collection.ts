@@ -42,13 +42,18 @@ export function collectFamilyPhotos(family: FamilyData, branch?: MemoryBranch): 
   for (const person of family.people) for (const id of person.photoIds) {
     if (branchPeople && !branchPeople.has(person.id)) continue
     const media = mediaById.get(id)
-    if (!media?.mimeType.startsWith('image/') || media.unidentifiedPhotoBranch) continue
+    if (!media?.mimeType.startsWith('image/') || media.unidentifiedPhotoBranch || (branch && media.identifiedPhotoBranch && media.identifiedPhotoBranch !== branch)) continue
     const key = media.sha256 ?? media.path
     const photo = photos.get(key) ?? { media, descriptions: [], personIds: [] }
     const description = photoDisplayDescription(media.description ?? '')
     if (description && !photo.descriptions.includes(description)) photo.descriptions.push(description)
     if (!photo.personIds.includes(person.id)) photo.personIds.push(person.id)
     photos.set(key, photo)
+  }
+  for (const media of family.media) {
+    if (!media.identifiedPhotoBranch || (branch && media.identifiedPhotoBranch !== branch) || !media.mimeType.startsWith('image/')) continue
+    const key = media.sha256 ?? media.path
+    if (!photos.has(key)) photos.set(key, { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
   }
   const byMedia = new Map([...photos.values()].map(photo => [photo.media, photo]))
   return sortPhotosChronologically([...byMedia.keys()]).map(media => byMedia.get(media)!)

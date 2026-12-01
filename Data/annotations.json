@@ -413,7 +413,10 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "chapliivka-added-b21811e5c109b4f0",
-        "chapliivka-added-d8866e50fbe609b4"
+        "chapliivka-added-d8866e50fbe609b4",
+        "chapliivka-added-29a68567896b230eaca4",
+        "chapliivka-added-d9a7cbfee1bade6f00f5",
+        "chapliivka-added-3ec92ec491a5af5d4efd"
       ]
     },
     {
@@ -430,7 +433,19 @@
       "personId": "I216",
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-i216-nataliia-avatar"
+        "media-i216-nataliia-avatar",
+        "chapliivka-added-a60f6b0a2ca4098085d9",
+        "chapliivka-added-1ed84071b80809d557d0",
+        "chapliivka-added-d6f4bde2af40578cbe60",
+        "chapliivka-added-b52567f86390431a0523",
+        "chapliivka-added-5f489dbd43ae60c326f7",
+        "chapliivka-added-8e361b9d1515ca4e86a7",
+        "chapliivka-added-af856582e3f903ef19c1",
+        "chapliivka-added-c46d22f0421585014228",
+        "chapliivka-added-95a8ac08513e0b43c00f",
+        "chapliivka-added-dc79f4d54f18aa7da485",
+        "chapliivka-added-27c832ef95247f712a36",
+        "chapliivka-added-4cfabecc4507c5b02de4"
       ],
       "portraitId": "media-i216-nataliia-avatar"
     },
@@ -781,7 +796,20 @@
       "personId": "I3",
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
+        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
+        "chapliivka-added-d06ace22b114883fcd75",
+        "chapliivka-added-29a68567896b230eaca4",
+        "chapliivka-added-6a7e006b91721773ec32",
+        "chapliivka-added-25ff236016eb6d6c0506",
+        "chapliivka-added-a60f6b0a2ca4098085d9",
+        "chapliivka-added-3f08b41a8129bad3e5f5",
+        "chapliivka-added-1ed84071b80809d557d0",
+        "chapliivka-added-b52567f86390431a0523",
+        "chapliivka-added-5f489dbd43ae60c326f7",
+        "chapliivka-added-8e361b9d1515ca4e86a7",
+        "chapliivka-added-c46d22f0421585014228",
+        "chapliivka-added-dc79f4d54f18aa7da485",
+        "chapliivka-added-4cfabecc4507c5b02de4"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -936,14 +964,69 @@
         "chapliivka-added-3bb4eae53d719391",
         "chapliivka-added-dd367786671a28d0",
         "chapliivka-added-0ecde78ba2e628ca",
-        "chapliivka-added-245e0b5376f10647"
+        "chapliivka-added-245e0b5376f10647",
+        "chapliivka-added-d06ace22b114883fcd75",
+        "chapliivka-added-25ff236016eb6d6c0506",
+        "chapliivka-added-3f08b41a8129bad3e5f5",
+        "chapliivka-added-f93607fee15582406cd7",
+        "chapliivka-added-e79db1e6f68d78622472",
+        "chapliivka-added-d9ceca4a59a2cff75c7b",
+        "chapliivka-added-095a694be0515ab4c7a9",
+        "chapliivka-added-c56ef5fd0dde0471d505",
+        "chapliivka-added-2bacba3f7550f0f4c60f"
       ]
     },
     {
       "id": "person-media-chapliivka-i5",
       "personId": "I5",
       "photoIds": [
-        "chapliivka-added-d656bef6d922cfcf"
+        "chapliivka-added-d656bef6d922cfcf",
+        "chapliivka-added-520a2426a0897f17ec22",
+        "chapliivka-added-768d7ac636eab8bef2ba",
+        "chapliivka-added-6a7e006b91721773ec32",
+        "chapliivka-added-401dbf53d208e9a5ffb4",
+        "chapliivka-added-a60f6b0a2ca4098085d9",
+        "chapliivka-added-d9ceca4a59a2cff75c7b",
+        "chapliivka-added-c56ef5fd0dde0471d505",
+        "chapliivka-added-af856582e3f903ef19c1",
+        "chapliivka-added-c46d22f0421585014228",
+        "chapliivka-added-d9b49340a8908e5ccd88",
+        "chapliivka-added-fe5b3243cebc1f59c5f8",
+        "chapliivka-added-b5f8e236a39b2736816f"
+      ]
+    },
+    {
+      "id": "person-media-photos-i1",
+      "personId": "I1",
+      "photoIds": [
+        "chapliivka-added-d06ace22b114883fcd75",
+        "chapliivka-added-6a7e006b91721773ec32",
+        "chapliivka-added-944eee982d0b8f46e634",
+        "chapliivka-added-1ed84071b80809d557d0",
+        "chapliivka-added-43b6997bcafb8bfb588c",
+        "chapliivka-added-b52567f86390431a0523",
+        "chapliivka-added-5f489dbd43ae60c326f7",
+        "chapliivka-added-8e361b9d1515ca4e86a7",
+        "chapliivka-added-af856582e3f903ef19c1",
+        "chapliivka-added-c46d22f0421585014228",
+        "chapliivka-added-95a8ac08513e0b43c00f",
+        "chapliivka-added-df71848f695570f9fb22",
+        "chapliivka-added-dc79f4d54f18aa7da485",
+        "chapliivka-added-27c832ef95247f712a36",
+        "chapliivka-added-4cfabecc4507c5b02de4"
+      ]
+    },
+    {
+      "id": "person-media-photos-i4",
+      "personId": "I4",
+      "photoIds": [
+        "chapliivka-added-6a7e006b91721773ec32",
+        "chapliivka-added-944eee982d0b8f46e634",
+        "chapliivka-added-a60f6b0a2ca4098085d9",
+        "chapliivka-added-c46d22f0421585014228",
+        "chapliivka-added-27c832ef95247f712a36",
+        "chapliivka-added-d9b49340a8908e5ccd88",
+        "chapliivka-added-fe5b3243cebc1f59c5f8"
       ]
     }
   ],
@@ -6374,6 +6457,7 @@
       "title": "Сімейна фотографія",
       "description": "Михайло Чабан\nОля Іванівна Керницька\nІрина Іванівна Керницька\nПетр Зубенко\nОксана Іванівна Керницька\nЛюбов Іванівна Керницька\nІван Керницький\nМарія Степанівна Чабан\nНаталія Іванівна\nНаталія Зубенко\nБогачево, приблизно 1987 рік",
       "photoPlace": "Богачево",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14112,6 +14196,1802 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "chapliivka-added-bbb8f71b825c0a59"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-85eebfca98f0e32ac3e7",
+      "path": "assets/photos/chapliivka-added-85eebfca98f0e32ac3e7.png",
+      "sha256": "85eebfca98f0e32ac3e73b84db3750792f12f2265cf09761ae4e8ae12d3269ce",
+      "dimensions": {
+        "width": 1528,
+        "height": 1029
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-85eebfca98f0e32ac3e7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-520a2426a0897f17ec22",
+      "path": "assets/photos/chapliivka-added-520a2426a0897f17ec22.png",
+      "sha256": "520a2426a0897f17ec2282a5ef66df6052f7388752ec36d1a3de7b03149a5c8e",
+      "dimensions": {
+        "width": 1058,
+        "height": 1487
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-520a2426a0897f17ec22"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-eb68cf5599c381dedac6",
+      "path": "assets/photos/chapliivka-added-eb68cf5599c381dedac6.png",
+      "sha256": "eb68cf5599c381dedac62694a36ddc96ba9511c6df77a7279c305721fb70154f",
+      "dimensions": {
+        "width": 1498,
+        "height": 1050
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-eb68cf5599c381dedac6"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-66a3141f324f3e225ff1",
+      "path": "assets/photos/chapliivka-added-66a3141f324f3e225ff1.png",
+      "sha256": "66a3141f324f3e225ff11b54e4d47c79d54782c857c678c1c74dc8d97afbbe40",
+      "dimensions": {
+        "width": 1474,
+        "height": 1067
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-66a3141f324f3e225ff1"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-059f26569376a3e550d6",
+      "path": "assets/photos/chapliivka-added-059f26569376a3e550d6.png",
+      "sha256": "059f26569376a3e550d6bb347da2328651775565d28f10a562432f33080a3ae5",
+      "dimensions": {
+        "width": 1489,
+        "height": 1056
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-059f26569376a3e550d6"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-c46b4520f7cb37998079",
+      "path": "assets/photos/chapliivka-added-c46b4520f7cb37998079.png",
+      "sha256": "c46b4520f7cb37998079d747082aa404138639e5dbb9cad0086b7555496fd556",
+      "dimensions": {
+        "width": 1083,
+        "height": 1452
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-c46b4520f7cb37998079"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-de1d1fb1586854be9734",
+      "path": "assets/photos/chapliivka-added-de1d1fb1586854be9734.png",
+      "sha256": "de1d1fb1586854be9734da8ce5ae919b98487bf77049b7d8d25fc76c4efc371e",
+      "dimensions": {
+        "width": 1050,
+        "height": 1498
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-de1d1fb1586854be9734"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-404fae1e248f08668cc4",
+      "path": "assets/photos/chapliivka-added-404fae1e248f08668cc4.png",
+      "sha256": "404fae1e248f08668cc484ee9c531e9cccb9b0ac7b875d821548908968c0cb4b",
+      "dimensions": {
+        "width": 1465,
+        "height": 1073
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-404fae1e248f08668cc4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-725ee2afde59baa06942",
+      "path": "assets/photos/chapliivka-added-725ee2afde59baa06942.png",
+      "sha256": "725ee2afde59baa0694250b2f597e68064be051af7a8b0cb5bd807b5f6eea497",
+      "dimensions": {
+        "width": 1131,
+        "height": 1391
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-725ee2afde59baa06942"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-9e5301c62636f3a71fb8",
+      "path": "assets/photos/chapliivka-added-9e5301c62636f3a71fb8.png",
+      "sha256": "9e5301c62636f3a71fb8d063b4e2f45ef68fcf82ceaed21a0c3925a83dce5a9b",
+      "dimensions": {
+        "width": 1479,
+        "height": 1063
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-9e5301c62636f3a71fb8"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-974684c7477ed34588e7",
+      "path": "assets/photos/chapliivka-added-974684c7477ed34588e7.png",
+      "sha256": "974684c7477ed34588e7e6a0ff0de903d11b56287603f098f386063916d29ecc",
+      "dimensions": {
+        "width": 1083,
+        "height": 1452
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-974684c7477ed34588e7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-db86e5d6ce2052171697",
+      "path": "assets/photos/chapliivka-added-db86e5d6ce2052171697.png",
+      "sha256": "db86e5d6ce20521716974f38cdb4bc72da55c9b2d9bbe8788147ae289752328d",
+      "dimensions": {
+        "width": 1508,
+        "height": 1043
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-db86e5d6ce2052171697"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-9ffa7e0f61e5a408b62c",
+      "path": "assets/photos/chapliivka-added-9ffa7e0f61e5a408b62c.png",
+      "sha256": "9ffa7e0f61e5a408b62c0531b8fa6f505ae74f6cbde307fce7aea26a4053dca6",
+      "dimensions": {
+        "width": 1091,
+        "height": 1442
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-9ffa7e0f61e5a408b62c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-64fac148358c93b10180",
+      "path": "assets/photos/chapliivka-added-64fac148358c93b10180.png",
+      "sha256": "64fac148358c93b101803eafdf661910fbdd85a438d3c1b363be44f6ef15324c",
+      "dimensions": {
+        "width": 1519,
+        "height": 1036
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-64fac148358c93b10180"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-bc04650de8726eabc0cb",
+      "path": "assets/photos/chapliivka-added-bc04650de8726eabc0cb.png",
+      "sha256": "bc04650de8726eabc0cb5b74e2d598988f2e2a37b07e37e6323f1eddd8d1a7c4",
+      "dimensions": {
+        "width": 1480,
+        "height": 1063
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-bc04650de8726eabc0cb"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a1308248e46feed7f424",
+      "path": "assets/photos/chapliivka-added-a1308248e46feed7f424.png",
+      "sha256": "a1308248e46feed7f424463e79b150d9cb0708c502415d5d88b595c3fc1f73f7",
+      "dimensions": {
+        "width": 1505,
+        "height": 1045
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a1308248e46feed7f424"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-f25dc70fba45846b4ca8",
+      "path": "assets/photos/chapliivka-added-f25dc70fba45846b4ca8.png",
+      "sha256": "f25dc70fba45846b4ca8f91d1a04ee03a45c0aecc6e5f1481e4925ddc3ff9b6a",
+      "dimensions": {
+        "width": 1114,
+        "height": 1411
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-f25dc70fba45846b4ca8"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-4f4f1cccb653b9d6825f",
+      "path": "assets/photos/chapliivka-added-4f4f1cccb653b9d6825f.png",
+      "sha256": "4f4f1cccb653b9d6825f4a427c3361aaa8a5ff78f41e269de1dadfdb8e70cdc7",
+      "dimensions": {
+        "width": 1436,
+        "height": 1096
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-4f4f1cccb653b9d6825f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-6633636b15a7f2d7a616",
+      "path": "assets/photos/chapliivka-added-6633636b15a7f2d7a616.png",
+      "sha256": "6633636b15a7f2d7a616acfbe140cb9fe64ec78987b0ce33ba913eb4cc7a3c97",
+      "dimensions": {
+        "width": 1060,
+        "height": 1484
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-6633636b15a7f2d7a616"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-14209bb63d5591a71326",
+      "path": "assets/photos/chapliivka-added-14209bb63d5591a71326.png",
+      "sha256": "14209bb63d5591a713261cd8dc8bfb6ede192157873cfff93ae98966776d3132",
+      "dimensions": {
+        "width": 1020,
+        "height": 1542
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-14209bb63d5591a71326"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-768d7ac636eab8bef2ba",
+      "path": "assets/photos/chapliivka-added-768d7ac636eab8bef2ba.png",
+      "sha256": "768d7ac636eab8bef2baf0a512377110423de47348b0e893f03579fd398491c8",
+      "dimensions": {
+        "width": 1622,
+        "height": 970
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-768d7ac636eab8bef2ba"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d06ace22b114883fcd75",
+      "path": "assets/photos/chapliivka-added-d06ace22b114883fcd75.png",
+      "sha256": "d06ace22b114883fcd7533e8d073226cbe114ca1a0b95f474ac29ee2386581ee",
+      "dimensions": {
+        "width": 1502,
+        "height": 1047
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Валера, Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d06ace22b114883fcd75"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-14ed7578eee780716c10",
+      "path": "assets/photos/chapliivka-added-14ed7578eee780716c10.png",
+      "sha256": "14ed7578eee780716c10ec4d3c815d7fc6d712a693b0bc45ab2961efab2462e4",
+      "dimensions": {
+        "width": 1437,
+        "height": 1095
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-14ed7578eee780716c10"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-dc6b2416cef2b48856a9",
+      "path": "assets/photos/chapliivka-added-dc6b2416cef2b48856a9.png",
+      "sha256": "dc6b2416cef2b48856a9e0a00c7a4c4cdfe02b8b173de9be7feb7ff5b448eeb8",
+      "dimensions": {
+        "width": 1467,
+        "height": 1072
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-dc6b2416cef2b48856a9"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-21431cd0e09c3fd3ac8c",
+      "path": "assets/photos/chapliivka-added-21431cd0e09c3fd3ac8c.png",
+      "sha256": "21431cd0e09c3fd3ac8c64c333286be35feb89550792012e45ad284c134d9cf3",
+      "dimensions": {
+        "width": 1024,
+        "height": 1535
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-21431cd0e09c3fd3ac8c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-fb7953dd64b8904f589f",
+      "path": "assets/photos/chapliivka-added-fb7953dd64b8904f589f.png",
+      "sha256": "fb7953dd64b8904f589fbc544c6cf0b2d89f910378abe6c157f97fdb1047d54f",
+      "dimensions": {
+        "width": 1507,
+        "height": 1044
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-fb7953dd64b8904f589f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-29a68567896b230eaca4",
+      "path": "assets/photos/chapliivka-added-29a68567896b230eaca4.png",
+      "sha256": "29a68567896b230eaca4e8e5685e71c4426eb5407a515f41fe6b3c6ca2641dc2",
+      "dimensions": {
+        "width": 1056,
+        "height": 1490
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-29a68567896b230eaca4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a17f346bba7732cfadbc",
+      "path": "assets/photos/chapliivka-added-a17f346bba7732cfadbc.png",
+      "sha256": "a17f346bba7732cfadbc2d91bbe94809eea76192fd564a0751261ddd9ccb0129",
+      "dimensions": {
+        "width": 1532,
+        "height": 1027
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a17f346bba7732cfadbc"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-15d40799b3bb3eb35f60",
+      "path": "assets/photos/chapliivka-added-15d40799b3bb3eb35f60.png",
+      "sha256": "15d40799b3bb3eb35f60760f8be9d7878fc81f1de0b8678d193e935074343cf4",
+      "dimensions": {
+        "width": 1444,
+        "height": 1089
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-15d40799b3bb3eb35f60"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-731c6f034514fada50fe",
+      "path": "assets/photos/chapliivka-added-731c6f034514fada50fe.png",
+      "sha256": "731c6f034514fada50fe37be7234a19f8c6396739be76317aac5508efed6c85a",
+      "dimensions": {
+        "width": 1730,
+        "height": 1241
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-731c6f034514fada50fe"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-3faa474f3890a1e0ee83",
+      "path": "assets/photos/chapliivka-added-3faa474f3890a1e0ee83.png",
+      "sha256": "3faa474f3890a1e0ee83cf923f702ad3b6b726e2c8ae90dca89a442f5fc603a2",
+      "dimensions": {
+        "width": 1095,
+        "height": 1437
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-3faa474f3890a1e0ee83"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5b919b711b7fc79b41e5",
+      "path": "assets/photos/chapliivka-added-5b919b711b7fc79b41e5.png",
+      "sha256": "5b919b711b7fc79b41e59ebe7045cc401c67032045c51233e3a6335f7112ab71",
+      "dimensions": {
+        "width": 1013,
+        "height": 1553
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5b919b711b7fc79b41e5"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-b44b408a33225048c505",
+      "path": "assets/photos/chapliivka-added-b44b408a33225048c505.png",
+      "sha256": "b44b408a33225048c505f848cf4e894661aa463f9dc622435f9e9fd60c85becf",
+      "dimensions": {
+        "width": 1573,
+        "height": 1000
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-b44b408a33225048c505"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-c26facdafe21c5d2ae02",
+      "path": "assets/photos/chapliivka-added-c26facdafe21c5d2ae02.png",
+      "sha256": "c26facdafe21c5d2ae02ebd8e511dc95e24c82a8c677ea8ad8210ce48d16187d",
+      "dimensions": {
+        "width": 1022,
+        "height": 1538
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-c26facdafe21c5d2ae02"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-88f2ee94f8c9e07e1b1e",
+      "path": "assets/photos/chapliivka-added-88f2ee94f8c9e07e1b1e.png",
+      "sha256": "88f2ee94f8c9e07e1b1e2775971b25e0a4c462ff7a65d89ca03658e4e9b6dc6e",
+      "dimensions": {
+        "width": 1090,
+        "height": 1443
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-88f2ee94f8c9e07e1b1e"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-130e73597dbb03fa11c1",
+      "path": "assets/photos/chapliivka-added-130e73597dbb03fa11c1.png",
+      "sha256": "130e73597dbb03fa11c16826e6f1ec8ea78ce83a12e12695c35709ed2f220199",
+      "dimensions": {
+        "width": 1068,
+        "height": 1472
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-130e73597dbb03fa11c1"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-196793e46d495e03fed7",
+      "path": "assets/photos/chapliivka-added-196793e46d495e03fed7.png",
+      "sha256": "196793e46d495e03fed70319d8f93f7ffe2450bb810412fb43c0d47b09728cfc",
+      "dimensions": {
+        "width": 1382,
+        "height": 1138
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-196793e46d495e03fed7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-ad1c32dd14d27dcd3e0f",
+      "path": "assets/photos/chapliivka-added-ad1c32dd14d27dcd3e0f.png",
+      "sha256": "ad1c32dd14d27dcd3e0f363eb3590a4e2cfd9fcec3e3b42357835e3edcf2c8b1",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-ad1c32dd14d27dcd3e0f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a898541545a0c1c4b917",
+      "path": "assets/photos/chapliivka-added-a898541545a0c1c4b917.png",
+      "sha256": "a898541545a0c1c4b917ccbcce82487672ec758d4f1e62087386df3379c20159",
+      "dimensions": {
+        "width": 1627,
+        "height": 967
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a898541545a0c1c4b917"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-906da0243cd70679f4c5",
+      "path": "assets/photos/chapliivka-added-906da0243cd70679f4c5.png",
+      "sha256": "906da0243cd70679f4c5c46a25d3f8fa39c9d84e20a5e709687b6a9791e95838",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-906da0243cd70679f4c5"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-ad46d3f5e5a371190880",
+      "path": "assets/photos/chapliivka-added-ad46d3f5e5a371190880.png",
+      "sha256": "ad46d3f5e5a3711908808734ded7874a95f6de4ff39e6449fbb382dc82d6ffcf",
+      "dimensions": {
+        "width": 1035,
+        "height": 1519
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-ad46d3f5e5a371190880"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-cb340b4dd079be0cd73d",
+      "path": "assets/photos/chapliivka-added-cb340b4dd079be0cd73d.png",
+      "sha256": "cb340b4dd079be0cd73d228ab3d4ff2030935453dac0ccbc974577c708f15cc4",
+      "dimensions": {
+        "width": 1048,
+        "height": 1501
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-cb340b4dd079be0cd73d"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-8feb77d0b2c88fa698d0",
+      "path": "assets/photos/chapliivka-added-8feb77d0b2c88fa698d0.png",
+      "sha256": "8feb77d0b2c88fa698d09efea20197d1144261deb9db4e68134b88a1e3ab6476",
+      "dimensions": {
+        "width": 872,
+        "height": 1802
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-8feb77d0b2c88fa698d0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a56a6a34328ca60a0992",
+      "path": "assets/photos/chapliivka-added-a56a6a34328ca60a0992.png",
+      "sha256": "a56a6a34328ca60a099263845bda28700e116f713012b2e975234c19612ca6f2",
+      "dimensions": {
+        "width": 1077,
+        "height": 1461
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a56a6a34328ca60a0992"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-72897d266392a8cf0d7c",
+      "path": "assets/photos/chapliivka-added-72897d266392a8cf0d7c.png",
+      "sha256": "72897d266392a8cf0d7ce3e893175ea9ab35e2dbb8ac1fdbbeba2f7d7bbcf5ba",
+      "dimensions": {
+        "width": 1447,
+        "height": 1087
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-72897d266392a8cf0d7c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-27c03807bdb1fbd3c105",
+      "path": "assets/photos/chapliivka-added-27c03807bdb1fbd3c105.png",
+      "sha256": "27c03807bdb1fbd3c10590728f207249584ae61a13f9bddbb5000f2fbaffa5c7",
+      "dimensions": {
+        "width": 1477,
+        "height": 1065
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-27c03807bdb1fbd3c105"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-178c2546cacf2adf9bea",
+      "path": "assets/photos/chapliivka-added-178c2546cacf2adf9bea.png",
+      "sha256": "178c2546cacf2adf9beaebef40073455ebd4af7efec7dc22ab34cd9b5047c75a",
+      "dimensions": {
+        "width": 1560,
+        "height": 1008
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-178c2546cacf2adf9bea"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-54317c27706d53f47d8e",
+      "path": "assets/photos/chapliivka-added-54317c27706d53f47d8e.png",
+      "sha256": "54317c27706d53f47d8e303e2cda7fa7836285c15363a5c1ee7eaa6bdb0179c8",
+      "dimensions": {
+        "width": 997,
+        "height": 1577
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-54317c27706d53f47d8e"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-8a2a2aeadf2668325785",
+      "path": "assets/photos/chapliivka-added-8a2a2aeadf2668325785.png",
+      "sha256": "8a2a2aeadf26683257854947e78a492abf66111f081f89eec152d4c5ce6769df",
+      "dimensions": {
+        "width": 1065,
+        "height": 1476
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-8a2a2aeadf2668325785"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-ce9345b91cef0a92d653",
+      "path": "assets/photos/chapliivka-added-ce9345b91cef0a92d653.png",
+      "sha256": "ce9345b91cef0a92d65363f1f5991b32a70295adeeb3ac82079778002b1cf250",
+      "dimensions": {
+        "width": 1477,
+        "height": 1065
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-ce9345b91cef0a92d653"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-da47b53298c210c7b2ba",
+      "path": "assets/photos/chapliivka-added-da47b53298c210c7b2ba.png",
+      "sha256": "da47b53298c210c7b2bafc60c78e11b421f51bcaaf1aeacde4b39dbb0ff21a0c",
+      "dimensions": {
+        "width": 1634,
+        "height": 963
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-da47b53298c210c7b2ba"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5d45baee92c1d594502c",
+      "path": "assets/photos/chapliivka-added-5d45baee92c1d594502c.png",
+      "sha256": "5d45baee92c1d594502c2649df5ff59edbd78a4c3ce313da2d3376d36bf80284",
+      "dimensions": {
+        "width": 1568,
+        "height": 1003
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5d45baee92c1d594502c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-1549a54c4806fbe130d1",
+      "path": "assets/photos/chapliivka-added-1549a54c4806fbe130d1.png",
+      "sha256": "1549a54c4806fbe130d178d2d3b05b41815f21e5ae5229a939bfa08a304f3622",
+      "dimensions": {
+        "width": 1085,
+        "height": 1450
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-1549a54c4806fbe130d1"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-7ac1e2d23b764de312b7",
+      "path": "assets/photos/chapliivka-added-7ac1e2d23b764de312b7.png",
+      "sha256": "7ac1e2d23b764de312b7685b39ab2061a53c9d60c235e0eecce0f6cb18f1b0f3",
+      "dimensions": {
+        "width": 1515,
+        "height": 1038
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-7ac1e2d23b764de312b7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-8e187985ef38dd72bb38",
+      "path": "assets/photos/chapliivka-added-8e187985ef38dd72bb38.png",
+      "sha256": "8e187985ef38dd72bb388d4b2c27f20666eed9ac7e2341cdba31084fe2e07290",
+      "dimensions": {
+        "width": 1567,
+        "height": 1004
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-8e187985ef38dd72bb38"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d9a7cbfee1bade6f00f5",
+      "path": "assets/photos/chapliivka-added-d9a7cbfee1bade6f00f5.png",
+      "sha256": "d9a7cbfee1bade6f00f560f6970b45b6dee7469fe46fef602406e06b9fc6f297",
+      "dimensions": {
+        "width": 1067,
+        "height": 1474
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d9a7cbfee1bade6f00f5"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-3f08b41a8129bad3e5f5",
+      "path": "assets/photos/chapliivka-added-3f08b41a8129bad3e5f5.png",
+      "sha256": "3f08b41a8129bad3e5f5a37279af801f17d7acbff9b020e3047f45b15ba7b360",
+      "dimensions": {
+        "width": 1570,
+        "height": 1001
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-3f08b41a8129bad3e5f5"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-f93607fee15582406cd7",
+      "path": "assets/photos/chapliivka-added-f93607fee15582406cd7.png",
+      "sha256": "f93607fee15582406cd7ffc9474edd7f47f4ff9b7e42d2b734ca30b052869ce7",
+      "dimensions": {
+        "width": 1565,
+        "height": 1005
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-f93607fee15582406cd7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-9e344897b89a2ac56083",
+      "path": "assets/photos/chapliivka-added-9e344897b89a2ac56083.png",
+      "sha256": "9e344897b89a2ac560830113eebd65b3c14eafa462dcc39afbb96bbea21b79c5",
+      "dimensions": {
+        "width": 1555,
+        "height": 1012
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-9e344897b89a2ac56083"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-e79db1e6f68d78622472",
+      "path": "assets/photos/chapliivka-added-e79db1e6f68d78622472.png",
+      "sha256": "e79db1e6f68d78622472f1b355dd0a5b6ea25a29fc718e335d7bc0b5d92516c0",
+      "dimensions": {
+        "width": 1566,
+        "height": 1004
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-e79db1e6f68d78622472"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a60f6b0a2ca4098085d9",
+      "path": "assets/photos/chapliivka-added-a60f6b0a2ca4098085d9.png",
+      "sha256": "a60f6b0a2ca4098085d9dc62f2d73ab24ab1c122e281b53b5f9622bb6d629362",
+      "dimensions": {
+        "width": 1568,
+        "height": 1003
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Валера, Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a60f6b0a2ca4098085d9"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-39171926720385ecbe62",
+      "path": "assets/photos/chapliivka-added-39171926720385ecbe62.png",
+      "sha256": "39171926720385ecbe62f8cfd3c87535e8adb61682133b2aec5c09fe8134f996",
+      "dimensions": {
+        "width": 1553,
+        "height": 1013
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-39171926720385ecbe62"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-401dbf53d208e9a5ffb4",
+      "path": "assets/photos/chapliivka-added-401dbf53d208e9a5ffb4.png",
+      "sha256": "401dbf53d208e9a5ffb488b3e29681cc72f892a761743fc8100d0535ea34a28e",
+      "dimensions": {
+        "width": 1569,
+        "height": 1002
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-401dbf53d208e9a5ffb4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-bedd0a4d0e3d17b4ba29",
+      "path": "assets/photos/chapliivka-added-bedd0a4d0e3d17b4ba29.png",
+      "sha256": "bedd0a4d0e3d17b4ba29c3981dd61a99236bfc7cc977bb440ba3adc14f675c79",
+      "dimensions": {
+        "width": 1555,
+        "height": 1012
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-bedd0a4d0e3d17b4ba29"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5e23c5e41eb114847c35",
+      "path": "assets/photos/chapliivka-added-5e23c5e41eb114847c35.png",
+      "sha256": "5e23c5e41eb114847c357eb7ba4bae1248e6b15ad4f6f2637b02b231aba49964",
+      "dimensions": {
+        "width": 1006,
+        "height": 1563
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Валера, т. Тома, Зубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5e23c5e41eb114847c35"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-944eee982d0b8f46e634",
+      "path": "assets/photos/chapliivka-added-944eee982d0b8f46e634.png",
+      "sha256": "944eee982d0b8f46e634d12499f5f41c28adaba41e156f092309066540ce62a9",
+      "dimensions": {
+        "width": 1016,
+        "height": 1548
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-944eee982d0b8f46e634"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-6a7e006b91721773ec32",
+      "path": "assets/photos/chapliivka-added-6a7e006b91721773ec32.png",
+      "sha256": "6a7e006b91721773ec328d3d19a8f60b3a7aecc6328cb6f939a332d729705e83",
+      "dimensions": {
+        "width": 1554,
+        "height": 1012
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-6a7e006b91721773ec32"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-25ff236016eb6d6c0506",
+      "path": "assets/photos/chapliivka-added-25ff236016eb6d6c0506.png",
+      "sha256": "25ff236016eb6d6c0506299834fec291652fbc80a521d7cef584a48914f6d8ca",
+      "dimensions": {
+        "width": 1560,
+        "height": 1008
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-25ff236016eb6d6c0506"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-e57e9f3a4199c31f8cdc",
+      "path": "assets/photos/chapliivka-added-e57e9f3a4199c31f8cdc.png",
+      "sha256": "e57e9f3a4199c31f8cdced6f11cf4be774e597e3bbd852a0ea657c102920c2d6",
+      "dimensions": {
+        "width": 1544,
+        "height": 1019
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-e57e9f3a4199c31f8cdc"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-f31052b034ff130d5631",
+      "path": "assets/photos/chapliivka-added-f31052b034ff130d5631.png",
+      "sha256": "f31052b034ff130d5631d327ed9434ef5b4205900c4d33652edb29649c37fc07",
+      "dimensions": {
+        "width": 1016,
+        "height": 1548
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-f31052b034ff130d5631"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d9ceca4a59a2cff75c7b",
+      "path": "assets/photos/chapliivka-added-d9ceca4a59a2cff75c7b.png",
+      "sha256": "d9ceca4a59a2cff75c7b87864ac234fbcc7c6efc3c072825cc6977be7dd862ca",
+      "dimensions": {
+        "width": 1532,
+        "height": 1026
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d9ceca4a59a2cff75c7b"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-095a694be0515ab4c7a9",
+      "path": "assets/photos/chapliivka-added-095a694be0515ab4c7a9.png",
+      "sha256": "095a694be0515ab4c7a958dc44de904f1c2e7b27620020fbc8d15b57b8aad8e8",
+      "dimensions": {
+        "width": 1529,
+        "height": 1029
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-095a694be0515ab4c7a9"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-c56ef5fd0dde0471d505",
+      "path": "assets/photos/chapliivka-added-c56ef5fd0dde0471d505.png",
+      "sha256": "c56ef5fd0dde0471d505e2627c3b4ed4a2cf5bb965b698ff6155d6e839c8c8ba",
+      "dimensions": {
+        "width": 1531,
+        "height": 1027
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-c56ef5fd0dde0471d505"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-a15c626f8e6714d71b58",
+      "path": "assets/photos/chapliivka-added-a15c626f8e6714d71b58.png",
+      "sha256": "a15c626f8e6714d71b584b7dde576617d350fc8de6b4c3bdd6ca6b68b175d778",
+      "dimensions": {
+        "width": 1002,
+        "height": 1570
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Сергієнко Оксана і Сергієнко Вадім.",
+      "identifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-a15c626f8e6714d71b58"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-be869b885f10b4a65889",
+      "path": "assets/photos/chapliivka-added-be869b885f10b4a65889.png",
+      "sha256": "be869b885f10b4a65889f06dfbc218a55968c25e94e267c23e9725f663a04feb",
+      "dimensions": {
+        "width": 1008,
+        "height": 1561
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Сергієнко Наташа і її діти Сергієнко Оксана і Сергієнко Вадім. Це дочка і внуки Саші Петрівни Декало.",
+      "identifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-be869b885f10b4a65889"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-3ec92ec491a5af5d4efd",
+      "path": "assets/photos/chapliivka-added-3ec92ec491a5af5d4efd.png",
+      "sha256": "3ec92ec491a5af5d4efd608951bda1cea497544b8f07adc68c8d874b03592e05",
+      "dimensions": {
+        "width": 1003,
+        "height": 1568
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-3ec92ec491a5af5d4efd"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-4ae33d723b91c7db5e41",
+      "path": "assets/photos/chapliivka-added-4ae33d723b91c7db5e41.png",
+      "sha256": "4ae33d723b91c7db5e41fc8df0659f664af5e379b6f6ec9926484fba00c7d167",
+      "dimensions": {
+        "width": 1548,
+        "height": 1016
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома і її дочка Зубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-4ae33d723b91c7db5e41"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-1ed84071b80809d557d0",
+      "path": "assets/photos/chapliivka-added-1ed84071b80809d557d0.png",
+      "sha256": "1ed84071b80809d557d041939a4e8106b8aafe38b09cf1f42dd9af3bf918434f",
+      "dimensions": {
+        "width": 1526,
+        "height": 1031
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома, Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-1ed84071b80809d557d0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-c46d22f0421585014228",
+      "path": "assets/photos/chapliivka-added-c46d22f0421585014228.png",
+      "sha256": "c46d22f0421585014228585902959406a0585a8b8bafb811fbf8eddf0ed3f98e",
+      "dimensions": {
+        "width": 1529,
+        "height": 1028
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Верхній ряд: Яков Зубенко, баба Галя (жила на гурбино), Ірина Іванівна Керницька, Тома, Ольга Дейкало, Зубенко Валера.\n\nНижній ряд: внучка баби Галя, Сегрій Зубенко, Зубенко Оля, Наталія Зубенко.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-c46d22f0421585014228"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-95a8ac08513e0b43c00f",
+      "path": "assets/photos/chapliivka-added-95a8ac08513e0b43c00f.png",
+      "sha256": "95a8ac08513e0b43c00fd38a048afabd006afb97ddf37d6d088f2368aa874a09",
+      "dimensions": {
+        "width": 1537,
+        "height": 1023
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Наталія Зубенко, Сегрій Зубенко, Зубенко Оля, Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-95a8ac08513e0b43c00f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-df71848f695570f9fb22",
+      "path": "assets/photos/chapliivka-added-df71848f695570f9fb22.png",
+      "sha256": "df71848f695570f9fb22c1abc296f3401d9345e0a8257f36103b4476b5c9337f",
+      "dimensions": {
+        "width": 1537,
+        "height": 1023
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-df71848f695570f9fb22"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-af856582e3f903ef19c1",
+      "path": "assets/photos/chapliivka-added-af856582e3f903ef19c1.png",
+      "sha256": "af856582e3f903ef19c196e0bd64358885bac4a55138dde8de67ca6f4cfba39d",
+      "dimensions": {
+        "width": 1540,
+        "height": 1021
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-af856582e3f903ef19c1"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-8e361b9d1515ca4e86a7",
+      "path": "assets/photos/chapliivka-added-8e361b9d1515ca4e86a7.png",
+      "sha256": "8e361b9d1515ca4e86a7157c81d91b8619990ae4c4777e9fae26ea045f7ec704",
+      "dimensions": {
+        "width": 1535,
+        "height": 1024
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Валера, Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-8e361b9d1515ca4e86a7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-b52567f86390431a0523",
+      "path": "assets/photos/chapliivka-added-b52567f86390431a0523.png",
+      "sha256": "b52567f86390431a0523f39e6cea348ea7a3e2789f07b2743a79727a29da1a67",
+      "dimensions": {
+        "width": 1539,
+        "height": 1022
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-b52567f86390431a0523"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-5f489dbd43ae60c326f7",
+      "path": "assets/photos/chapliivka-added-5f489dbd43ae60c326f7.png",
+      "sha256": "5f489dbd43ae60c326f77ab998e76dbf31c2df137a19245ffe17b44a31fca0cf",
+      "dimensions": {
+        "width": 1533,
+        "height": 1026
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Тома.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-5f489dbd43ae60c326f7"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-43b6997bcafb8bfb588c",
+      "path": "assets/photos/chapliivka-added-43b6997bcafb8bfb588c.png",
+      "sha256": "43b6997bcafb8bfb588cd077606affb39f75c99b114e81a1faff732221867934",
+      "dimensions": {
+        "width": 1539,
+        "height": 1022
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-43b6997bcafb8bfb588c"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d6f4bde2af40578cbe60",
+      "path": "assets/photos/chapliivka-added-d6f4bde2af40578cbe60.png",
+      "sha256": "d6f4bde2af40578cbe60ad06f95cee08561355661767e616155d033030ec9940",
+      "dimensions": {
+        "width": 1542,
+        "height": 1020
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Зубенко Валера.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d6f4bde2af40578cbe60"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-27c832ef95247f712a36",
+      "path": "assets/photos/chapliivka-added-27c832ef95247f712a36.png",
+      "sha256": "27c832ef95247f712a36adc955d6bf7259bebedc4a69c58077d12025e7b8c4a4",
+      "dimensions": {
+        "width": 1533,
+        "height": 1026
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "В хаті. Сергіенко Наташа з дочкою Оксаною, Сергіенко, Сергіенко Вадім.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-27c832ef95247f712a36"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-d9b49340a8908e5ccd88",
+      "path": "assets/photos/chapliivka-added-d9b49340a8908e5ccd88.png",
+      "sha256": "d9b49340a8908e5ccd888f0ded6028d70dafbf849e84e68c101552060025f874",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-d9b49340a8908e5ccd88"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-fe5b3243cebc1f59c5f8",
+      "path": "assets/photos/chapliivka-added-fe5b3243cebc1f59c5f8.png",
+      "sha256": "fe5b3243cebc1f59c5f8f616227e108f1e41f50c990e0413aea0e98f4844d07a",
+      "dimensions": {
+        "width": 1533,
+        "height": 1026
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-fe5b3243cebc1f59c5f8"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-b5f8e236a39b2736816f",
+      "path": "assets/photos/chapliivka-added-b5f8e236a39b2736816f.png",
+      "sha256": "b5f8e236a39b2736816fdae5fa1d231ecbf2ba4f59371ffa6c32e7f9c7b2763c",
+      "dimensions": {
+        "width": 1537,
+        "height": 1023
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "На веранді. Черниш.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-b5f8e236a39b2736816f"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-e32e440f1b3b34dd1fec",
+      "path": "assets/photos/chapliivka-added-e32e440f1b3b34dd1fec.png",
+      "sha256": "e32e440f1b3b34dd1fec4ca44ef54db88d42034a804462ec4be7bb480d587c12",
+      "dimensions": {
+        "width": 1021,
+        "height": 1541
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля, Черниш, Муська, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-e32e440f1b3b34dd1fec"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-4cfabecc4507c5b02de4",
+      "path": "assets/photos/chapliivka-added-4cfabecc4507c5b02de4.png",
+      "sha256": "4cfabecc4507c5b02de433ab9465c595ea6fbd2b67cf53aa05c13a60535fbb6a",
+      "dimensions": {
+        "width": 1535,
+        "height": 1025
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-4cfabecc4507c5b02de4"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-dc79f4d54f18aa7da485",
+      "path": "assets/photos/chapliivka-added-dc79f4d54f18aa7da485.png",
+      "sha256": "dc79f4d54f18aa7da4855ce0d9673211860284fe179e8517ffd36c1ab34bc83c",
+      "dimensions": {
+        "width": 1026,
+        "height": 1532
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Зубенко Оля.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-dc79f4d54f18aa7da485"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-2bacba3f7550f0f4c60f",
+      "path": "assets/photos/chapliivka-added-2bacba3f7550f0f4c60f.png",
+      "sha256": "2bacba3f7550f0f4c60fcb4355c13a72302aae213d6c939b0a4fbcc37548aa78",
+      "dimensions": {
+        "width": 1029,
+        "height": 1528
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "description": "Тома.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-2bacba3f7550f0f4c60f"
         }
       ]
     }

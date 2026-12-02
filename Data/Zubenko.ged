@@ -7,9 +7,9 @@
 4 CONT South Jordan, UT 84095
 4 CONT USA
 1 DEST PAF
-1 DATE 29 NOV 2026
-2 TIME 19:21:03
-1 FILE ZubenkoNewFormat.reviewed.11.29.26.ged
+1 DATE 2 DEC 2026
+2 TIME 21:52:14
+1 FILE ZubenkoNewFormat.reviewed.12.02.26.ged
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -598,7 +598,22 @@
 1 BIRT
 2 DATE 10 AUG 1896
 2 PLAC Kharkiv Guberniya, Russian Empire
+2 SOUR @S123@
+3 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6XST-5XV1
+4 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
+2 SOUR @S125@
+3 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6X3L-JXHZ
+4 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
 1 FAMC @F31@
+1 SOUR @S123@
+2 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6XST-5XV1
+3 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
+1 SOUR @S124@
+2 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6X3K-5YRL
+3 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
+1 SOUR @S125@
+2 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6X3L-JXHZ
+3 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
 0 @I41@ INDI
 1 NAME Петро Васильович /Пластун/
 2 ROMN Petro Vasyl'ovych /Plastun/
@@ -614,16 +629,16 @@
 2 SOUR @S3@
 3 NOTE Посилання з GEDCOM OBJE.FILE: https://familysearch.org/ark:/61903/1:1:6X3L-JXHD
 4 CONT Метадані експорту: FORM=; _SCBK=N; _PRIM=N; _TYPE=OTHER; _SSHOW=N
+1 FAMS @F16@
 0 @I42@ INDI
-1 NAME Таня Василівна /Пластун/
-2 ROMN Tania Vasylivna /Plastun/
+1 NAME Таня /Пластун/
+2 ROMN Tania /Plastun/
 1 SEX F
 1 DEAT Y
 2 NOTE В оригінальному експорті: DATE DECEASED; точна дата смерті невідома.
 1 _FSFTID PNQW-TJZ
 1 _UID 190C1E9CB2A9A64887929EEF845851555017
 1 FAMS @F16@
-1 FAMC @F15@
 0 @I43@ INDI
 1 NAME Ніна //
 2 ROMN Nina //
@@ -1496,7 +1511,6 @@
 1 WIFE @I39@
 1 _UID E1F004C12993144C91F98B25D7519E7D2F30
 1 CHIL @I41@
-1 CHIL @I42@
 1 MARR
 2 DATE 10 JAN 1918
 2 PLAC Kharkiv Guberniya, Russian Empire
@@ -1507,6 +1521,8 @@
 1 WIFE @I42@
 1 _UID 419FBD0ADAD09A47BC368D4F66DC553FD62C
 1 CHIL @I43@
+1 HUSB @I41@
+1 _UID 6B6838B356E2344F92426EE0D12E07D2737C
 0 @F17@ FAM
 1 HUSB @I44@
 1 WIFE @I45@
@@ -5820,4 +5836,19 @@
 1 WIFE @I297@
 1 _UID 32AAE77F886C084E8E212C1F5261CABEC1F4
 1 CHIL @I298@
+0 @S123@ SOUR
+1 TITL Василий Михайлов Пластун, "Ukraine, Kharkiv Church Records, 1710-1938"
+1 NOTE "Ukraine, Kharkiv Church Records, 1710-1938", <i>FamilySearch</i> (https:
+2 CONC //www.familysearch.org/ark:/61903/1:1:6XST-5XV1 : Tue Oct 15 04:21:20 UT
+2 CONC C 2024), Василий Михайлов Пластун, 10 Jan 1918.
+0 @S124@ SOUR
+1 TITL Василий Пластун, "Ukraine, Kharkiv Church Records, 1710-1938"
+1 NOTE "Ukraine, Kharkiv Church Records, 1710-1938", <i>FamilySearch</i> (https:
+2 CONC //www.familysearch.org/ark:/61903/1:1:6X3K-5YRL : Tue Dec 10 18:30:28 UT
+2 CONC C 2024), Василий Пластун, 10 Aug 1896.
+0 @S125@ SOUR
+1 TITL Василий Михайлов Пластун, "Ukraine, Kharkiv Church Records, 1710-1938"
+1 NOTE "Ukraine, Kharkiv Church Records, 1710-1938", <i>FamilySearch</i> (https:
+2 CONC //www.familysearch.org/ark:/61903/1:1:6X3L-JXHZ : Tue Dec 10 22:12:20 UT
+2 CONC C 2024), Василий Михайлов Пластун in entry for Петр Пластун, 7 Oct 1918.
 0 TRLR

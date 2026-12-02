@@ -334,6 +334,59 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-photos-i70",
+      "personId": "I70",
+      "photoIds": [
+        "chapliivka-added-8feb77d0b2c88fa698d0",
+        "chapliivka-added-72897d266392a8cf0d7c",
+        "chapliivka-added-725ee2afde59baa06942"
+      ]
+    },
+    {
+      "id": "person-media-photos-i74",
+      "personId": "I74",
+      "photoIds": [
+        "chapliivka-added-178c2546cacf2adf9bea",
+        "chapliivka-added-ad46d3f5e5a371190880",
+        "chapliivka-added-a898541545a0c1c4b917"
+      ]
+    },
+    {
+      "id": "person-media-photos-i8",
+      "personId": "I8",
+      "photoIds": [
+        "chapliivka-added-a898541545a0c1c4b917"
+      ]
+    },
+    {
+      "id": "person-media-photos-i69",
+      "personId": "I69",
+      "photoIds": [
+        "chapliivka-added-72897d266392a8cf0d7c",
+        "chapliivka-added-ce9345b91cef0a92d653",
+        "chapliivka-added-88f2ee94f8c9e07e1b1e"
+      ],
+      "portraitId": "media-i69-tania-avatar"
+    },
+    {
+      "id": "person-media-photos-i68",
+      "personId": "I68",
+      "photoIds": [
+        "chapliivka-added-72897d266392a8cf0d7c",
+        "chapliivka-added-8a2a2aeadf2668325785",
+        "chapliivka-added-ce9345b91cef0a92d653"
+      ],
+      "portraitId": "media-i68-petro-avatar"
+    },
+    {
+      "id": "person-media-photos-i6",
+      "personId": "I6",
+      "photoIds": [
+        "chapliivka-added-da47b53298c210c7b2ba"
+      ],
+      "portraitId": "media-i6-nataliia-avatar"
+    },
+    {
       "id": "person-media-i177",
       "personId": "I177",
       "photoIds": [],
@@ -411,12 +464,29 @@
       "id": "person-media-i2",
       "personId": "I2",
       "photoIds": [
+        "chapliivka-added-27c03807bdb1fbd3c105",
+        "chapliivka-added-178c2546cacf2adf9bea",
+        "chapliivka-added-54317c27706d53f47d8e",
+        "chapliivka-added-5d45baee92c1d594502c",
+        "chapliivka-added-7ac1e2d23b764de312b7",
+        "chapliivka-added-1549a54c4806fbe130d1",
+        "chapliivka-added-39171926720385ecbe62",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "chapliivka-added-b21811e5c109b4f0",
         "chapliivka-added-d8866e50fbe609b4",
         "chapliivka-added-29a68567896b230eaca4",
         "chapliivka-added-d9a7cbfee1bade6f00f5",
-        "chapliivka-added-3ec92ec491a5af5d4efd"
+        "chapliivka-added-3ec92ec491a5af5d4efd",
+        "chapliivka-added-ad46d3f5e5a371190880",
+        "chapliivka-added-15d40799b3bb3eb35f60",
+        "chapliivka-added-a17f346bba7732cfadbc",
+        "chapliivka-added-14ed7578eee780716c10",
+        "chapliivka-added-14209bb63d5591a71326",
+        "chapliivka-added-64fac148358c93b10180",
+        "chapliivka-added-130e73597dbb03fa11c1",
+        "chapliivka-added-c46b4520f7cb37998079",
+        "chapliivka-added-92fed041e2e25b54",
+        "chapliivka-added-e1892ee79123ce15"
       ]
     },
     {
@@ -444,7 +514,10 @@
         "chapliivka-added-95a8ac08513e0b43c00f",
         "chapliivka-added-dc79f4d54f18aa7da485",
         "chapliivka-added-27c832ef95247f712a36",
-        "chapliivka-added-4cfabecc4507c5b02de4"
+        "chapliivka-added-4cfabecc4507c5b02de4",
+        "chapliivka-added-5b919b711b7fc79b41e5",
+        "chapliivka-added-b44b408a33225048c505",
+        "chapliivka-added-66a3141f324f3e225ff1"
       ],
       "portraitId": "media-i216-nataliia-avatar"
     },
@@ -794,9 +867,10 @@
       "id": "person-media-i3",
       "personId": "I3",
       "photoIds": [
+        "chapliivka-added-7ac1e2d23b764de312b7",
+        "chapliivka-added-39171926720385ecbe62",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
-        "chapliivka-added-d06ace22b114883fcd75",
         "chapliivka-added-29a68567896b230eaca4",
         "chapliivka-added-6a7e006b91721773ec32",
         "chapliivka-added-25ff236016eb6d6c0506",
@@ -808,7 +882,9 @@
         "chapliivka-added-8e361b9d1515ca4e86a7",
         "chapliivka-added-c46d22f0421585014228",
         "chapliivka-added-dc79f4d54f18aa7da485",
-        "chapliivka-added-4cfabecc4507c5b02de4"
+        "chapliivka-added-4cfabecc4507c5b02de4",
+        "chapliivka-added-a17f346bba7732cfadbc",
+        "chapliivka-added-14ed7578eee780716c10"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -950,6 +1026,7 @@
       "id": "chapliivka-school-reports-i27",
       "personId": "I27",
       "photoIds": [
+        "chapliivka-added-39171926720385ecbe62",
         "chapliivka-school-report-1",
         "chapliivka-school-report-2",
         "chapliivka-added-969f33b5c1cd81e0",
@@ -964,7 +1041,6 @@
         "chapliivka-added-dd367786671a28d0",
         "chapliivka-added-0ecde78ba2e628ca",
         "chapliivka-added-245e0b5376f10647",
-        "chapliivka-added-d06ace22b114883fcd75",
         "chapliivka-added-25ff236016eb6d6c0506",
         "chapliivka-added-3f08b41a8129bad3e5f5",
         "chapliivka-added-f93607fee15582406cd7",
@@ -972,13 +1048,21 @@
         "chapliivka-added-d9ceca4a59a2cff75c7b",
         "chapliivka-added-095a694be0515ab4c7a9",
         "chapliivka-added-c56ef5fd0dde0471d505",
-        "chapliivka-added-2bacba3f7550f0f4c60f"
+        "chapliivka-added-2bacba3f7550f0f4c60f",
+        "chapliivka-added-c26facdafe21c5d2ae02",
+        "chapliivka-added-21431cd0e09c3fd3ac8c",
+        "chapliivka-added-dc6b2416cef2b48856a9",
+        "chapliivka-added-404fae1e248f08668cc4",
+        "chapliivka-added-6d564ad51fec0cac"
       ]
     },
     {
       "id": "person-media-chapliivka-i5",
       "personId": "I5",
       "photoIds": [
+        "chapliivka-added-72897d266392a8cf0d7c",
+        "chapliivka-added-178c2546cacf2adf9bea",
+        "chapliivka-added-da47b53298c210c7b2ba",
         "chapliivka-added-d656bef6d922cfcf",
         "chapliivka-added-520a2426a0897f17ec22",
         "chapliivka-added-768d7ac636eab8bef2ba",
@@ -991,14 +1075,26 @@
         "chapliivka-added-c46d22f0421585014228",
         "chapliivka-added-d9b49340a8908e5ccd88",
         "chapliivka-added-fe5b3243cebc1f59c5f8",
-        "chapliivka-added-b5f8e236a39b2736816f"
+        "chapliivka-added-b5f8e236a39b2736816f",
+        "chapliivka-added-ad1c32dd14d27dcd3e0f",
+        "chapliivka-added-196793e46d495e03fed7",
+        "chapliivka-added-c26facdafe21c5d2ae02",
+        "chapliivka-added-a17f346bba7732cfadbc",
+        "chapliivka-added-21431cd0e09c3fd3ac8c",
+        "chapliivka-added-14ed7578eee780716c10"
+      ]
+    },
+    {
+      "id": "person-media-photos-i72",
+      "personId": "I72",
+      "photoIds": [
+        "chapliivka-added-ad1c32dd14d27dcd3e0f"
       ]
     },
     {
       "id": "person-media-photos-i1",
       "personId": "I1",
       "photoIds": [
-        "chapliivka-added-d06ace22b114883fcd75",
         "chapliivka-added-6a7e006b91721773ec32",
         "chapliivka-added-944eee982d0b8f46e634",
         "chapliivka-added-1ed84071b80809d557d0",
@@ -1019,13 +1115,19 @@
       "id": "person-media-photos-i4",
       "personId": "I4",
       "photoIds": [
+        "chapliivka-added-178c2546cacf2adf9bea",
+        "chapliivka-added-da47b53298c210c7b2ba",
         "chapliivka-added-6a7e006b91721773ec32",
         "chapliivka-added-944eee982d0b8f46e634",
         "chapliivka-added-a60f6b0a2ca4098085d9",
         "chapliivka-added-c46d22f0421585014228",
         "chapliivka-added-27c832ef95247f712a36",
         "chapliivka-added-d9b49340a8908e5ccd88",
-        "chapliivka-added-fe5b3243cebc1f59c5f8"
+        "chapliivka-added-fe5b3243cebc1f59c5f8",
+        "chapliivka-added-ad46d3f5e5a371190880",
+        "chapliivka-added-a898541545a0c1c4b917",
+        "chapliivka-added-c26facdafe21c5d2ae02",
+        "chapliivka-added-21431cd0e09c3fd3ac8c"
       ]
     }
   ],
@@ -5854,6 +5956,32 @@
       "jsonFile": "assets/documents/source-records/дейкало-іван-інша-подія-PNQW-HRJ-6X3L-MPJW.json"
     },
     {
+      "id": "file-source-ef28f76005ab60670f7bbfc1",
+      "sourceId": "source-ef28f76005ab60670f7bbfc1",
+      "evidenceLinkIds": [
+        "evidenceLink-d290f657464f1f8b192619a8",
+        "evidenceLink-41cd5cd1223f532eac3610dc"
+      ],
+      "jsonFile": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6XST-5XV1.json"
+    },
+    {
+      "id": "file-source-2715332acf2d67b0d959b05e",
+      "sourceId": "source-2715332acf2d67b0d959b05e",
+      "evidenceLinkIds": [
+        "evidenceLink-8d096f2971b1a44b4af3d5b0"
+      ],
+      "jsonFile": "assets/documents/source-records/пластун-василь-інша-подія-PNQ4-H1G-6X3K-5YRL.json"
+    },
+    {
+      "id": "file-source-7ba244399cd039621fffeb74",
+      "sourceId": "source-7ba244399cd039621fffeb74",
+      "evidenceLinkIds": [
+        "evidenceLink-951d297ad986c501fe8fce3c",
+        "evidenceLink-7bcace99ff0b30adc2edb591"
+      ],
+      "jsonFile": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6X3L-JXHZ.json"
+    },
+    {
       "id": "file-source-oleksandra-PN3F-KPN-birth-1935-act-17",
       "sourceId": "source-oleksandra-PN3F-KPN-birth-1935-act-17",
       "evidenceLinkIds": [
@@ -5881,6 +6009,63 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i69-tania-avatar",
+      "path": "assets/photos/пластун-таня-i69-аватар.png",
+      "sha256": "e6e9a6d93d9a4e05fe1e6601273ca3f0f78ff41761a39d0c519b48e48d4b2403",
+      "dimensions": {
+        "width": 192,
+        "height": 193
+      },
+      "mimeType": "image/png",
+      "title": "Таня Василівна Пластун — аватар",
+      "description": "Фотографію надано власником 02.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пластун-таня-василівна-i69/аватар-наданий-власником-2026-12-02.png",
+          "entryId": "owner-i69-avatar-2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "media-i68-petro-avatar",
+      "path": "assets/photos/пластун-петро-i68-аватар.png",
+      "sha256": "a5f925902882eb5a0bbca0ab909b09601af5505614db05e372b9d3d50e12eca0",
+      "dimensions": {
+        "width": 398,
+        "height": 477
+      },
+      "mimeType": "image/png",
+      "title": "Петро Васильович Пластун — аватар",
+      "description": "Фотографію надано власником 02.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пластун-петро-васильович-i68/аватар-наданий-власником-2026-12-02.png",
+          "entryId": "owner-i68-avatar-2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "media-i6-nataliia-avatar",
+      "path": "assets/photos/заприса-наталия-i6-аватар.png",
+      "sha256": "6316ebd2652fc702985a64bfd731e8f86b349ddc9d37214174d0e2d0c603053c",
+      "dimensions": {
+        "width": 190,
+        "height": 228
+      },
+      "mimeType": "image/png",
+      "title": "Наталия Заприса — аватар",
+      "description": "Фотографію надано власником 02.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/заприса-наталия-i6/аватар-наданий-власником-2026-12-02.png",
+          "entryId": "owner-i6-avatar-2026-12-02"
+        }
+      ]
+    },
     {
       "id": "media-i177-stefaniia-avatar",
       "path": "assets/photos/кудли-стефанія-i177-аватар.png",
@@ -13683,25 +13868,6 @@
       ]
     },
     {
-      "id": "chapliivka-added-d2c4d81f85216ae6",
-      "path": "assets/photos/chapliivka-added-d2c4d81f85216ae6.png",
-      "sha256": "d2c4d81f85216ae6f0cca52bfaeec60b7faa91bec3f24377b21b373315b46ef6",
-      "dimensions": {
-        "width": 1612,
-        "height": 975
-      },
-      "mimeType": "image/png",
-      "title": "Чапліївка — img064 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "Data/annotations.json",
-          "entryId": "chapliivka-added-d2c4d81f85216ae6"
-        }
-      ]
-    },
-    {
       "id": "chapliivka-added-b466b0f817279516",
       "path": "assets/photos/chapliivka-added-b466b0f817279516.png",
       "sha256": "b466b0f8172795166caef893652684ab7f9f672ff83d84370ef4a2786aa40dcd",
@@ -13729,8 +13895,9 @@
         "height": 1047
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img065 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Грибані",
+      "description": "Катя з дочкою Оксаною. Маруся з дочкою Леною.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13749,7 +13916,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото — Яков Зубенко та його двоюрідний брат, дід Опанас (з 1 оком).",
+      "description": "На фото — Яков Зубенко (перший з ліва) та дядько Петро Гамулка (другий з права)",
       "provenance": [
         {
           "kind": "supplement",
@@ -13767,8 +13934,8 @@
         "height": 980
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img067 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Катя, Оксана і Лена",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13786,8 +13953,8 @@
         "height": 1564
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img067",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Хрещений Грибань Михайло Максимович",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13805,8 +13972,8 @@
         "height": 992
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img068 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Дід Максим з внучками",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13824,8 +13991,8 @@
         "height": 977
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img068",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Хрещений Міша з сестрою Наташею і дочками",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13843,32 +14010,13 @@
         "height": 985
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img069 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Хрещений Міша з родиною та Петром Зубенком",
+      "description": "Хрещений Міша, його сестра Наташа, Катя й Оксана (дочки Міши) і Петр Зубенко.",
       "provenance": [
         {
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "chapliivka-added-e1892ee79123ce15"
-        }
-      ]
-    },
-    {
-      "id": "chapliivka-added-d061253922a2a8fa",
-      "path": "assets/photos/chapliivka-added-d061253922a2a8fa.png",
-      "sha256": "d061253922a2a8faed9f83e19a67db5cf18dc1a1988f6595495c3cb9309c6cdc",
-      "dimensions": {
-        "width": 1038,
-        "height": 1516
-      },
-      "mimeType": "image/png",
-      "title": "Чапліївка — img069",
-      "unidentifiedPhotoBranch": "zubenko",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "Data/annotations.json",
-          "entryId": "chapliivka-added-d061253922a2a8fa"
         }
       ]
     },
@@ -14052,8 +14200,9 @@
         "height": 1022
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img076 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Маслениця",
+      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14128,8 +14277,7 @@
         "height": 1479
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img079 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14185,8 +14333,7 @@
         "height": 1469
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img079",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Николай Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14204,8 +14351,8 @@
         "height": 1089
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img080",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Наташа (Трухан) Сергієнко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14223,8 +14370,9 @@
         "height": 1029
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Маслениця",
+      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14261,8 +14409,9 @@
         "height": 1050
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Маслениця",
+      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14280,8 +14429,7 @@
         "height": 1067
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Наталія Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14299,8 +14447,9 @@
         "height": 1056
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Маслениця",
+      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14318,8 +14467,7 @@
         "height": 1452
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Маглен Толік, Таня і Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14337,8 +14485,9 @@
         "height": 1498
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Валя на травневі свята",
+      "description": "Валя — дружина Толіка Куркуля і сестра Васі Гамулки.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14356,8 +14505,7 @@
         "height": 1073
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Николай Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14375,8 +14523,7 @@
         "height": 1391
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Ніна",
       "provenance": [
         {
           "kind": "supplement",
@@ -14394,8 +14541,8 @@
         "height": 1063
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Вчителька математики, воєнрук і вчителька хімії",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14413,8 +14560,8 @@
         "height": 1452
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Толік Куркуль",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14432,8 +14579,8 @@
         "height": 1043
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Стенько, вчителька хімії і Вітя Роговий",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14451,8 +14598,8 @@
         "height": 1442
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Толік куркуль",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14470,8 +14617,7 @@
         "height": 1036
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Петр Зубенко і Вера Данченко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14489,8 +14635,8 @@
         "height": 1063
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "10 класс, Міша куркуль з однокласницями",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14508,8 +14654,8 @@
         "height": 1045
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Клас Б",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14527,8 +14673,8 @@
         "height": 1411
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Толік Куркуль",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14546,8 +14692,8 @@
         "height": 1096
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Новий рік",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14565,8 +14711,8 @@
         "height": 1484
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Новий рік. Таня",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14584,8 +14730,7 @@
         "height": 1542
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14614,25 +14759,6 @@
       ]
     },
     {
-      "id": "chapliivka-added-d06ace22b114883fcd75",
-      "path": "assets/photos/chapliivka-added-d06ace22b114883fcd75.png",
-      "sha256": "d06ace22b114883fcd7533e8d073226cbe114ca1a0b95f474ac29ee2386581ee",
-      "dimensions": {
-        "width": 1502,
-        "height": 1047
-      },
-      "mimeType": "image/png",
-      "title": "",
-      "description": "На фото: Ірина Іванівна Керницька, Николай Зубенко, Сегрій Зубенко.\n\nЗубенко Валера, Зубенко Оля.",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "Data/annotations.json",
-          "entryId": "chapliivka-added-d06ace22b114883fcd75"
-        }
-      ]
-    },
-    {
       "id": "chapliivka-added-14ed7578eee780716c10",
       "path": "assets/photos/chapliivka-added-14ed7578eee780716c10.png",
       "sha256": "14ed7578eee780716c10ec4d3c815d7fc6d712a693b0bc45ab2961efab2462e4",
@@ -14641,8 +14767,8 @@
         "height": 1095
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
+      "description": "Зліва — Яков Зубенко і Толік Лапада. Свідетельніца — невідома (???).",
       "provenance": [
         {
           "kind": "supplement",
@@ -14660,8 +14786,7 @@
         "height": 1072
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Шкільна фотографія з Николаєм Зубенком",
       "provenance": [
         {
           "kind": "supplement",
@@ -14679,8 +14804,7 @@
         "height": 1535
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Ольга Дейкало, Яков Зубенко і Николай Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14698,8 +14822,8 @@
         "height": 1044
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Вчителька хімії і военрук Кошик",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14736,8 +14860,8 @@
         "height": 1027
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
+      "description": "Зліва — Яков Зубенко і Толік Лапада. Свідетельніца — невідома (???).",
       "provenance": [
         {
           "kind": "supplement",
@@ -14755,8 +14879,9 @@
         "height": 1089
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "1 клас",
+      "description": "У другому ряду крайній зліва — Петр Зубенко.",
+      "photoPlace": "Чапліївка",
       "provenance": [
         {
           "kind": "supplement",
@@ -14793,8 +14918,9 @@
         "height": 1437
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Коля Зубенко Опанасович",
+      "description": "Зараз живе в Чапліївці. У нього є син Ромка.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14812,8 +14938,8 @@
         "height": 1553
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Наталія Зубенко",
+      "photoPlace": "Казахстан",
       "provenance": [
         {
           "kind": "supplement",
@@ -14831,8 +14957,7 @@
         "height": 1000
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Дочка Вовки Довгого, Наталія Зубенко і Кисленко Наталія",
       "provenance": [
         {
           "kind": "supplement",
@@ -14850,8 +14975,7 @@
         "height": 1538
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Ольга Дейкало, Николай Зубенко і Яков Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14869,8 +14993,8 @@
         "height": 1443
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Таня Пластун",
+      "photoPlace": "Краматорськ, Кирова 348",
       "provenance": [
         {
           "kind": "supplement",
@@ -14888,8 +15012,7 @@
         "height": 1472
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14907,8 +15030,8 @@
         "height": 1138
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Родинна фотографія",
+      "description": "Нижній ряд: зліва — Яков Зубенко, справа — дід Максим. Верхній ряд: зліва — Міша Максимович і його дружина Катя, баба Анюта, Юрченко і його дружина Маруся. Дід Максим і баба Анюта (Юрченоко ???) жили в кінці города на тимонівському шляху; їх названо двоюрідними родичами Якова Зубенка.",
       "provenance": [
         {
           "kind": "supplement",
@@ -14926,8 +15049,7 @@
         "height": 1536
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Павло Петров Дейкало і Яков Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -14945,8 +15067,8 @@
         "height": 967
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Поминальні дні біля хати Дейкалів",
+      "description": "У кінці городу біля хати Дейкалів. Зліва направо: двоє невідомих чоловіків, Міша Куркуль, Саша Петрівна Декало з дочкою Верою, Ольга Дейкало, двоє невідомих, Петр Дейкал.",
       "provenance": [
         {
           "kind": "supplement",
@@ -14983,8 +15105,8 @@
         "height": 1519
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Саша Декало й Ольга Дейкало з дітьми",
+      "description": "Зліва — Саша Петрівна Декало з дочкою Верою. Справа — Ольга Дейкало з сином Петром Зубенком.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15002,8 +15124,8 @@
         "height": 1501
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Міша Куркуль",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15021,8 +15143,11 @@
         "height": 1802
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-8feb77d0b2c88fa698d0.png",
+        "mimeType": "image/png"
+      },
+      "title": "Ніна",
       "provenance": [
         {
           "kind": "supplement",
@@ -15059,8 +15184,12 @@
         "height": 1087
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-72897d266392a8cf0d7c.png",
+        "mimeType": "image/png"
+      },
+      "title": "Родинна фотографія",
+      "description": "Ніна — дочка Тані Василівни Пластун. На фото також Таня Василівна Пластун, Яков Зубенко і Петро Васильович Пластун.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15078,8 +15207,12 @@
         "height": 1065
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-27c03807bdb1fbd3c105.png",
+        "mimeType": "image/png"
+      },
+      "title": "Вчителі з дітьми",
+      "description": "Вчителька з Танею Пелипенко на руках. Іван Савович Пилипенко з Магленом на руках. Вчителька англійської мови — на руках Петр Зубенко. Іван Савович Пилипенко та вчителька англійської мови — чоловік і дружина.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15097,8 +15230,12 @@
         "height": 1008
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-178c2546cacf2adf9bea.png",
+        "mimeType": "image/png"
+      },
+      "title": "Групова фотографія",
+      "description": "Перший ряд: 3-тя зліва — Саша Петрівна Декало, 4-та зліва — її дочка Вера; 1-й справа — Яков Зубенко, 2-й справа — Петр Зубенко.\nТретій ряд: 1-ша справа — Ольга Дейкало.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15116,8 +15253,12 @@
         "height": 1577
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-54317c27706d53f47d8e.png",
+        "mimeType": "image/png"
+      },
+      "title": "Миша Максимович Юрченко, Петр Зубенко й Оксана",
+      "description": "Миша Максимович Юрченко — крестний Петра Зубенка. Оксана — дочка Миші.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15135,8 +15276,11 @@
         "height": 1476
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-8a2a2aeadf2668325785.png",
+        "mimeType": "image/png"
+      },
+      "title": "Петро Васильович Пластун",
       "provenance": [
         {
           "kind": "supplement",
@@ -15154,8 +15298,11 @@
         "height": 1065
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-ce9345b91cef0a92d653.png",
+        "mimeType": "image/png"
+      },
+      "title": "Таня Василівна Пластун і Петро Васильович Пластун",
       "provenance": [
         {
           "kind": "supplement",
@@ -15173,8 +15320,12 @@
         "height": 963
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-da47b53298c210c7b2ba.png",
+        "mimeType": "image/png"
+      },
+      "title": "Родинна фотографія",
+      "description": "Дружина Віктора; Наталия Заприса (баба Наталка); Яков Зубенко; теща Віктора; Ольга Дейкало; Віктор Ковбаса (жили в Шостці).",
       "provenance": [
         {
           "kind": "supplement",
@@ -15192,8 +15343,11 @@
         "height": 1003
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-5d45baee92c1d594502c.png",
+        "mimeType": "image/png"
+      },
+      "title": "Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -15211,8 +15365,11 @@
         "height": 1450
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-1549a54c4806fbe130d1.png",
+        "mimeType": "image/png"
+      },
+      "title": "Петр Зубенко",
       "provenance": [
         {
           "kind": "supplement",
@@ -15230,8 +15387,12 @@
         "height": 1038
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "thumbnail": {
+        "path": "assets/photos/chapliivka-added-7ac1e2d23b764de312b7.png",
+        "mimeType": "image/png"
+      },
+      "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
+      "description": "Петр Зубенко, Ірина Іванівна Керницька, Галка Данченко, Наташа Дейкало (Сергієнко) і Саша Латюк з Смели (одногрупник).",
       "provenance": [
         {
           "kind": "supplement",
@@ -15249,8 +15410,8 @@
         "height": 1004
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Зубенко Оля і Зубенко Валера",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15382,8 +15543,7 @@
         "height": 1013
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Тетя Вера, Петр Зубенко, Ірина Іванівна Керницька, Николай Зубенко, т. Тома",
       "provenance": [
         {
           "kind": "supplement",
@@ -15420,8 +15580,9 @@
         "height": 1012
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Тетя Вера",
+      "description": "Дочка бабу Саши, систри Ольги Дейкало.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15516,8 +15677,8 @@
         "height": 1019
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Одруження Наташа Куркуль і Вася Гамулко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15535,8 +15696,8 @@
         "height": 1548
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Одруження Наташа Куркуль і Вася Гамулко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",

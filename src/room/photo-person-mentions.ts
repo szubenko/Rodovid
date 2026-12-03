@@ -7,9 +7,9 @@ const escapePattern = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$
 
 export function photoPersonMentionMatcher(family: FamilyData) {
   const names = new Map<string, Set<string>>()
-  const addName = (name: string, personId: string) => {
+  const addName = (name: string, personId: string, allowSingle = false) => {
     const key = normalizeName(name)
-    if (!key.includes(' ') || key === 'ім’я невідоме') return
+    if ((!allowSingle && !key.includes(' ')) || key === 'ім’я невідоме') return
     const existing = names.get(key) ?? new Set<string>()
     existing.add(personId)
     names.set(key, existing)
@@ -30,7 +30,7 @@ export function photoPersonMentionMatcher(family: FamilyData) {
         addName(`${surname} ${name.slice(0, -surname.length).trimEnd()}`, id)
       }
     }
-    for (const name of family.config.photoCaptionNames?.[id] ?? []) addName(name, id)
+    for (const name of family.config.photoCaptionNames?.[id] ?? []) addName(name, id, true)
   }
   const alternatives = [...names.keys()].sort((a, b) => b.length - a.length)
     .map(name => name.split(' ').map(escapePattern).join('[^\\S\\r\\n]+'))
@@ -43,7 +43,7 @@ export function photoPersonMentionMatcher(family: FamilyData) {
     for (const match of text.matchAll(pattern)) {
       const candidates = [...(names.get(normalizeName(match[0])) ?? [])]
       const inPhoto = candidates.filter(id => photoPersonIds.includes(id))
-      const personId = candidates.length === 1 ? candidates[0] : inPhoto.length === 1 ? inPhoto[0] : undefined
+      const personId = !match[0].includes(' ') ? (inPhoto.length === 1 ? inPhoto[0] : undefined) : candidates.length === 1 ? candidates[0] : inPhoto.length === 1 ? inPhoto[0] : undefined
       if (!personId) continue
       if (offset < match.index) parts.push({ text: text.slice(offset, match.index) })
       parts.push({ text: match[0], personId })

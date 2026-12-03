@@ -7,7 +7,7 @@ import type { convertGedcom } from '../gedcom/convert.ts'
 import { baselineCounts, baselineSha256 } from '../gedcom/baseline.ts'
 import { validationReport } from './report.ts'
 import type { Diagnostic } from './report.ts'
-import { reviewedExportSha256, reviewedGraphIssue, reviewedGraphIssues, octoberExportSha256, correctedOctoberExportSha256, mergedOctoberExportSha256, olenkaCorrectionSha256, yakovFamiliesSha256, nataliaSourcesSha256, export6SourcesSha256, deikaloMarriageSha256, october19ExportSha256, timofeyCorrectionSha256, petroBirthReviewSha256, october29MergeSha256, october30MergeSha256, november1MergeSha256, november4MergeSha256, november8MergeSha256, november8SecondMergeSha256, november9MergeSha256, november9SecondMergeSha256, november10MergeSha256, november11MergeSha256, november11SecondMergeSha256, november14MergeSha256, november18MergeSha256, november20MergeSha256, november22MergeSha256, november23MergeSha256, november29MergeSha256, december2MergeSha256, chronologyReviewId } from './reviewed-export.ts'
+import { reviewedExportSha256, reviewedGraphIssue, reviewedGraphIssues, octoberExportSha256, correctedOctoberExportSha256, mergedOctoberExportSha256, olenkaCorrectionSha256, yakovFamiliesSha256, nataliaSourcesSha256, export6SourcesSha256, deikaloMarriageSha256, october19ExportSha256, timofeyCorrectionSha256, petroBirthReviewSha256, october29MergeSha256, october30MergeSha256, november1MergeSha256, november4MergeSha256, november8MergeSha256, november8SecondMergeSha256, november9MergeSha256, november9SecondMergeSha256, november10MergeSha256, november11MergeSha256, november11SecondMergeSha256, november14MergeSha256, november18MergeSha256, november20MergeSha256, november22MergeSha256, november23MergeSha256, november29MergeSha256, december2MergeSha256, december3MergeSha256, december3SecondMergeSha256, chronologyReviewId } from './reviewed-export.ts'
 
 type ConversionReport = ReturnType<typeof convertGedcom>['report']
 type WithOrigin = { id: string; provenance: FamilyData['people'][number]['provenance'] }
@@ -99,8 +99,10 @@ function checkGraph(data: FamilyData, report: ConversionReport | undefined, issu
 }
 
 function checkReview(data: FamilyData, report: ConversionReport, issues: Diagnostic[]) {
-  if ([correctedOctoberExportSha256, mergedOctoberExportSha256, olenkaCorrectionSha256, yakovFamiliesSha256, nataliaSourcesSha256, export6SourcesSha256, deikaloMarriageSha256, october19ExportSha256, timofeyCorrectionSha256, petroBirthReviewSha256, october29MergeSha256, october30MergeSha256, november1MergeSha256, november4MergeSha256, november8MergeSha256, november8SecondMergeSha256, november9MergeSha256, november9SecondMergeSha256, november10MergeSha256, november11MergeSha256, november11SecondMergeSha256, november14MergeSha256, november18MergeSha256, december2MergeSha256, 'b9e65f7db0010b8643b4285d0f23818552249e63bc5a6e090012a2d8cb4f27ac'].includes(report.sha256)) {
-    const december2 = report.sha256 === december2MergeSha256
+  if ([correctedOctoberExportSha256, mergedOctoberExportSha256, olenkaCorrectionSha256, yakovFamiliesSha256, nataliaSourcesSha256, export6SourcesSha256, deikaloMarriageSha256, october19ExportSha256, timofeyCorrectionSha256, petroBirthReviewSha256, october29MergeSha256, october30MergeSha256, november1MergeSha256, november4MergeSha256, november8MergeSha256, november8SecondMergeSha256, november9MergeSha256, november9SecondMergeSha256, november10MergeSha256, november11MergeSha256, november11SecondMergeSha256, november14MergeSha256, november18MergeSha256, december2MergeSha256, december3MergeSha256, december3SecondMergeSha256, 'b9e65f7db0010b8643b4285d0f23818552249e63bc5a6e090012a2d8cb4f27ac'].includes(report.sha256)) {
+    const december3Second = report.sha256 === december3SecondMergeSha256
+    const december3 = report.sha256 === december3MergeSha256 || december3Second
+    const december2 = report.sha256 === december2MergeSha256 || december3
     const november29 = report.sha256 === november29MergeSha256 || december2
     const november23 = report.sha256 === november23MergeSha256 || november29
     const november22 = report.sha256 === november22MergeSha256 || november23
@@ -127,7 +129,9 @@ function checkReview(data: FamilyData, report: ConversionReport, issues: Diagnos
     const screenshotFamilies = report.sha256 === yakovFamiliesSha256 || correctedSources
     const correctedOlenka = report.sha256 === olenkaCorrectionSha256
     const merged = report.sha256 === mergedOctoberExportSha256 || correctedOlenka || screenshotFamilies
-    const expected = december2
+    const expected = december3Second
+      ? { people: 316, relationships: 505, events: 507, claims: 1303, places: 253 } : december3
+      ? { people: 315, relationships: 504, events: 507, claims: 1302, places: 253 } : december2
       ? { people: 296, relationships: 477, events: 507, claims: 1277, places: 253 } : november29
       ? { people: 296, relationships: 477, events: 507, claims: 1277, places: 253 } : november23
       ? { people: 214, relationships: 347, events: 419, claims: 1029, places: 186 } : november22

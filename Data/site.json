@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-02-reviewed-merged",
+  "dataVersion": "2026-12-03-2-reviewed-merged",
   "title": "Родовід Зубенків і Дейкалів",
   "homePersonId": "I1",
   "personHeadingNames": {
@@ -8,6 +8,12 @@
     "I88": "Ксения Никифорова Сальникова"
   },
   "photoCaptionNames": {
+    "I315": [
+      "Катя"
+    ],
+    "I316": [
+      "Оксаною Грибань"
+    ],
     "I205": [
       "Ванівкська (Пацикевич) Марія Михайлівна"
     ],

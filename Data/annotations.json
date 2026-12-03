@@ -334,10 +334,52 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-photos-i308",
+      "personId": "I308",
+      "photoIds": [
+        "chapliivka-added-54317c27706d53f47d8e",
+        "chapliivka-added-e1892ee79123ce15"
+      ],
+      "portraitId": "media-i308-misha-avatar"
+    },
+    {
+      "id": "person-media-photos-i316",
+      "personId": "I316",
+      "photoIds": [
+        "chapliivka-added-54317c27706d53f47d8e",
+        "chapliivka-added-e1892ee79123ce15"
+      ]
+    },
+    {
+      "id": "person-media-photos-i312",
+      "personId": "I312",
+      "photoIds": [
+        "chapliivka-added-e1892ee79123ce15",
+        "chapliivka-added-f3b83e150e9b4e4c"
+      ],
+      "portraitId": "media-i312-natasha-avatar"
+    },
+    {
+      "id": "person-media-photos-i318",
+      "personId": "I318",
+      "photoIds": [
+        "chapliivka-added-f3b83e150e9b4e4c"
+      ]
+    },
+    {
+      "id": "person-media-photos-i315",
+      "personId": "I315",
+      "photoIds": [
+        "chapliivka-added-e1892ee79123ce15"
+      ],
+      "portraitId": "media-i315-katia-avatar"
+    },
+    {
       "id": "person-media-photos-i80",
       "personId": "I80",
       "photoIds": [
-        "chapliivka-added-65cc08806887af6b"
+        "chapliivka-added-65cc08806887af6b",
+        "photo-odesa-tram-vatmany-1939"
       ],
       "portraitId": "media-i80-nykolai-avatar"
     },
@@ -4173,6 +4215,27 @@
       "mediaIds": [
         "media-record-31a52998c1fd4a4fcdd0"
       ]
+    },
+    {
+      "id": "source-details-1b09ad4cea166a6d134d",
+      "sourceId": "source-ef28f76005ab60670f7bbfc1",
+      "mediaIds": [
+        "media-record-1b09ad4cea166a6d134d"
+      ]
+    },
+    {
+      "id": "source-details-65c06cb69d642a8ee64f",
+      "sourceId": "source-2715332acf2d67b0d959b05e",
+      "mediaIds": [
+        "media-record-65c06cb69d642a8ee64f"
+      ]
+    },
+    {
+      "id": "source-details-23bedf016ad2846aa6f9",
+      "sourceId": "source-7ba244399cd039621fffeb74",
+      "mediaIds": [
+        "media-record-23bedf016ad2846aa6f9"
+      ]
     }
   ],
   "evidenceEnrichments": [
@@ -5965,16 +6028,20 @@
       "sourceId": "source-ef28f76005ab60670f7bbfc1",
       "evidenceLinkIds": [
         "evidenceLink-d290f657464f1f8b192619a8",
-        "evidenceLink-41cd5cd1223f532eac3610dc"
+        "evidenceLink-41cd5cd1223f532eac3610dc",
+        "evidence-record-1b09ad4cea166a6d134d"
       ],
+      "mediaId": "media-record-1b09ad4cea166a6d134d",
       "jsonFile": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6XST-5XV1.json"
     },
     {
       "id": "file-source-2715332acf2d67b0d959b05e",
       "sourceId": "source-2715332acf2d67b0d959b05e",
       "evidenceLinkIds": [
-        "evidenceLink-8d096f2971b1a44b4af3d5b0"
+        "evidenceLink-8d096f2971b1a44b4af3d5b0",
+        "evidence-record-65c06cb69d642a8ee64f"
       ],
+      "mediaId": "media-record-65c06cb69d642a8ee64f",
       "jsonFile": "assets/documents/source-records/пластун-василь-інша-подія-PNQ4-H1G-6X3K-5YRL.json"
     },
     {
@@ -5982,8 +6049,10 @@
       "sourceId": "source-7ba244399cd039621fffeb74",
       "evidenceLinkIds": [
         "evidenceLink-951d297ad986c501fe8fce3c",
-        "evidenceLink-7bcace99ff0b30adc2edb591"
+        "evidenceLink-7bcace99ff0b30adc2edb591",
+        "evidence-record-23bedf016ad2846aa6f9"
       ],
+      "mediaId": "media-record-23bedf016ad2846aa6f9",
       "jsonFile": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6X3L-JXHZ.json"
     },
     {
@@ -6014,6 +6083,63 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i312-natasha-avatar",
+      "path": "assets/photos/грибань-наташа-i312-аватар.png",
+      "sha256": "7382be8c3551957ffb5e02d8ad761383a70acaee0b42a5a27a9ece9168f18b4d",
+      "dimensions": {
+        "width": 247,
+        "height": 242
+      },
+      "mimeType": "image/png",
+      "title": "Наташа Грибань — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/грибань-наташа-i312/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i312-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i315-katia-avatar",
+      "path": "assets/photos/катя-i315-аватар.png",
+      "sha256": "e1b405c86da8f7dc9e3d549c50d4fb4621820b4c4681d587be98d21d9a9b8a36",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "mimeType": "image/png",
+      "title": "Катя — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/катя-i315/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i315-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i308-misha-avatar",
+      "path": "assets/photos/грибань-міша-i308-аватар.png",
+      "sha256": "1346c88021fa815d617430bec8f95991554cae4791ce296857c44c6c25b49337",
+      "dimensions": {
+        "width": 211,
+        "height": 212
+      },
+      "mimeType": "image/png",
+      "title": "Міша Грибань — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/грибань-міша-i308/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i308-avatar-2026-12-03"
+        }
+      ]
+    },
     {
       "id": "media-i80-nykolai-avatar",
       "path": "assets/photos/заприса-николай-i80-аватар.png",
@@ -13865,8 +13991,9 @@
         "height": 1543
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img062 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Одруження",
+      "description": "Одруження: Ігорь Чорний і Наташа Грибань.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13884,8 +14011,9 @@
         "height": 1062
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img062",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Традиційний український весільний наряд",
+      "description": "Традиційний український весільний наряд кінця XIX — початку XX століття.\nКінець 1940-х років",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14038,8 +14166,8 @@
         "height": 985
       },
       "mimeType": "image/png",
-      "title": "Хрещений Міша з родиною та Петром Зубенком",
-      "description": "Хрещений Міша, його сестра Наташа, Катя й Оксана (дочки Міши) і Петр Зубенко.",
+      "title": "Родинна фотографія",
+      "description": "Хрещений Міша Грибань, його сестра Наташа Грибань, його дружина Катя, Оксана Грибань і Петр Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -14958,8 +15086,9 @@
         "height": 1241
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Колють кабана",
+      "photoPlace": "Чапліївка",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15329,8 +15458,8 @@
         "path": "assets/photos/chapliivka-added-54317c27706d53f47d8e.png",
         "mimeType": "image/png"
       },
-      "title": "Миша Максимович Юрченко, Петр Зубенко й Оксана",
-      "description": "Миша Максимович Юрченко — крестний Петра Зубенка. Оксана — дочка Миші.",
+      "title": "Родинна фотографія",
+      "description": "Петр Зубенко і його крестний Міша Грибань з дочкою Оксаною Грибань.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15568,8 +15697,9 @@
         "height": 1012
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Колють кабана",
+      "photoPlace": "Чапліївка",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16292,6 +16422,77 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "chapliivka-added-2bacba3f7550f0f4c60f"
+        }
+      ]
+    },
+    {
+      "id": "media-record-1b09ad4cea166a6d134d",
+      "path": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6XST-5XV1.png",
+      "dimensions": {
+        "width": 1125,
+        "height": 466
+      },
+      "mimeType": "image/png",
+      "title": "Скан запису: пластун-василь-народження-PNQ4-H1G-6XST-5XV1",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "media-record-1b09ad4cea166a6d134d"
+        }
+      ]
+    },
+    {
+      "id": "media-record-65c06cb69d642a8ee64f",
+      "path": "assets/documents/source-records/пластун-василь-інша-подія-PNQ4-H1G-6X3K-5YRL.png",
+      "dimensions": {
+        "width": 1096,
+        "height": 346
+      },
+      "mimeType": "image/png",
+      "title": "Скан запису: пластун-василь-інша-подія-PNQ4-H1G-6X3K-5YRL",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "media-record-65c06cb69d642a8ee64f"
+        }
+      ]
+    },
+    {
+      "id": "media-record-23bedf016ad2846aa6f9",
+      "path": "assets/documents/source-records/пластун-василь-народження-PNQ4-H1G-6X3L-JXHZ.png",
+      "dimensions": {
+        "width": 1142,
+        "height": 297
+      },
+      "mimeType": "image/png",
+      "title": "Скан запису: пластун-василь-народження-PNQ4-H1G-6X3L-JXHZ",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "media-record-23bedf016ad2846aa6f9"
+        }
+      ]
+    },
+    {
+      "id": "photo-odesa-tram-vatmany-1939",
+      "path": "assets/photos/odesa-tram-vatmany-1939-30e9ccef.png",
+      "sha256": "30e9ccefa52426f037e3b48814bdab32b71671d55249fa24276c7c324f18c38b",
+      "dimensions": {
+        "width": 1200,
+        "height": 769
+      },
+      "mimeType": "image/png",
+      "title": "Ватмани одеського трамвая, 1939",
+      "description": "Ватмани одеського трамвая. Біля правого вікна стоїть Микола Заприса, який почав працювати ще 1910 року. Фото з музею Одеського міського електротранспорту (ОМЕТ).",
+      "photoPlace": "Одеса",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "photo-odesa-tram-vatmany-1939"
         }
       ]
     }
@@ -17047,6 +17248,60 @@
           "entryId": "evidence-record-31a52998c1fd4a4fcdd0"
         }
       ]
+    },
+    {
+      "id": "evidence-record-1b09ad4cea166a6d134d",
+      "sourceId": "source-ef28f76005ab60670f7bbfc1",
+      "target": {
+        "kind": "event",
+        "id": "event-9306dee1426697c13f5de623"
+      },
+      "fragment": {
+        "mediaId": "media-record-1b09ad4cea166a6d134d"
+      },
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "evidence-record-1b09ad4cea166a6d134d"
+        }
+      ]
+    },
+    {
+      "id": "evidence-record-65c06cb69d642a8ee64f",
+      "sourceId": "source-2715332acf2d67b0d959b05e",
+      "target": {
+        "kind": "event",
+        "id": "event-b991a3948d16c61cfb2836c3"
+      },
+      "fragment": {
+        "mediaId": "media-record-65c06cb69d642a8ee64f"
+      },
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "evidence-record-65c06cb69d642a8ee64f"
+        }
+      ]
+    },
+    {
+      "id": "evidence-record-23bedf016ad2846aa6f9",
+      "sourceId": "source-7ba244399cd039621fffeb74",
+      "target": {
+        "kind": "event",
+        "id": "event-7280a445f710f9bbf54fb8e2"
+      },
+      "fragment": {
+        "mediaId": "media-record-23bedf016ad2846aa6f9"
+      },
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "evidence-record-23bedf016ad2846aa6f9"
+        }
+      ]
     }
   ],
   "memories": [],
@@ -17586,6 +17841,22 @@
         }
       ],
       "markdownFile": "memories/chapliivka/zubenko-iliia-feodorovych-i12-biography.md"
+    },
+    {
+      "id": "memory-i80-zaprysa-odesa-tram",
+      "personIds": [
+        "I80"
+      ],
+      "title": "Із історії одеського трамвая — спогади Миколи Заприси",
+      "mediaIds": [],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/memories/chapliivka/zaprysa-mykola-semenovych-i80-tram.md",
+          "entryId": "memory-i80-zaprysa-odesa-tram"
+        }
+      ],
+      "markdownFile": "memories/chapliivka/zaprysa-mykola-semenovych-i80-tram.md"
     },
     {
       "id": "biography-i9-zubenko-makarii-ilianov",

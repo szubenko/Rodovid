@@ -334,6 +334,14 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-photos-i80",
+      "personId": "I80",
+      "photoIds": [
+        "chapliivka-added-65cc08806887af6b"
+      ],
+      "portraitId": "media-i80-nykolai-avatar"
+    },
+    {
       "id": "person-media-photos-i70",
       "personId": "I70",
       "photoIds": [
@@ -382,7 +390,8 @@
       "id": "person-media-photos-i6",
       "personId": "I6",
       "photoIds": [
-        "chapliivka-added-da47b53298c210c7b2ba"
+        "chapliivka-added-da47b53298c210c7b2ba",
+        "chapliivka-added-511304df3883428f"
       ],
       "portraitId": "media-i6-nataliia-avatar"
     },
@@ -455,9 +464,7 @@
     {
       "id": "person-media-i220",
       "personId": "I220",
-      "photoIds": [
-        "media-i220-yevhen-avatar"
-      ],
+      "photoIds": [],
       "portraitId": "media-i220-yevhen-avatar"
     },
     {
@@ -493,8 +500,7 @@
       "id": "person-media-i215",
       "personId": "I215",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-i215-liubov-avatar"
+        "media-unidentified-stara-ropa-teshcha-71420e1227dc"
       ],
       "portraitId": "media-i215-liubov-avatar"
     },
@@ -893,8 +899,7 @@
       "personId": "I213",
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
-        "media-i213-olia-avatar"
+        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
       ],
       "portraitId": "media-i213-olia-avatar"
     },
@@ -6009,6 +6014,25 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i80-nykolai-avatar",
+      "path": "assets/photos/заприса-николай-i80-аватар.png",
+      "sha256": "b7697f04553db01876686fb70658aed240f53a45bbbe526138ad4eb19675d00c",
+      "dimensions": {
+        "width": 310,
+        "height": 316
+      },
+      "mimeType": "image/png",
+      "title": "Николай Заприса — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/заприса-николай-i80/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i80-avatar-2026-12-03"
+        }
+      ]
+    },
     {
       "id": "media-i69-tania-avatar",
       "path": "assets/photos/пластун-таня-i69-аватар.png",
@@ -13800,8 +13824,10 @@
         "height": 1035
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img060 ( (1))",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Родинна фотографія",
+      "description": "Верхній ряд: дві дочки та дружина сина.\nСередній ряд: Николай Заприса, його дружина і син.\nТретій ряд: внуки.\nОдеса, приблизно 1969 рік",
+      "photoPlace": "Одеса",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13819,8 +13845,9 @@
         "height": 1502
       },
       "mimeType": "image/png",
-      "title": "Чапліївка — img060",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Баба Наталка з сусідкою",
+      "description": "Баба Наталка з сусідкою.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -13917,6 +13944,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото — Яков Зубенко (перший з ліва) та дядько Петро Гамулка (другий з права)",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14012,6 +14040,7 @@
       "mimeType": "image/png",
       "title": "Хрещений Міша з родиною та Петром Зубенком",
       "description": "Хрещений Міша, його сестра Наташа, Катя й Оксана (дочки Міши) і Петр Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14031,6 +14060,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14050,6 +14080,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14069,6 +14100,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14088,6 +14120,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14107,6 +14140,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14126,6 +14160,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14145,6 +14180,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14164,6 +14200,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14183,6 +14220,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14201,7 +14239,7 @@
       },
       "mimeType": "image/png",
       "title": "Маслениця",
-      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "description": "Тройка: Стрела, Голуб і Ласточка\nСзаду: Калина\nСтрлета це та кобила на якій папа перепливав Десну і отрим запалення легенів",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -14222,6 +14260,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14241,6 +14280,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14260,6 +14300,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14278,6 +14319,7 @@
       },
       "mimeType": "image/png",
       "title": "Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14297,6 +14339,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Петр Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14316,6 +14359,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Петр Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14334,6 +14378,7 @@
       },
       "mimeType": "image/png",
       "title": "Николай Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14371,7 +14416,7 @@
       },
       "mimeType": "image/png",
       "title": "Маслениця",
-      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "description": "Тройка: Стрела, Голуб і Ласточка\nСзаду: Калина\nСтрлета це та кобила на якій папа перепливав Десну і отрим запалення легенів",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -14392,6 +14437,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14410,7 +14456,7 @@
       },
       "mimeType": "image/png",
       "title": "Маслениця",
-      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "description": "Тройка: Стрела, Голуб і Ласточка\nСзаду: Калина\nСтрлета це та кобила на якій папа перепливав Десну і отрим запалення легенів",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -14430,6 +14476,7 @@
       },
       "mimeType": "image/png",
       "title": "Наталія Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14448,7 +14495,7 @@
       },
       "mimeType": "image/png",
       "title": "Маслениця",
-      "description": "Тройка: Стрела, Голуб і Ласточка. Стрела — та кобила, на якій папа перепливав Десну і після цього отримав запалення легенів.",
+      "description": "Тройка: Стрела, Голуб і Ласточка\nСзаду: Калина\nСтрлета це та кобила на якій папа перепливав Десну і отрим запалення легенів",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -14468,6 +14515,7 @@
       },
       "mimeType": "image/png",
       "title": "Маглен Толік, Таня і Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14506,6 +14554,7 @@
       },
       "mimeType": "image/png",
       "title": "Николай Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14524,6 +14573,7 @@
       },
       "mimeType": "image/png",
       "title": "Ніна",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14618,6 +14668,7 @@
       },
       "mimeType": "image/png",
       "title": "Петр Зубенко і Вера Данченко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14731,6 +14782,7 @@
       },
       "mimeType": "image/png",
       "title": "Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14750,6 +14802,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14769,6 +14822,7 @@
       "mimeType": "image/png",
       "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
       "description": "Зліва — Яков Зубенко і Толік Лапада. Свідетельніца — невідома (???).",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14787,6 +14841,7 @@
       },
       "mimeType": "image/png",
       "title": "Шкільна фотографія з Николаєм Зубенком",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14805,6 +14860,7 @@
       },
       "mimeType": "image/png",
       "title": "Ольга Дейкало, Яков Зубенко і Николай Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14843,6 +14899,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Петр Зубенко, Ірина Іванівна Керницька.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14862,6 +14919,7 @@
       "mimeType": "image/png",
       "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
       "description": "Зліва — Яков Зубенко і Толік Лапада. Свідетельніца — невідома (???).",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14882,6 +14940,7 @@
       "title": "1 клас",
       "description": "У другому ряду крайній зліва — Петр Зубенко.",
       "photoPlace": "Чапліївка",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14940,6 +14999,7 @@
       "mimeType": "image/png",
       "title": "Наталія Зубенко",
       "photoPlace": "Казахстан",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14958,6 +15018,7 @@
       },
       "mimeType": "image/png",
       "title": "Дочка Вовки Довгого, Наталія Зубенко і Кисленко Наталія",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14976,6 +15037,7 @@
       },
       "mimeType": "image/png",
       "title": "Ольга Дейкало, Николай Зубенко і Яков Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -14995,6 +15057,7 @@
       "mimeType": "image/png",
       "title": "Таня Пластун",
       "photoPlace": "Краматорськ, Кирова 348",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15013,6 +15076,7 @@
       },
       "mimeType": "image/png",
       "title": "Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15032,6 +15096,7 @@
       "mimeType": "image/png",
       "title": "Родинна фотографія",
       "description": "Нижній ряд: зліва — Яков Зубенко, справа — дід Максим. Верхній ряд: зліва — Міша Максимович і його дружина Катя, баба Анюта, Юрченко і його дружина Маруся. Дід Максим і баба Анюта (Юрченоко ???) жили в кінці города на тимонівському шляху; їх названо двоюрідними родичами Якова Зубенка.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15050,6 +15115,7 @@
       },
       "mimeType": "image/png",
       "title": "Павло Петров Дейкало і Яков Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15069,6 +15135,7 @@
       "mimeType": "image/png",
       "title": "Поминальні дні біля хати Дейкалів",
       "description": "У кінці городу біля хати Дейкалів. Зліва направо: двоє невідомих чоловіків, Міша Куркуль, Саша Петрівна Декало з дочкою Верою, Ольга Дейкало, двоє невідомих, Петр Дейкал.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15107,6 +15174,7 @@
       "mimeType": "image/png",
       "title": "Саша Декало й Ольга Дейкало з дітьми",
       "description": "Зліва — Саша Петрівна Декало з дочкою Верою. Справа — Ольга Дейкало з сином Петром Зубенком.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15148,6 +15216,7 @@
         "mimeType": "image/png"
       },
       "title": "Ніна",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15190,6 +15259,7 @@
       },
       "title": "Родинна фотографія",
       "description": "Ніна — дочка Тані Василівни Пластун. На фото також Таня Василівна Пластун, Яков Зубенко і Петро Васильович Пластун.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15213,6 +15283,7 @@
       },
       "title": "Вчителі з дітьми",
       "description": "Вчителька з Танею Пелипенко на руках. Іван Савович Пилипенко з Магленом на руках. Вчителька англійської мови — на руках Петр Зубенко. Іван Савович Пилипенко та вчителька англійської мови — чоловік і дружина.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15236,6 +15307,7 @@
       },
       "title": "Групова фотографія",
       "description": "Перший ряд: 3-тя зліва — Саша Петрівна Декало, 4-та зліва — її дочка Вера; 1-й справа — Яков Зубенко, 2-й справа — Петр Зубенко.\nТретій ряд: 1-ша справа — Ольга Дейкало.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15259,6 +15331,7 @@
       },
       "title": "Миша Максимович Юрченко, Петр Зубенко й Оксана",
       "description": "Миша Максимович Юрченко — крестний Петра Зубенка. Оксана — дочка Миші.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15281,6 +15354,7 @@
         "mimeType": "image/png"
       },
       "title": "Петро Васильович Пластун",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15303,6 +15377,7 @@
         "mimeType": "image/png"
       },
       "title": "Таня Василівна Пластун і Петро Васильович Пластун",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15326,6 +15401,7 @@
       },
       "title": "Родинна фотографія",
       "description": "Дружина Віктора; Наталия Заприса (баба Наталка); Яков Зубенко; теща Віктора; Ольга Дейкало; Віктор Ковбаса (жили в Шостці).",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15348,6 +15424,7 @@
         "mimeType": "image/png"
       },
       "title": "Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15370,6 +15447,7 @@
         "mimeType": "image/png"
       },
       "title": "Петр Зубенко",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15393,6 +15471,7 @@
       },
       "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
       "description": "Петр Зубенко, Ірина Іванівна Керницька, Галка Данченко, Наташа Дейкало (Сергієнко) і Саша Латюк з Смели (одногрупник).",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15431,6 +15510,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Петр Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15450,6 +15530,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Ірина Іванівна Керницька, Николай Зубенко.\n\nТома.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15469,6 +15550,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15507,6 +15589,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15526,6 +15609,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Яков Зубенко, Ольга Дейкало.\n\nЗубенко Валера, Зубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15544,6 +15628,7 @@
       },
       "mimeType": "image/png",
       "title": "Тетя Вера, Петр Зубенко, Ірина Іванівна Керницька, Николай Зубенко, т. Тома",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15563,6 +15648,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15622,6 +15708,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Сегрій Зубенко, Ольга Дейкало.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15641,6 +15728,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Ірина Іванівна Керницька, Яков Зубенко, Сегрій Зубенко, Ольга Дейкало.\n\nЗубенко Оля, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15660,6 +15748,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Ірина Іванівна Керницька, Николай Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15717,6 +15806,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко, Яков Зубенко.\n\nТома.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15736,6 +15826,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.\n\nЗубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15755,6 +15846,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко, Яков Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15814,6 +15906,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Петр Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15853,6 +15946,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.\n\nТома, Зубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15872,6 +15966,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "Верхній ряд: Яков Зубенко, баба Галя (жила на гурбино), Ірина Іванівна Керницька, Тома, Ольга Дейкало, Зубенко Валера.\n\nНижній ряд: внучка баби Галі, Сегрій Зубенко, Зубенко Оля, Наталія Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15891,6 +15986,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "Наталія Зубенко, Сегрій Зубенко, Зубенко Оля, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15910,6 +16006,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Сегрій Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15929,6 +16026,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Яков Зубенко, Сегрій Зубенко.\n\nЗубенко Оля, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15948,6 +16046,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.\n\nЗубенко Валера, Зубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15967,6 +16066,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.\n\nЗубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -15986,6 +16086,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.\n\nЗубенко Оля, Тома.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16005,6 +16106,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Сегрій Зубенко.\n\nЗубенко Оля, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16024,6 +16126,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко.\n\nЗубенко Оля, Зубенко Валера.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16043,6 +16146,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Сегрій Зубенко, Ольга Дейкало.\n\nВ хаті. Сергіенко Наташа з дочкою Оксаною, Сергіенко, Сергіенко Вадім.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16062,6 +16166,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко, Ольга Дейкало.\n\nТома.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16081,6 +16186,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко, Ольга Дейкало.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16100,6 +16206,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Яков Зубенко.\n\nНа веранді. Черниш.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16139,6 +16246,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16158,6 +16266,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Наталія Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко.\n\nЗубенко Оля.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -16177,6 +16286,7 @@
       "mimeType": "image/png",
       "title": "",
       "description": "На фото: Николай Зубенко.\n\nТома.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",

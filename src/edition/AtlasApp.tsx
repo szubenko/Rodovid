@@ -84,7 +84,7 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
   const previousView = useRef({ key: location.key, screen })
   useEffect(() => {
     const name = personId ? personName(family, personId) : 'Родовід'
-    document.title = `${name} — ${screen === 'isi-relatives-2' ? 'Усі 2' : screen === 'isi-relatives' ? 'Усі' : screen === 'relatives-2' ? 'Всі Родичі 2' : screen === 'relatives' ? 'Стара Всі родичі' : screen === 'vertical-minimal' ? 'Вертикальна мінімальна' : screen === 'vertical-design' ? 'Вертикальний родовід · новий дизайн' : screen === 'vertical' ? 'Вертикальний родовід' : screen === 'horizontal' ? 'Горизонтальний родовід' : screen === 'tree' ? 'Сімейний атлас' : 'Особиста кімната'}`
+    document.title = `${name} — ${screen === 'isi-relatives-2' ? 'Всі' : screen === 'isi-relatives' ? 'Усі' : screen === 'relatives-2' ? 'Всі Родичі 2' : screen === 'relatives' ? 'Стара Всі родичі' : screen === 'vertical-minimal' ? 'Вертикальна мінімальна' : screen === 'vertical-design' ? 'Вертикальний родовід · новий дизайн' : screen === 'vertical' ? 'Вертикальний родовід' : screen === 'horizontal' ? 'Горизонтальний родовід' : screen === 'tree' ? 'Сімейний атлас' : 'Особиста кімната'}`
     if (previousView.current.key !== location.key) heading.current?.focus({ preventScroll: isMap && previousView.current.screen !== 'person' })
     previousView.current = { key: location.key, screen }
   }, [family, personId, screen, isMap, location.key])
@@ -108,8 +108,8 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
       <Link to={`/horizontal/${personId}`} aria-current={screen === 'horizontal' ? 'page' : undefined}><Icon kind="horizontal" />Горизонтальний</Link>
       <Link to={`/vertical/${personId}`} aria-current={screen === 'vertical' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний</Link>
       <Link to={`/vertical-design/${personId}`} aria-current={screen === 'vertical-design' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний 2</Link>
-      <Link to={`/isi-relatives/${personId}`} aria-current={screen === 'isi-relatives' ? 'page' : undefined}><Icon kind="vertical" />Усі</Link>
-      {import.meta.env.DEV && <Link to={`/isi-relatives-2/${personId}`} aria-current={screen === 'isi-relatives-2' ? 'page' : undefined}><Icon kind="vertical" />Усі 2</Link>}
+      {import.meta.env.DEV && <Link to={`/isi-relatives/${personId}`} aria-current={screen === 'isi-relatives' ? 'page' : undefined}><Icon kind="vertical" />Усі</Link>}
+      <Link to={`/isi-relatives-2/${personId}`} aria-current={screen === 'isi-relatives-2' ? 'page' : undefined}><Icon kind="vertical" />Всі</Link>
       <Link to={`/vertical-minimal/${personId}`} aria-current={screen === 'vertical-minimal' ? 'page' : undefined}><Icon kind="vertical" />Вертикальна мін</Link>
       <span>{relationCount} рідних · {eventCount} подій</span>
     </div>
@@ -117,7 +117,7 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
       {isMap ? <>
         <div className={styles.mapIntro}><p className={styles.eyebrow}>Кожна людина — центр свого світу</p>
           {screen !== 'tree' && <span><i />Предки <i />Родина <i />Нащадки</span>}</div>
-        {import.meta.env.DEV && screen === 'isi-relatives-2' ? <FamilyTreeLocal key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
+        {screen === 'isi-relatives-2' ? <FamilyTreeLocal key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
           : screen === 'isi-relatives' ? <FamilyTree key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
           : screen === 'vertical-minimal' ? <VerticalMinimalTree key={personId} personId={personId} /> : screen === 'vertical' || screen === 'vertical-design' ? <VerticalTree key={`${screen}/${personId}`} personId={personId} portraitCards={screen === 'vertical-design'} />
           : screen === 'horizontal' ? <HorizontalTree key={personId} personId={personId} /> : <RadialMap personId={personId} />}
@@ -140,7 +140,7 @@ function Workspace() {
           <Route path="/vertical/:personId" element={<PersonView screen="vertical" />} />
           <Route path="/vertical-design/:personId" element={<PersonView screen="vertical-design" />} />
           <Route path="/isi-relatives/:personId" element={<PersonView screen="isi-relatives" />} />
-          {import.meta.env.DEV && <Route path="/isi-relatives-2/:personId" element={<PersonView screen="isi-relatives-2" />} />}
+          <Route path="/isi-relatives-2/:personId" element={<PersonView screen="isi-relatives-2" />} />
           <Route path="/vertical-minimal/:personId" element={<PersonView screen="vertical-minimal" />} />
           <Route path="/person/:personId" element={<PersonView screen="person" />} />
           <Route path="/photo-album" element={<PhotoAlbumPage showAtlasNavigation />} />

@@ -89,7 +89,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
 }) {
   const minimalCards = portraitCards && portraitVariant === 'minimal'
   const isiRelatives = portraitVariant === 'isi-relatives'
-  const title = isiRelatives ? 'Усі 2' : includeRelatives ? fullFamily ? 'Всі Родичі 2' : 'Стара Всі родичі' : portraitCards ? portraitVariant === 'minimal' ? 'Вертикальна мінімальна' : 'Вертикальний родовід · новий дизайн' : orientation === 'vertical' ? 'Вертикальний родовід' : 'Горизонтальний родовід'
+  const title = isiRelatives ? 'Всі' : includeRelatives ? fullFamily ? 'Всі Родичі 2' : 'Стара Всі родичі' : portraitCards ? portraitVariant === 'minimal' ? 'Вертикальна мінімальна' : 'Вертикальний родовід · новий дизайн' : orientation === 'vertical' ? 'Вертикальний родовід' : 'Горизонтальний родовід'
   const vertical = orientation === 'vertical'
   const mapScreen = isiRelatives ? 'isi-relatives-2' : includeRelatives ? fullFamily ? 'relatives-2' : 'relatives' : portraitCards ? portraitVariant === 'minimal' ? 'vertical-minimal' : 'vertical-design' : orientation
   const family = useFamily()

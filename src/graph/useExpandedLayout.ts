@@ -13,11 +13,11 @@ export function useExpandedLayout(request: ExpandedLayoutRequest | null) {
   const failed = !!request && failedRequest === request
 
   useEffect(() => {
-    if (!import.meta.env.DEV || !request || cached || failed) return
+    if (!request || cached || failed) return
     let active = true
     let worker: Worker | undefined
     const fail = () => { if (active) setFailedRequest(request) }
-    // Load the worker only for this local diagram, after the indicator is mounted.
+    // Load the worker after the indicator is mounted.
     void import('./expanded-layout.worker?worker').then(({ default: ExpandedLayoutWorker }) => {
       if (!active) return
       worker = new ExpandedLayoutWorker()

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import data from '../../generated/family.json'
 import { familyDataSchema, relationshipSchema } from '../data/schema'
 import { buildFamilyGraph } from './projection'
-import { ancestorPersonIds, hiddenChildrenOutsideSiblingBranches, projectVerticalFamily, siblingPersonIds } from './vertical-projection'
+import { ancestorPersonIds, childBranchControls, hiddenChildrenOutsideSiblingBranches, projectVerticalFamily, siblingBranches, siblingPersonIds } from './vertical-projection'
 import { layoutRelatives } from './relatives-layout'
 import { portraitCardMetrics, portraitLayoutOptions } from './portrait-card-layout'
 import { personName } from '../data/person-name'
@@ -212,6 +212,40 @@ describe('explicit sibling branches', () => {
       expect(hiddenChildrenOutsideSiblingBranches(graph, parent, visible)).toEqual([])
     }
     expect(hiddenChildrenOutsideSiblingBranches(graph, 'I108', new Set(['I108']))).toEqual(expect.arrayContaining(['I202', 'I203']))
+  })
+  it('offers only effective child controls after expanding every branch', () => {
+    const all = [...graph.personIds]
+    const branches = new Map(all.map(id => [id, siblingBranches(graph, id)]))
+    const options = { generations: 12, includeChildOtherParent: true, expandedSiblingPersonIds: all,
+      expandedChildPersonIds: all, expandedHalfSiblingParentIds: all }
+    const full = projectVerticalFamily(graph, 'I1', options)
+    const controls = childBranchControls(graph, full, branches, options)
+    expect(controls.children.has('I11')).toBe(false)
+    expect(controls.children.get('I16')).toBe(true)
+    expect(controls.halfChildren.get('I5')).toBe(true)
+    expect(controls.children.has('I5')).toBe(false)
+    for (const [field, displayed] of [
+      ['expandedChildPersonIds', controls.children], ['expandedHalfSiblingParentIds', controls.halfChildren],
+    ] as const) {
+      for (const [id, open] of displayed) {
+        expect(open, id).toBe(true)
+        const foldedOptions = { ...options, [field]: all.filter(person => person !== id) }
+        const folded = projectVerticalFamily(graph, 'I1', foldedOptions)
+        expect(folded.appearances.length, id).toBeLessThan(full.appearances.length)
+        const reopen = childBranchControls(graph, folded, branches, foldedOptions)
+        expect((field === 'expandedChildPersonIds' ? reopen.children : reopen.halfChildren).get(id), id).toBe(false)
+      }
+    }
+  })
+  it('lets Agafia show and hide her own children when she is the center', () => {
+    const all = [...graph.personIds], branches = new Map(all.map(id => [id, siblingBranches(graph, id)]))
+    for (const open of [false, true]) {
+      const options = { generations: 12, includeChildOtherParent: true, expandedSiblingPersonIds: all,
+        expandedHalfSiblingParentIds: [], expandedChildPersonIds: open ? ['I11'] : [] }
+      const projection = projectVerticalFamily(graph, 'I11', options)
+      expect(childBranchControls(graph, projection, branches, options).children.get('I11')).toBe(open)
+      expect(ids(projection).includes('I13')).toBe(open)
+    }
   })
   it('does not offer Olenka through both children controls', () => {
     const base = projectVerticalFamily(graph, 'I1', { generations: 12, expandedSiblingPersonIds: [...graph.personIds], expandedHalfSiblingParentIds: [], includeChildOtherParent: true })

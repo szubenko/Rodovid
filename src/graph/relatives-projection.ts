@@ -1,6 +1,6 @@
 import type { Appearance, Direction, FamilyGraph, Projection } from './projection'
 
-export type RelativeAppearance = Omit<Appearance, 'lane'> & { lane: Appearance['lane'] | 'relatives' }
+export type RelativeAppearance = Omit<Appearance, 'lane'> & { lane: Appearance['lane'] | 'relatives'; spouseOf?: string }
 export type RelativeProjection = Omit<Projection, 'appearances'> & {
   appearances: RelativeAppearance[]
   relatedCount: number

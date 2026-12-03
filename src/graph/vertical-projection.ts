@@ -72,6 +72,30 @@ export function hiddenChildrenOutsideSiblingBranches(graph: FamilyGraph, parentI
   return children.filter(id => !visible.has(id) && !covered.has(id))
 }
 
+/** An open arrow belongs to the branch that actually added the cards. */
+export function childBranchControls(graph: FamilyGraph, projection: VerticalProjection,
+  branches: ReadonlyMap<string, ReturnType<typeof siblingBranches>>, options: VerticalProjectionOptions) {
+  const children = new Map<string, boolean>(), halfChildren = new Map<string, boolean>()
+  for (const group of projection.childGroups) {
+    const controls = group.insertRow ? children : halfChildren
+    controls.set(group.personId, true)
+  }
+  const shown = new Set(projection.appearances.map(node => node.personId))
+  const expanded = new Set(options.expandedChildPersonIds), expandedHalf = new Set(options.expandedHalfSiblingParentIds)
+  const collapsed = new Set(options.collapsedAppearanceIds), collapsedAncestors = new Set(options.collapsedAncestorPersonIds)
+  for (const node of projection.appearances) {
+    if (collapsed.has(node.appearanceId)) continue
+    if (!expanded.has(node.personId) && hiddenChildrenOutsideSiblingBranches(graph, node.personId, shown).length) {
+      children.set(node.personId, false)
+    }
+    if (collapsedAncestors.has(node.personId)) continue
+    for (const [parent, relatives] of branches.get(node.personId)?.byParent ?? []) {
+      if (shown.has(parent) && !expandedHalf.has(parent) && relatives.some(id => !shown.has(id))) halfChildren.set(parent, false)
+    }
+  }
+  return { children, halfChildren }
+}
+
 /** Start with blood ancestors. Explicit sibling arrows add just those siblings
  * and their shared parents, without automatically revealing partners or descendants. */
 export function projectVerticalFamily(graph: FamilyGraph, center: string, options: VerticalProjectionOptions = {}): VerticalProjection {
@@ -137,12 +161,12 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
     const directChildren = expandedChildren.has(owner.personId)
       ? (graph.neighbors.get(owner.personId) ?? []).filter(link => link.direction === 'children' && !coveredChildren.has(link.personId)).map(link => link.personId) : []
     if (groups.every(group => !group.children.length) && !directChildren.length) continue
-    const add = (id: string, generation: number, lane: RelativeAppearance['lane']) => {
+    const add = (id: string, generation: number, lane: RelativeAppearance['lane'], spouseOf?: string) => {
       if (people.has(id)) return
       if (people.size >= budget) { truncated = true; return }
       const node: RelativeAppearance = {
         appearanceId: `appearance-sibling-${token(id)}`, personId: id, generation, lane, ring: Math.abs(generation),
-        parentAppearanceId: owner.appearanceId, relationshipId: null,
+        parentAppearanceId: owner.appearanceId, relationshipId: null, ...(spouseOf ? { spouseOf } : {}),
         slotIndex: 0, slotCount: 1, cycle: false, hiddenConnections: [],
       }
       people.set(id, node)
@@ -160,7 +184,7 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
       for (const child of directChildren) {
         for (const parent of graph.neighbors.get(child) ?? []) {
           if (parent.direction === 'parents' && partners.has(parent.personId)) {
-            if (add(parent.personId, owner.generation, 'relatives')) addedPartners.push(parent.personId)
+            if (add(parent.personId, owner.generation, 'relatives', owner.personId)) addedPartners.push(parent.personId)
           }
         }
       }
@@ -187,8 +211,8 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
         const parent = people.get(group.ownerId)!
         for (const id of addedPersonIds) for (const link of graph.neighbors.get(id) ?? []) {
           if (link.direction === 'parents' && !people.has(link.personId) && !blockedParents.has(link.personId)) {
-            add(link.personId, parent.generation, 'relatives')
-            if (people.has(link.personId)) addedOtherParentIds.push(link.personId)
+            const married = graph.neighbors.get(parent.personId)?.some(other => other.direction === 'spouses' && other.personId === link.personId)
+            if (add(link.personId, parent.generation, 'relatives', married ? parent.personId : undefined)) addedOtherParentIds.push(link.personId)
           }
         }
       }

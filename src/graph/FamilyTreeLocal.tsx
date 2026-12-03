@@ -9,7 +9,7 @@ import { layoutTree, type TreeOrientation } from './tree-layout'
 import { layoutRelatives } from './relatives-layout-local'
 import { tryLocalChildren } from './local-children-layout'
 import { projectAllRelatives } from './all-relatives-projection'
-import { ancestorPersonIds, availableVerticalGenerations, hiddenChildrenOutsideSiblingBranches, projectVerticalFamily, siblingBranches, siblingPersonIds } from './vertical-projection'
+import { ancestorPersonIds, availableVerticalGenerations, childBranchControls, projectVerticalFamily, siblingBranches, siblingPersonIds } from './vertical-projection'
 import { lifeYears, relationshipName } from './presentation'
 import { useMapCamera } from './useMapCamera'
 import { useMapViewport } from './useMapViewport'
@@ -167,15 +167,10 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   const layout = useMemo(() => 'siblingGroups' in projection ? relativeLayout(projection, directLine, portraitLayout)
     : layoutTree(projection, labels, dates, measure, orientation, directLine), [projection, relativeLayout, labels, dates, measure, orientation, directLine, portraitLayout])
   const shownIds = useMemo(() => new Set(layout.nodes.map(node => node.personId)), [layout])
-  const halfSiblingParents = new Set<string>()
-  for (const node of layout.nodes) {
-    if (settings.collapsedAncestorIds?.includes(node.personId)) continue
-    for (const [parent, children] of branches.get(node.personId)?.byParent ?? []) {
-      if (children.some(id => !shownIds.has(id)) || expandedHalfParents.includes(parent)) {
-        halfSiblingParents.add(parent)
-      }
-    }
-  }
+  const childControls = useMemo(() => 'childGroups' in projection ? childBranchControls(graph, projection, branches, {
+    expandedChildPersonIds: expandedChildren, expandedHalfSiblingParentIds: expandedHalfParents,
+    collapsedAncestorPersonIds: settings.collapsedAncestorIds, collapsedAppearanceIds: settings.collapsedAppearanceIds,
+  }) : undefined, [graph, projection, branches, expandedChildren, expandedHalfParents, settings.collapsedAncestorIds, settings.collapsedAppearanceIds])
   const visibleSkins = useMemo(() => layout.nodes.map(node => skins.get(node.personId)!), [layout, skins])
   const siblingBranchOwners = useMemo(() => new Set('siblingGroups' in projection
     ? projection.siblingGroups.map(group => group.personId) : []), [projection])
@@ -331,9 +326,8 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
               </g>
             })}</g>}
             {expandChildren && <g data-layer="children-controls">{layout.nodes.map(node => {
-              if (!(graph.neighbors.get(node.personId) ?? []).some(link => link.direction === 'children')) return null
-              const open = expandedChildren.includes(node.personId)
-              if (!open && !hiddenChildrenOutsideSiblingBranches(graph, node.personId, shownIds).length) return null
+              const open = childControls?.children.get(node.personId)
+              if (open === undefined) return null
               const action = () => {
                 const ids = expandedChildren
                 changeBranches(node.personId, { expandedChildPersonIds: open
@@ -341,7 +335,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
               }
               const label = `${open ? 'Сховати' : 'Показати'} дітей: ${labels.get(node.personId)}`
               const scale = Math.min(3, 1 / settings.zoom)
-              const x = halfSiblingParents.has(node.personId) ? node.x - node.width * .15 : node.x
+              const x = childControls?.halfChildren.has(node.personId) ? node.x - node.width * .15 : node.x
               return <g key={node.personId} className={styles.siblingToggle}
                 transform={`translate(${x} ${node.y + node.height / 2 + 5 * scale}) scale(${scale})`}
                 data-camera-control data-children-person-id={node.personId} role="button" tabIndex={0}
@@ -353,9 +347,9 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
               </g>
             })}</g>}
             {separateHalfSiblings && <g data-layer="half-sibling-controls">{layout.nodes.map(node => {
-              if (!halfSiblingParents.has(node.personId)) return null
               const expandedParents = expandedHalfParents
-              const open = expandedParents.includes(node.personId)
+              const open = childControls?.halfChildren.get(node.personId)
+              if (open === undefined) return null
               const action = () => changeBranches(node.personId, { expandedHalfSiblingParentIds: open
                 ? expandedParents.filter(id => id !== node.personId) : [...expandedParents, node.personId] })
               const label = `${open ? 'Сховати' : 'Показати'} дітей з іншої родини: ${labels.get(node.personId)}`

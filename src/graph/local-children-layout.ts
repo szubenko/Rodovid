@@ -1,7 +1,8 @@
 import type { layoutRelatives, RelativeLayoutOptions, RelativeNode } from './relatives-layout-local'
 import type { FamilyGraph } from './projection'
 import { labelBlock, type TextMeasure } from './text-block'
-import { childRowSlots } from './child-row-slots'
+import { childRowSlots, expandedPartnerScale, expandedPartnerSide, husbandSiblingPadding } from './child-row-slots'
+import { siblingPersonIds } from './vertical-projection'
 
 type Layout = ReturnType<typeof layoutRelatives>
 type Projection = Parameters<typeof layoutRelatives>[0]
@@ -49,18 +50,33 @@ export function tryLocalChildren(previous: Layout, next: Projection, ownerId: st
   if (!added.length || added.length !== expected.size || added.some(node => !expected.has(node.personId))
     || next.appearances.length !== old.size + added.length) return
 
-  const scale = options.lateralScale ?? 1
-  const width = options.cardWidth * scale, height = options.cardHeight * scale
-  const partnerSide = graph.sexByPerson.get(ownerId) === 'F' ? -1 : 1
-  const partnerX = owner.x + partnerSide * ((owner.width + width) / 2 + options.spouseGap)
+  if (next.appearances.some(node => old.has(node.appearanceId) && old.get(node.appearanceId)!.spouseOf !== node.spouseOf)) return
+  const lateralScale = options.lateralScale ?? .8
+  const partnerScale = (id: string) => options.separateAncestorColumns ? expandedPartnerScale(graph, id, lateralScale) : lateralScale
+  const spouseScale = partners.length ? partnerScale(partners[0]!) : lateralScale
+  const width = options.cardWidth * lateralScale
+  const partnerSide = expandedPartnerSide(graph, ownerId)
+  const partnerX = owner.x + partnerSide * ((owner.width + options.cardWidth * spouseScale) / 2 + options.spouseGap)
+  if (partners.length && options.separateAncestorColumns) {
+    const padding = husbandSiblingPadding(graph, partners[0]!, options.familyGap)
+    if (padding) {
+      const siblings = new Set(siblingPersonIds(graph, ownerId))
+      const outerEdge = partnerSide * partnerX + options.cardWidth * spouseScale / 2
+      if (previous.nodes.some(node => node.generation === owner.generation && siblings.has(node.personId)
+        && partnerSide * (node.x - owner.x) > 0
+        && partnerSide * node.x - node.width / 2 < outerEdge + options.familyGap + padding - .01)) return
+    }
+  }
   const center = partners.length ? (owner.x + partnerX) / 2 : owner.x
   const row = previous.nodes.find(node => node.generation === owner.generation + 1)
-  const top = row ? cardBox(row).top : cardBox(owner).top + options.cardHeight + options.minimumRowGap
-  const join = cardBox(owner).bottom + options.joinOffset
+  const ownerTop = cardBox(owner).top
+  const top = row ? cardBox(row).top : ownerTop + options.cardHeight + options.minimumRowGap
+  const join = ownerTop + Math.max(owner.height, partners.length ? options.cardHeight * spouseScale : 0) + options.joinOffset
   const bus = join + options.joinOffset
   if (top <= bus + 8) return
   const { slots, reservedWidth } = childRowSlots(children, graph, new Set(next.appearances.map(n => n.personId)),
-    () => ({ left: width / 2, right: width / 2 }), width + options.spouseGap)
+    () => ({ left: width / 2, right: width / 2 }), id => options.cardWidth * partnerScale(id) + options.spouseGap,
+    options.separateAncestorColumns ? options.familyGap : 0)
   const span = slots.reduce((sum, slot) => sum + slot.left + slot.right, (children.length - 1) * options.familyGap)
   // On the left of the pedigree, keep the right end at its unreserved position.
   const focus = previous.nodes.find(node => node.lane === 'center')!
@@ -72,9 +88,10 @@ export function tryLocalChildren(previous: Layout, next: Projection, ownerId: st
   }))
   const fresh = added.map(node => {
     const partner = partners.includes(node.personId)
+    const scale = partner ? spouseScale : lateralScale, height = options.cardHeight * scale
     const x = partner ? partnerX : childX.get(node.personId)!
     const block = labelBlock(labels.get(node.personId) ?? '', dates.get(node.personId) ?? '', 20, 18, measure, 264)
-    return { ...node, x, y: (partner ? cardBox(owner).top : top) + height / 2, width, height,
+    return { ...node, x, y: (partner ? ownerTop : top) + height / 2, width: options.cardWidth * scale, height,
       generation: owner.generation + (partner ? 0 : 1), text: { width: block.width * scale, height: block.height * scale,
         lines: block.lines.map(line => ({ ...line, y: line.y * scale, fontSize: line.fontSize * scale })) } }
   })

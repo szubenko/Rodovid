@@ -2,11 +2,13 @@ import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { personName } from '../data/person-name'
 import { confidenceLabels } from '../data/schema'
 import { useFamily, useView } from '../navigation/context'
+import { LoadingDots } from '../navigation/LoadingScreen'
 import { portraitMapBaseZoom } from '../navigation/view-state'
 import { EvidenceForTarget } from '../room/Evidence'
 import { availableGenerations, buildFamilyGraph, directLinePersonIds, projectFamily } from './projection'
 import { layoutTree, type TreeOrientation } from './tree-layout'
-import { layoutRelatives } from './relatives-layout-local'
+import { layoutRelatives, measureRelativeLabels } from './relatives-layout-local'
+import { useExpandedLayout } from './useExpandedLayout'
 import { tryLocalChildren } from './local-children-layout'
 import { projectAllRelatives } from './all-relatives-projection'
 import { ancestorPersonIds, availableVerticalGenerations, childBranchControls, projectVerticalFamily, siblingBranches, siblingPersonIds } from './vertical-projection'
@@ -24,6 +26,8 @@ import { PersonCardArtwork, SkinnedPersonCard } from './SkinnedPersonCard'
 import { personCardSkin } from './person-card-skin'
 import { PortraitCardDefinitions, PortraitPersonCard } from './PortraitPersonCard'
 import { portraitCardMetrics, portraitLayoutOptions } from './portrait-card-layout'
+
+const emptyLayout: ReturnType<typeof layoutRelatives> = { nodes: [], edges: [], width: 0, height: 0 }
 
 function createNameMeasure() {
   const context = document.createElement('canvas').getContext('2d')
@@ -164,8 +168,18 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   // Branch anchoring asks for the next layout before dispatch. Reuse it when React
   // renders that projection, and when the same branch is opened again.
   const relativeLayout = useMemo(() => createRelativeLayout(graph, labels, dates, measure), [graph, labels, dates, measure])
-  const layout = useMemo(() => 'siblingGroups' in projection ? relativeLayout(projection, directLine, portraitLayout)
-    : layoutTree(projection, labels, dates, measure, orientation, directLine), [projection, relativeLayout, labels, dates, measure, orientation, directLine, portraitLayout])
+  const fullRequest = useMemo(() => {
+    if (!allBranchesOpen || !portraitLayout || !('siblingGroups' in projection)) return null
+    const blocks = measureRelativeLabels(projection, labels, dates, measure, directLine)
+    return { projection, graph, blocks, directLine, options: portraitLayout }
+  }, [allBranchesOpen, projection, graph, labels, dates, measure, directLine, portraitLayout])
+  const full = useExpandedLayout(fullRequest)
+  const layout = useMemo(() => {
+    if (fullRequest) return full.layout ?? emptyLayout
+    return 'siblingGroups' in projection ? relativeLayout(projection, directLine, portraitLayout)
+      : layoutTree(projection, labels, dates, measure, orientation, directLine)
+  }, [fullRequest, full.layout, projection, relativeLayout, labels, dates, measure, orientation, directLine, portraitLayout])
+  const preparing = !!fullRequest && !full.layout && !full.failed
   const shownIds = useMemo(() => new Set(layout.nodes.map(node => node.personId)), [layout])
   const childControls = useMemo(() => 'childGroups' in projection ? childBranchControls(graph, projection, branches, {
     expandedChildPersonIds: expandedChildren, expandedHalfSiblingParentIds: expandedHalfParents,
@@ -174,7 +188,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   const visibleSkins = useMemo(() => layout.nodes.map(node => skins.get(node.personId)!), [layout, skins])
   const siblingBranchOwners = useMemo(() => new Set('siblingGroups' in projection
     ? projection.siblingGroups.map(group => group.personId) : []), [projection])
-  const center = layout.nodes.find(node => node.lane === 'center')!
+  const center = layout.nodes.find(node => node.lane === 'center') ?? { x: 0, y: 0 }
   const offset = { x: width / 2 - center.x, y: height / 2 - center.y }
   const zoomReference = portraitCards ? portraitMapBaseZoom : state.initialMapZoom
   useMapCamera(container, width, settings, dispatch, height, zoomReference)
@@ -239,11 +253,11 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
       <button aria-label="Зменшити масштаб" disabled={settings.zoom <= minZoom} onClick={() => changeScale(1 / 1.25)}>−</button>
       <output aria-label="Масштаб карти">{formatCameraZoom(settings.zoom, zoomReference)}</output>
       <button aria-label="Збільшити масштаб" disabled={settings.zoom >= maxZoom} onClick={() => changeScale(1.25)}>+</button>
-      <button onClick={() => dispatch({ type: 'map', settings: fitCamera({ x: offset.x, y: offset.y,
+      <button disabled={!layout.nodes.length} onClick={() => dispatch({ type: 'map', settings: fitCamera({ x: offset.x, y: offset.y,
         width: layout.width, height: layout.height }, width, height) })}>Вмістити карту</button>
       <button onClick={() => dispatch({ type: 'map', settings: { zoom: 1, pan: { x: 0, y: 0 } } })}>До центру</button>
       <button onClick={toggleExpansion} aria-pressed={expanded}>{expanded ? 'Згорнути діаграму' : 'На весь екран'}</button>
-      <button onClick={() => { void savePng() }} disabled={exportState === 'exporting'}>{exportState === 'exporting' ? 'Готуємо PNG…' : 'Зберегти PNG'}</button>
+      <button onClick={() => { void savePng() }} disabled={!layout.nodes.length || exportState === 'exporting'}>{exportState === 'exporting' ? 'Готуємо PNG…' : 'Зберегти PNG'}</button>
       {isiRelatives && <label className={styles.expandAll}>
         <input type="checkbox" checked={allBranchesOpen} onChange={event => toggleAllBranches(event.target.checked)} />
         Розгорнути
@@ -258,7 +272,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
     {exportState !== 'idle' && <p className={shared.exportStatus} role="status">{exportState === 'exporting' ? 'Створюємо PNG високої якості…'
       : exportState === 'saved' ? 'PNG збережено у файл.' : 'Не вдалося створити PNG. Спробуйте ще раз.'}</p>}
     <div ref={container} className={styles.canvas} data-map-viewport>
-      <svg ref={svg} viewBox={`0 0 ${width} ${height}`} role="group" aria-label={`${title}: ${labels.get(personId)}`}>
+      <svg ref={svg} viewBox={`0 0 ${width} ${height}`} role="group" aria-busy={preparing || undefined} aria-label={`${title}: ${labels.get(personId)}`}>
         {!minimalCards && <defs><PersonCardArtwork id={`${prefix}-skin-artwork`} skins={visibleSkins} /></defs>}
         {portraitCards && <defs><PortraitCardDefinitions artworkId={`${prefix}-skin-artwork`} skins={visibleSkins} metrics={portraitMetrics} /></defs>}
         <g data-layer="camera" transform={`translate(${settings.pan.x * width} ${settings.pan.y * height}) scale(${settings.zoom})`}>
@@ -384,6 +398,9 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
           </g></g>
         </g>
       </svg>
+      {preparing && <div className={styles.layoutStatus} role="status">Розгортаємо всі гілки…<LoadingDots /></div>}
+      {full.failed && <div className={styles.layoutStatus} role="alert">Не вдалося розгорнути всі гілки.
+        <button onClick={full.retry}>Спробувати ще раз</button></div>}
     </div>
     <PersonTooltip key={`${personId}/${settings.zoom}/${settings.pan.x}/${settings.pan.y}/${generations}/${expanded}/${compact}/${settings.expandedSiblingIds?.join(',')}/${settings.expandedHalfSiblingParentIds?.join(',')}/${settings.collapsedSiblingIds?.join(',')}/${settings.collapsedAncestorIds?.join(',')}`} container={container} />
     {projection.truncated && <p role="status">Показано частину гілок. Інші люди доступні в покажчику.</p>}

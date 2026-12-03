@@ -1,6 +1,6 @@
 import type { FamilyGraph } from './projection'
 import type { RelativeAppearance, RelativeProjection } from './relatives-projection'
-import { labelBlock, type TextMeasure } from './text-block'
+import { labelBlock, type LabelBlock, type TextMeasure } from './text-block'
 import type { TreeLayout, TreeNode } from './tree-layout'
 import { centerFamilyParents } from './family-centering'
 import { orderVerticalFamilies } from './vertical-family-order-local'
@@ -27,11 +27,23 @@ export type RelativeLayoutOptions = {
   separateAncestorColumns?: boolean
 }
 
+type LayoutProjection = Pick<RelativeProjection, 'appearances' | 'edges'> & { siblingGroups?: SiblingGroup[]; childGroups?: SiblingGroup[] }
+
+export function measureRelativeLabels(input: LayoutProjection, labels: ReadonlyMap<string, string>, dates: ReadonlyMap<string, string>,
+  measure: TextMeasure, directLine?: ReadonlySet<string>) {
+  return new Map(input.appearances.map(node => [node.appearanceId,
+    labelBlock(labels.get(node.personId) ?? 'Ім’я невідоме', dates.get(node.personId) ?? '', directLine || node.lane === 'relatives' ? 20 : 22, 18, measure, 264)]))
+}
+
+export function layoutRelatives(input: LayoutProjection, graph: FamilyGraph, labels: ReadonlyMap<string, string>, dates: ReadonlyMap<string, string>,
+  measure: TextMeasure, directLine?: ReadonlySet<string>, options?: RelativeLayoutOptions) {
+  return layoutMeasuredRelatives(input, graph, measureRelativeLabels(input, labels, dates, measure, directLine), directLine, options)
+}
+
 /** Pack spouses together, then order and align family groups between rows.
  * Every row has its own nonoverlap constraint; lateral branches never create
  * duplicate cards. Long/conflicting edges use a gutter outside all cards. */
-export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 'edges'> & { siblingGroups?: SiblingGroup[]; childGroups?: SiblingGroup[] }, graph: FamilyGraph,
-  labels: ReadonlyMap<string, string>, dates: ReadonlyMap<string, string>, measure: TextMeasure,
+export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGraph, blocks: ReadonlyMap<string, LabelBlock>,
   directLine?: ReadonlySet<string>, options?: RelativeLayoutOptions): Omit<TreeLayout, 'nodes'> & { nodes: RelativeNode[] } {
   // An explicitly opened descendant branch gets its own row. Keep the
   // existing pedigree together below it instead of pushing a couple apart.
@@ -64,13 +76,13 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   const baseIds = new Set(baseAppearances.map(node => node.appearanceId))
   const opensBesideCenter = options?.separateAncestorColumns && insertedGroups.some(group =>
     visualByPerson.get(group.personId)!.generation === -1)
-  const basePositions = new Map(insertedGroups.length > 1 || opensBesideCenter ? layoutRelatives({
+  const basePositions = new Map(insertedGroups.length > 1 || opensBesideCenter ? layoutMeasuredRelatives({
     appearances: baseAppearances,
     edges: input.edges.filter(edge => baseIds.has(edge.fromAppearanceId) && baseIds.has(edge.toAppearanceId)),
     siblingGroups: input.siblingGroups?.filter(group => !insertedPeople.has(group.personId)).map(group => ({
       ...group, addedPersonIds: group.addedPersonIds.filter(id => !insertedPeople.has(id)),
     })),
-  }, graph, labels, dates, measure, directLine, options).nodes.map(node => [node.personId, node.x]) : [])
+  }, graph, blocks, directLine, options).nodes.map(node => [node.personId, node.x]) : [])
   const placedGroups = new Set<SiblingGroup>()
   for (const group of insertedGroups) {
     if (placedGroups.has(group)) continue
@@ -172,10 +184,8 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   const padding = 28, familyGap = options?.familyGap ?? (directLine ? 80 : 120), spouseGap = options?.spouseGap ?? 24
   const trackSpacing = options?.trackSpacing ?? 16, joinOffset = options?.joinOffset ?? 56, channelOffset = options?.channelOffset ?? 100
   const multiChildStemExtra = options?.multiChildStemExtra ?? 0
-  const blocks = new Map(projection.appearances.map(node => [node.appearanceId,
-    labelBlock(labels.get(node.personId) ?? 'Ім’я невідоме', dates.get(node.personId) ?? '', directLine || node.lane === 'relatives' ? 20 : 22, 18, measure, 264)]))
-  const cardWidth = options?.cardWidth ?? Math.max(272, ...[...blocks.values()].map(block => block.width + 40))
-  const cardHeight = options?.cardHeight ?? Math.max(128, ...[...blocks.values()].map(block => block.height + 40))
+  const cardWidth = options?.cardWidth ?? Math.max(272, ...appearances.map(node => blocks.get(node.appearanceId)!.width + 40))
+  const cardHeight = options?.cardHeight ?? Math.max(128, ...appearances.map(node => blocks.get(node.appearanceId)!.height + 40))
   const mainHeight = directLine ? cardHeight : Math.max(152, cardHeight * 1.18)
   const sizes = new Map(projection.appearances.map(node => [node.personId, directLine ? {
     width: cardWidth * cardScale(node),
@@ -735,11 +745,11 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     }
     const baseAppearances = input.appearances.filter(node => !insertedIds.has(node.personId))
     const baseIds = new Set(baseAppearances.map(node => node.appearanceId))
-    const base = layoutRelatives({ appearances: baseAppearances,
+    const base = layoutMeasuredRelatives({ appearances: baseAppearances,
       edges: input.edges.filter(edge => baseIds.has(edge.fromAppearanceId) && baseIds.has(edge.toAppearanceId)),
       siblingGroups: input.siblingGroups?.filter(group => !insertedIds.has(group.personId)),
       childGroups: input.childGroups?.filter(group => !group.insertRow && !halfBranches.has(group) && !insertedIds.has(group.personId)),
-    }, graph, labels, dates, measure, directLine, options)
+    }, graph, blocks, directLine, options)
     for (const node of base.nodes) byPersonId.get(node.personId)!.x = node.x
   }
   const childGroups = [...projection.childGroups ?? []].sort((a, b) =>

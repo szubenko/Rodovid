@@ -27,6 +27,10 @@ function RootsOrnament() {
   </svg>
 }
 
+export function LoadingDots() {
+  return <div className={styles.dots} aria-hidden="true"><span /><span /><span /></div>
+}
+
 export function LoadingScreen() {
   return <main className={styles.screen} aria-busy="true" aria-labelledby="loading-title">
     <section className={styles.card}>
@@ -38,7 +42,7 @@ export function LoadingScreen() {
         <p className={styles.eyebrow}>Сімейна історія</p>
         <h1 id="loading-title">Мій родовід</h1>
         <p className={styles.status} role="status">Завантажуємо родовід…</p>
-        <div className={styles.dots} aria-hidden="true"><span /><span /><span /></div>
+        <LoadingDots />
       </div>
       <figure className={`${styles.emblem} ${styles.right}`}>
         <Foliage /><img src={staraSil} width="512" height="658" alt="Герб Старої Солі" />

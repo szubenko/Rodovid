@@ -7,6 +7,7 @@ import { orderVerticalFamilies } from './vertical-family-order-local'
 import { ancestorBranchOrder } from './ancestor-branch-order'
 import type { SiblingGroup } from './vertical-projection'
 import { routeSiblingDetours } from './sibling-line-detours'
+import { childRowSlots } from './child-row-slots'
 
 export type RelativeNode = Omit<TreeNode, 'lane'> & { lane: RelativeAppearance['lane'] }
 type Group = { ids: string[]; generation: number; x: number; width: number }
@@ -37,9 +38,10 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   const appearances = input.appearances.map(node => ({ ...node }))
   const visualByPerson = new Map(appearances.map(node => [node.personId, node]))
   const allInsertedGroups = (input.childGroups ?? []).filter(group => group.insertRow)
+  const childrenByOwner = new Map(allInsertedGroups.map(group => [group.personId, group]))
   const halfDescendants = new Set((input.childGroups ?? []).filter(group => !group.insertRow).flatMap(group => group.addedPersonIds))
-  for (const id of halfDescendants) for (const group of allInsertedGroups.filter(item => item.personId === id)) {
-    for (const childId of group.addedPersonIds) halfDescendants.add(childId)
+  for (const id of halfDescendants) {
+    for (const childId of childrenByOwner.get(id)?.addedPersonIds ?? []) halfDescendants.add(childId)
   }
   // Descendants of an opened half-family are positioned locally below that
   // branch; they must not insert a row through the unrelated pedigree.
@@ -126,6 +128,41 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     for (const node of appearances) if (node.generation >= row && !children.has(node.personId) && !protectedIds.has(node.personId)) node.generation++
     for (const id of children) visualByPerson.get(id)!.generation = row
   }
+  // When a half-sibling's own children open, the established family of the
+  // common parent moves down together. Collect it before changing any ranks.
+  const lowered = new Set<string>()
+  const branchRows = new Set<number>()
+  for (const half of input.childGroups ?? []) {
+    if (half.insertRow || !half.addedPersonIds.some(id => allInsertedGroups.some(group => group.personId === id))) continue
+    for (const link of graph.neighbors.get(half.personId) ?? []) {
+      if (link.direction !== 'children' || !directLine?.has(link.personId) || half.addedPersonIds.includes(link.personId)) continue
+      const child = visualByPerson.get(link.personId)
+      if (!child || !half.addedPersonIds.some(id => visualByPerson.get(id)?.generation === child.generation)) continue
+      lowered.add(child.personId)
+      branchRows.add(child.generation)
+    }
+  }
+  for (const id of lowered) {
+    const node = visualByPerson.get(id)!
+    // The lateral cards belong to their owner's row, including when a spouse
+    // joins the lowered branch. Their visible descendants move with them.
+    for (const siblings of input.siblingGroups ?? []) {
+      if (siblings.personId !== id) continue
+      for (const siblingId of siblings.addedPersonIds) {
+        if (visualByPerson.get(siblingId)?.generation === node.generation && !halfDescendants.has(siblingId)) {
+          lowered.add(siblingId)
+        }
+      }
+    }
+    for (const link of graph.neighbors.get(id) ?? []) {
+      const relative = visualByPerson.get(link.personId)
+      if (!relative) continue
+      // A child moves with their parent even when revealed via another marriage.
+      if ((link.direction === 'children' && relative.generation > node.generation)
+        || (link.direction === 'spouses' && relative.generation === node.generation && !halfDescendants.has(relative.personId))) lowered.add(relative.personId)
+    }
+  }
+  for (const id of lowered) visualByPerson.get(id)!.generation++
   const projection = { ...input, appearances }
   const padding = 28, familyGap = options?.familyGap ?? (directLine ? 80 : 120), spouseGap = options?.spouseGap ?? 24
   const trackSpacing = options?.trackSpacing ?? 16, joinOffset = options?.joinOffset ?? 56, channelOffset = options?.channelOffset ?? 100
@@ -712,10 +749,17 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
   })
   const footprint = (id: string) => footprints.get(id) ?? cardFootprint(id)
   const childSlot = options?.separateAncestorColumns ? footprint : cardFootprint
-  const childSpan = (group: SiblingGroup) => group.addedPersonIds.reduce((span, id) => {
-    const { left, right } = childSlot(id)
-    return span + left + right
-  }, (group.addedPersonIds.length - 1) * familyGap)
+  const visible = new Set(byPersonId.keys())
+  const slotsFor = (group: SiblingGroup) => options?.separateAncestorColumns && group.insertRow
+    ? childRowSlots(group.addedPersonIds, graph, visible, childSlot, cardWidth * (options.lateralScale ?? 1) + spouseGap)
+    : { slots: group.addedPersonIds.map(childSlot), reservedWidth: 0 }
+  const focus = nodes.find(node => node.lane === 'center')!
+  const childRow = (group: SiblingGroup) => {
+    const { slots, reservedWidth } = slotsFor(group)
+    const span = slots.reduce((sum, slot) => sum + slot.left + slot.right, (slots.length - 1) * familyGap)
+    const offset = !group.addedOtherParentIds?.length && byPersonId.get(group.personId)!.x < focus.x ? -reservedWidth / 2 : 0
+    return { slots, span, offset }
+  }
   const partnerOffsets = new Map<string, number>()
   for (const group of [...childGroups].reverse()) {
     if (!group.insertRow) continue
@@ -734,7 +778,9 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
         center = offset / 2
       }
     }
-    const halfSpan = childSpan(group) / 2
+    const { span, offset } = childRow(group)
+    const halfSpan = span / 2
+    center += offset
     footprints.set(parent.personId, { left: Math.max(left, halfSpan - center), right: Math.max(right, halfSpan + center) })
   }
   // Carry the opening through the pedigree before routing any connections.
@@ -839,12 +885,12 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       makeRoom(row, side, edge)
     }
     const children = group.addedPersonIds.map(id => byPersonId.get(id)!)
-    const span = childSpan(group)
-    const center = parent.x + (partnerOffset ?? 0) / 2
+    const { span, offset, slots } = childRow(group)
+    const center = parent.x + (partnerOffset ?? 0) / 2 + offset
     let left = center - span / 2
-    for (const child of children) {
+    for (const [index, child] of children.entries()) {
       pendingCards.delete(child.personId)
-      const slot = childSlot(child.personId)
+      const slot = slots[index]!
       child.x = left + slot.left
       left += slot.left + slot.right + familyGap
     }
@@ -1077,61 +1123,64 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       }
     } else row.forEach((family, index) => { family.track = index })
   }
-  const rowTops = new Map<number, number>()
-  let nextRowTop = padding
   // Reserve a channel below each inserted row for the branches continuing
   // into the original pedigree. The children’s cards and their own bus
   // occupy the space above this channel.
   const insertedRows = new Set((input.childGroups ?? []).filter(group => group.insertRow && !localGroups.has(group))
     .flatMap(group => group.addedPersonIds.map(id => byPersonId.get(id)!.generation)))
-  let extraSpace = 0
-  for (const generation of generations) {
-    rowTops.set(generation, (options?.separateFamilyBands ? nextRowTop : padding + (generation - minGeneration) * step) + extraSpace)
-    if (insertedRows.has(generation)) extraSpace += joinOffset
-    if (options?.separateFamilyBands) {
-      const tracks = familiesByRow.get(generation) ?? []
-      const lastTrack = Math.max(-1, ...tracks.map(family => family.track))
-      nextRowTop += mainHeight + Math.max(options.minimumRowGap, lastTrack * trackSpacing + channelOffset + joinOffset)
-    }
+  for (const row of branchRows) insertedRows.add(row)
+  const rowHeight = (generation: number) => {
+    if (!options?.separateFamilyBands) return step
+    const tracks = familiesByRow.get(generation) ?? []
+    const lastTrack = Math.max(-1, ...tracks.map(family => family.track))
+    return mainHeight + Math.max(options.minimumRowGap, lastTrack * trackSpacing + channelOffset + joinOffset)
   }
-  for (const node of nodes) node.y += rowTops.get(node.generation)!
-  const rowBottom = (node: RelativeNode) => rowTops.get(node.generation)! + mainHeight
-  if (options?.separateAncestorColumns) for (const group of (input.childGroups ?? []).filter(item => !item.insertRow)) {
+  // Row insertion reserves space across the pedigree. Once horizontal positions
+  // are final, reclaim the free rows beneath each expanded family, parents first.
+  if (options?.separateAncestorColumns) for (const group of childGroups) {
     const parent = byPersonId.get(group.personId)!
     const children = group.addedPersonIds.map(id => byPersonId.get(id)!)
-    const nextTop = rowTops.get(parent.generation + 1)
-    if (nextTop === undefined || !children.length) continue
+    if (!children.length || !rows.has(parent.generation + 1)) continue
     const originalGeneration = children[0]!.generation
     if (originalGeneration <= parent.generation + 1 || children.some(child => child.generation !== originalGeneration)) continue
     const family = familyByChild.get(children[0]!.personId)
-    if (!family || nextTop <= rowBottom(parent) + channelOffset + family.track * trackSpacing
+    const clearance = rowHeight(parent.generation) - mainHeight + (insertedRows.has(parent.generation) ? joinOffset : 0)
+    if (!family || clearance <= channelOffset + family.track * trackSpacing
       + (rowsWithMultipleChildren.has(parent.generation) ? multiChildStemExtra : 0) + 8) continue
     const targetGeneration = new Map(children.map(child => [child.personId, parent.generation + 1]))
-    let supported = true
+    // Keep the partner revealed by a child expansion beside that child's parent.
+    // Establish the whole movable family before inspecting its links: both
+    // parents have a link to the same child, even if only one owns the arrow.
     for (const [id, generation] of targetGeneration) {
-      const descendants = (input.childGroups ?? []).filter(item => item.personId === id && item.insertRow)
-        .flatMap(item => item.addedPersonIds)
-      for (const link of graph.neighbors.get(id) ?? []) {
-        if (!byPersonId.has(link.personId)) continue
-        if (link.direction === 'spouses' || (link.direction === 'children' && !descendants.includes(link.personId))) supported = false
-      }
-      for (const id of descendants) targetGeneration.set(id, generation + 1)
+      const branch = childrenByOwner.get(id)
+      if (!branch) continue
+      for (const partner of branch.addedOtherParentIds ?? []) targetGeneration.set(partner, generation)
+      for (const child of branch.addedPersonIds) targetGeneration.set(child, generation + 1)
     }
-    if (!supported) continue
+    const externalParents = new Set([group.personId, ...group.addedOtherParentIds ?? [],
+      ...family.parents.map(p => p.personId)])
+    const anchored = [...targetGeneration].some(([id, generation]) => (graph.neighbors.get(id) ?? []).some(link => {
+      const relative = byPersonId.get(link.personId)
+      if (!relative) return false
+      const expected = generation + (link.direction === 'parents' ? -1 : link.direction === 'children' ? 1 : 0)
+      if (link.direction === 'parents' && externalParents.has(link.personId)) return relative.generation !== expected
+      return targetGeneration.get(link.personId) !== expected
+    }))
+    if (anchored) continue
     const moving = new Set(targetGeneration.keys())
-    const targets = [...targetGeneration].map(([id, generation]) => {
-      const node = byPersonId.get(id)!, top = rowTops.get(generation)
-      return { node, generation, y: top === undefined ? undefined : top + (directLine && !options.alignCardTops ? mainHeight : node.height) / 2 }
-    })
-    if (targets.some(target => target.y === undefined)) continue
+    const targets = [...targetGeneration].map(([id, generation]) => ({ node: byPersonId.get(id)!, generation }))
+    if (targets.some(target => !rows.has(target.generation))) continue
+    // Include earlier candidates in the occupancy check: two nested families
+    // coming from different rows can now share a destination row.
     const occupied = nodes.filter(node => !moving.has(node.personId))
-    if (targets.some(({ node, y }) => occupied.some(other =>
-      Math.abs(node.x - other.x) < (node.width + other.width) / 2 + 8
-      && Math.abs(y! - other.y) < (node.height + other.height) / 2 + 8))) continue
-    for (const { node, generation, y } of targets) {
-      node.y = y!
-      node.generation = generation
-    }
+    const blocked = targets.some(({ node, generation }) => {
+      if (occupied.some(other => other.generation === generation
+        && Math.abs(node.x - other.x) < (node.width + other.width) / 2 + 8)) return true
+      occupied.push({ ...node, generation })
+      return false
+    })
+    if (blocked) continue
+    for (const { node, generation } of targets) node.generation = generation
     // A child previously drawn above its parent was excluded from the family
     // joins. Restore that local join after positioning the whole branch.
     for (const { node } of targets) if (!familyByChild.has(node.personId)) {
@@ -1144,6 +1193,21 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       anchors.set(local, preferredAnchor(local))
     }
   }
+  // Branches can vacate an entire row. Keep the routing tracks of each occupied
+  // row, but assign pixel coordinates only after the final card positions are known.
+  const occupiedRows = new Set(nodes.map(node => node.generation))
+  const displayRows = new Map<number, number>(), rowTops = new Map<number, number>()
+  let nextRowTop = padding, extraSpace = 0
+  for (const generation of generations) {
+    if (options?.separateAncestorColumns && !occupiedRows.has(generation)) continue
+    const display = options?.separateAncestorColumns ? minGeneration + displayRows.size : generation
+    displayRows.set(generation, display)
+    rowTops.set(generation, (options?.separateFamilyBands ? nextRowTop : padding + (display - minGeneration) * step) + extraSpace)
+    if (insertedRows.has(generation)) extraSpace += joinOffset
+    if (options?.separateFamilyBands) nextRowTop += rowHeight(generation)
+  }
+  for (const node of nodes) node.y += rowTops.get(node.generation)!
+  const rowBottom = (node: RelativeNode) => rowTops.get(node.generation)! + mainHeight
   let width = Math.max(...nodes.map(node => node.x + node.width / 2)) + padding
   let height = Math.max(...nodes.map(node => node.y + node.height / 2)) + padding + 52
   let gutterIndex = 0
@@ -1169,7 +1233,7 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
       const joinX = anchor(family), joinY = rowBottom(from) + joinOffset + (directLine ? family.track * trackSpacing : 0)
       const channel = rowBottom(from) + channelOffset + family.track * trackSpacing
         + (rowsWithMultipleChildren.has(from.generation) ? multiChildStemExtra : 0)
-      if (to.generation > from.generation + 1 && insertedRows.size) {
+      if (insertedRows.size && displayRows.get(to.generation)! > displayRows.get(from.generation)! + 1) {
         const between = nodes.filter(node => node.generation > from.generation && node.generation < to.generation)
         const blocked = between.map(node => [node.x - node.width / 2 - trackSpacing, node.x + node.width / 2 + trackSpacing] as const)
         const clear = (x: number) => blocked.every(([left, right]) => x <= left || x >= right)
@@ -1201,5 +1265,7 @@ export function layoutRelatives(input: Pick<RelativeProjection, 'appearances' | 
     const routed = routeSiblingDetours(edges, nodes, graph, siblingIds, width, height)
     width = routed.width; height = routed.height
   }
+  // Incremental expansions look up the next visible row by its display number.
+  for (const node of nodes) node.generation = displayRows.get(node.generation)!
   return { nodes, edges, width, height }
 }

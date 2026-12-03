@@ -210,8 +210,11 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
     const before = layout.nodes.find(node => node.personId === id)!
     const after = nextLayout.nodes.find(node => node.personId === id)!
     const nextCenter = nextLayout.nodes.find(node => node.lane === 'center')!
+    // Let a left-hand family move outwards when it needs space. Tracking the
+    // clicked card horizontally would pan the established pedigree to the right.
+    const keepHorizontalPan = changes.expandedChildPersonIds !== undefined && before.x < center.x
     dispatch({ type: 'map', settings: { ...changes, pan: {
-      x: settings.pan.x + (before.x - center.x - after.x + nextCenter.x) * settings.zoom / width,
+      x: keepHorizontalPan ? settings.pan.x : settings.pan.x + (before.x - center.x - after.x + nextCenter.x) * settings.zoom / width,
       y: settings.pan.y + (before.y - center.y - after.y + nextCenter.y) * settings.zoom / height,
     } } })
   }

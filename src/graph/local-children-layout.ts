@@ -1,6 +1,7 @@
 import type { layoutRelatives, RelativeLayoutOptions, RelativeNode } from './relatives-layout-local'
 import type { FamilyGraph } from './projection'
 import { labelBlock, type TextMeasure } from './text-block'
+import { childRowSlots } from './child-row-slots'
 
 type Layout = ReturnType<typeof layoutRelatives>
 type Projection = Parameters<typeof layoutRelatives>[0]
@@ -37,6 +38,8 @@ export function tryLocalChildren(previous: Layout, next: Projection, ownerId: st
   const owner = previous.nodes.find(node => node.personId === ownerId)
   const group = next.childGroups?.find(item => item.personId === ownerId && item.insertRow)
   if (!owner || !group) return
+  // Opening the next generation of a half-family can displace the main line.
+  if (next.childGroups?.some(half => !half.insertRow && half.addedPersonIds.includes(ownerId))) return
   const partners = group.addedOtherParentIds ?? []
   if (partners.length > 1) return
   const old = new Map(previous.nodes.map(node => [node.appearanceId, node]))
@@ -56,9 +59,20 @@ export function tryLocalChildren(previous: Layout, next: Projection, ownerId: st
   const join = cardBox(owner).bottom + options.joinOffset
   const bus = join + options.joinOffset
   if (top <= bus + 8) return
+  const { slots, reservedWidth } = childRowSlots(children, graph, new Set(next.appearances.map(n => n.personId)),
+    () => ({ left: width / 2, right: width / 2 }), width + options.spouseGap)
+  const span = slots.reduce((sum, slot) => sum + slot.left + slot.right, (children.length - 1) * options.familyGap)
+  // On the left of the pedigree, keep the right end at its unreserved position.
+  const focus = previous.nodes.find(node => node.lane === 'center')!
+  let left = center - span / 2 - (!partners.length && owner.x < focus.x ? reservedWidth / 2 : 0)
+  const childX = new Map(children.map((id, index) => {
+    const slot = slots[index]!, x = left + slot.left
+    left += slot.left + slot.right + options.familyGap
+    return [id, x]
+  }))
   const fresh = added.map(node => {
     const partner = partners.includes(node.personId)
-    const x = partner ? partnerX : center + (children.indexOf(node.personId) - (children.length - 1) / 2) * (width + options.familyGap)
+    const x = partner ? partnerX : childX.get(node.personId)!
     const block = labelBlock(labels.get(node.personId) ?? '', dates.get(node.personId) ?? '', 20, 18, measure, 264)
     return { ...node, x, y: (partner ? cardBox(owner).top : top) + height / 2, width, height,
       generation: owner.generation + (partner ? 0 : 1), text: { width: block.width * scale, height: block.height * scale,

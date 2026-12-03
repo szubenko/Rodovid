@@ -364,7 +364,8 @@
       "personId": "I318",
       "photoIds": [
         "chapliivka-added-f3b83e150e9b4e4c"
-      ]
+      ],
+      "portraitId": "media-i318-ihor-avatar"
     },
     {
       "id": "person-media-photos-i315",
@@ -390,7 +391,8 @@
         "chapliivka-added-8feb77d0b2c88fa698d0",
         "chapliivka-added-72897d266392a8cf0d7c",
         "chapliivka-added-725ee2afde59baa06942"
-      ]
+      ],
+      "portraitId": "media-i70-nina-avatar"
     },
     {
       "id": "person-media-photos-i74",
@@ -399,14 +401,16 @@
         "chapliivka-added-178c2546cacf2adf9bea",
         "chapliivka-added-ad46d3f5e5a371190880",
         "chapliivka-added-a898541545a0c1c4b917"
-      ]
+      ],
+      "portraitId": "media-i74-sasha-avatar"
     },
     {
       "id": "person-media-photos-i8",
       "personId": "I8",
       "photoIds": [
         "chapliivka-added-a898541545a0c1c4b917"
-      ]
+      ],
+      "portraitId": "media-i8-petr-avatar"
     },
     {
       "id": "person-media-photos-i69",
@@ -679,7 +683,8 @@
       "personId": "I179",
       "photoIds": [
         "media-wedding-zemlianska-kravchyk-1946"
-      ]
+      ],
+      "portraitId": "media-i179-ivan-avatar"
     },
     {
       "id": "person-media-i47",
@@ -720,7 +725,8 @@
       "photoIds": [
         "media-kernytskyi-endzevych-stara-ropa-1957",
         "media-kernytskyi-visit-after-katorha-stara-ropa-1957"
-      ]
+      ],
+      "portraitId": "media-i191-pykhul-avatar"
     },
     {
       "id": "person-media-i109",
@@ -1101,7 +1107,8 @@
         "chapliivka-added-dc6b2416cef2b48856a9",
         "chapliivka-added-404fae1e248f08668cc4",
         "chapliivka-added-6d564ad51fec0cac"
-      ]
+      ],
+      "portraitId": "media-i27-nykolai-avatar"
     },
     {
       "id": "person-media-chapliivka-i5",
@@ -1129,14 +1136,16 @@
         "chapliivka-added-a17f346bba7732cfadbc",
         "chapliivka-added-21431cd0e09c3fd3ac8c",
         "chapliivka-added-14ed7578eee780716c10"
-      ]
+      ],
+      "portraitId": "media-i5-yakov-avatar"
     },
     {
       "id": "person-media-photos-i72",
       "personId": "I72",
       "photoIds": [
         "chapliivka-added-ad1c32dd14d27dcd3e0f"
-      ]
+      ],
+      "portraitId": "media-i72-pavlo-avatar"
     },
     {
       "id": "person-media-photos-i1",
@@ -1175,7 +1184,8 @@
         "chapliivka-added-a898541545a0c1c4b917",
         "chapliivka-added-c26facdafe21c5d2ae02",
         "chapliivka-added-21431cd0e09c3fd3ac8c"
-      ]
+      ],
+      "portraitId": "media-i4-olha-avatar-2"
     }
   ],
   "placeEnrichments": [
@@ -6083,6 +6093,215 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i179-ivan-avatar",
+      "path": "assets/photos/землянський-іван-i179-аватар.png",
+      "sha256": "fb39c0c8c15493c8ef5850aa1b70937b720f7afa057077acb047a95e2bd580bf",
+      "dimensions": {
+        "width": 171,
+        "height": 165
+      },
+      "mimeType": "image/png",
+      "title": "Іван Землянський — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-іван-i179/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i179-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i27-nykolai-avatar",
+      "path": "assets/photos/зубенко-николай-i27-аватар.png",
+      "sha256": "61d7e14b697d6ff4849b75995d40652b9fb512c96918eb068c40c059e02ef6a0",
+      "dimensions": {
+        "width": 192,
+        "height": 183
+      },
+      "mimeType": "image/png",
+      "title": "Николай Зубенко — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/зубенко-николай-i27/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i27-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i191-pykhul-avatar",
+      "path": "assets/photos/пихуль-стефанія-i191-аватар.png",
+      "sha256": "02571c57ee98361e1d83801d074b0ad48cc9fa60e2b9d14ab29a8ff0b1f87936",
+      "dimensions": {
+        "width": 232,
+        "height": 242
+      },
+      "mimeType": "image/png",
+      "title": "Стефанія Пихуль — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пихуль-стефанія-i191/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i191-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i5-yakov-avatar",
+      "path": "assets/photos/зубенко-яков-i5-аватар.png",
+      "sha256": "358aebd16b99b0c2620b83fa5c09a193a0703bc4cc29890532750b30cebd45de",
+      "dimensions": {
+        "width": 263,
+        "height": 305
+      },
+      "mimeType": "image/png",
+      "title": "Яков Зубенко — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/зубенко-яков-i5/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i5-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i4-olha-avatar-2",
+      "path": "assets/photos/дейкало-ольга-i4-аватар-2.png",
+      "sha256": "34faaa644c8b6865c3b587786164b7522c4dbdbcc5400e28c164319566acda26",
+      "dimensions": {
+        "width": 202,
+        "height": 200
+      },
+      "mimeType": "image/png",
+      "title": "Ольга Дейкало — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/дейкало-ольга-i4/аватар-наданий-власником-2026-12-03-2.png",
+          "entryId": "owner-i4-avatar-2026-12-03-2"
+        }
+      ]
+    },
+    {
+      "id": "media-i72-pavlo-avatar",
+      "path": "assets/photos/дейкало-павло-i72-аватар.png",
+      "sha256": "61497a592779d03592fb01050206e7aac084ed7e85caef14f65153a0cd6022ee",
+      "dimensions": {
+        "width": 302,
+        "height": 358
+      },
+      "mimeType": "image/png",
+      "title": "Павло Петров Дейкало — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/дейкало-павло-i72/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i72-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i4-olha-avatar",
+      "path": "assets/photos/дейкало-ольга-i4-аватар.png",
+      "sha256": "ce43f21c2f72f08eed455d0cea098e35932a5bcc9b5f4cf1a0c3eb3eeb6da65c",
+      "dimensions": {
+        "width": 327,
+        "height": 317
+      },
+      "mimeType": "image/png",
+      "title": "Ольга Дейкало — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/дейкало-ольга-i4/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i4-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i8-petr-avatar",
+      "path": "assets/photos/дейкал-петр-i8-аватар.png",
+      "sha256": "eccbf712db575f0da3b6924418a6a39dd377cb53f47588df6d2f6940543fd1a1",
+      "dimensions": {
+        "width": 253,
+        "height": 287
+      },
+      "mimeType": "image/png",
+      "title": "Петр Дейкал — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/дейкал-петр-i8/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i8-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i74-sasha-avatar",
+      "path": "assets/photos/декало-саша-i74-аватар.png",
+      "sha256": "686bf2f870e9632221bf440f08d61329863eb54d88577ec47eae91cbf720f38a",
+      "dimensions": {
+        "width": 221,
+        "height": 242
+      },
+      "mimeType": "image/png",
+      "title": "Саша Петрівна Декало — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/декало-саша-i74/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i74-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i70-nina-avatar",
+      "path": "assets/photos/ніна-i70-аватар.png",
+      "sha256": "3ddd795f79bce462e2782325a40c0671d9f2e3c9d2378177960dd4f255a49331",
+      "dimensions": {
+        "width": 132,
+        "height": 133
+      },
+      "mimeType": "image/png",
+      "title": "Ніна — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/ніна-i70/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i70-avatar-2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "media-i318-ihor-avatar",
+      "path": "assets/photos/чорний-ігорь-i318-аватар.png",
+      "sha256": "8281044384d57387e33d4bc4b5e1fdabf2be6a99f5db035f0b7b54457faf913d",
+      "dimensions": {
+        "width": 185,
+        "height": 205
+      },
+      "mimeType": "image/png",
+      "title": "Ігорь Чорний — аватар",
+      "description": "Фотографію надано власником 03.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/чорний-ігорь-i318/аватар-наданий-власником-2026-12-03.png",
+          "entryId": "owner-i318-avatar-2026-12-03"
+        }
+      ]
+    },
     {
       "id": "media-i312-natasha-avatar",
       "path": "assets/photos/грибань-наташа-i312-аватар.png",

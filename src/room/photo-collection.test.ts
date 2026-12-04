@@ -125,3 +125,13 @@ it('honors an explicit gallery branch for a photo linked across families', () =>
   expect(collectFamilyPhotos(family, 'zubenko').some(photo => photo.media.id === id)).toBe(false)
   expect(family.people.find(person => person.id === 'I2')!.photoIds).toContain(id)
 })
+
+
+it('shows only explicitly selected photos in the Зубенко category', () => {
+  const family = familyDataSchema.parse(familyData)
+  expect(collectFamilyPhotos(family, 'zubenko-selected')).toEqual([])
+  const photo = family.media.find(item => item.id === 'media-unidentified-stara-ropa-teshcha-71420e1227dc')!
+  photo.photoCategories = ['zubenko-selected']
+  expect(collectFamilyPhotos(family, 'zubenko-selected').map(item => item.media.id)).toEqual([photo.id])
+  expect(collectFamilyPhotos(family, 'kernytski').some(item => item.media.id === photo.id)).toBe(true)
+})

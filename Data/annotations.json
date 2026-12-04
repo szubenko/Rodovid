@@ -539,7 +539,18 @@
         "chapliivka-added-130e73597dbb03fa11c1",
         "chapliivka-added-c46b4520f7cb37998079",
         "chapliivka-added-92fed041e2e25b54",
-        "chapliivka-added-e1892ee79123ce15"
+        "chapliivka-added-e1892ee79123ce15",
+        "zubenko-wedding-41c0e3c492a5d181f409",
+        "zubenko-wedding-83851269487e73a3cc03",
+        "zubenko-wedding-5def2e9ff88b0d8f6564",
+        "zubenko-wedding-c20c35902041ea38c0a0",
+        "zubenko-wedding-8a2eec19b2f1d2d5b91e",
+        "zubenko-wedding-f577153808a5492d69f6",
+        "zubenko-wedding-975aa1ccf23799fae11b",
+        "zubenko-wedding-6695f5cee9be961fd06a",
+        "zubenko-wedding-d07cea92bbec1fff4af0",
+        "zubenko-wedding-fbac8515ceeebb16e18d",
+        "zubenko-wedding-b36edab49675f9b113f2"
       ]
     },
     {
@@ -938,7 +949,18 @@
         "chapliivka-added-dc79f4d54f18aa7da485",
         "chapliivka-added-4cfabecc4507c5b02de4",
         "chapliivka-added-a17f346bba7732cfadbc",
-        "chapliivka-added-14ed7578eee780716c10"
+        "chapliivka-added-14ed7578eee780716c10",
+        "zubenko-wedding-41c0e3c492a5d181f409",
+        "zubenko-wedding-83851269487e73a3cc03",
+        "zubenko-wedding-5def2e9ff88b0d8f6564",
+        "zubenko-wedding-c20c35902041ea38c0a0",
+        "zubenko-wedding-8a2eec19b2f1d2d5b91e",
+        "zubenko-wedding-f577153808a5492d69f6",
+        "zubenko-wedding-975aa1ccf23799fae11b",
+        "zubenko-wedding-6695f5cee9be961fd06a",
+        "zubenko-wedding-d07cea92bbec1fff4af0",
+        "zubenko-wedding-fbac8515ceeebb16e18d",
+        "zubenko-wedding-b36edab49675f9b113f2"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -3563,6 +3585,11 @@
         "latitude": 49.48819,
         "longitude": 22.964271
       }
+    },
+    {
+      "id": "review-place-959619e763e64bd06ac4ed39",
+      "placeId": "place-959619e763e64bd06ac4ed39",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
     }
   ],
   "sources": [
@@ -15244,8 +15271,11 @@
         "height": 1490
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Одруження",
       "description": "На фото: Петр Зубенко, Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16712,6 +16742,454 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "photo-odesa-tram-vatmany-1939"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-41c0e3c492a5d181f409",
+      "path": "assets/photos/zubenko-wedding-41c0e3c492a5d181f409.png",
+      "sha256": "41c0e3c492a5d181f40969a161037987667060d28afc47876b1b6bc3bf5b9a2b",
+      "dimensions": {
+        "width": 1008,
+        "height": 1561
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-41c0e3c492a5d181f409"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-83851269487e73a3cc03",
+      "path": "assets/photos/zubenko-wedding-83851269487e73a3cc03.png",
+      "sha256": "83851269487e73a3cc032d73ff0e3cc48cd5a2a20d2a0c30ea1bfb0a40dc72d9",
+      "dimensions": {
+        "width": 1020,
+        "height": 1542
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-83851269487e73a3cc03"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-5def2e9ff88b0d8f6564",
+      "path": "assets/photos/zubenko-wedding-5def2e9ff88b0d8f6564.png",
+      "sha256": "5def2e9ff88b0d8f65642c53b8dd51081dae3c40be7370add9d6d08fbdd4e1e7",
+      "dimensions": {
+        "width": 1441,
+        "height": 1091
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-5def2e9ff88b0d8f6564"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-c20c35902041ea38c0a0",
+      "path": "assets/photos/zubenko-wedding-c20c35902041ea38c0a0.png",
+      "sha256": "c20c35902041ea38c0a00b2cf856f94a637097490110ae917586b0821be0fa97",
+      "dimensions": {
+        "width": 1467,
+        "height": 1072
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-c20c35902041ea38c0a0"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-8a2eec19b2f1d2d5b91e",
+      "path": "assets/photos/zubenko-wedding-8a2eec19b2f1d2d5b91e.png",
+      "sha256": "8a2eec19b2f1d2d5b91e4d706c28c617c8ec6781427ead1d0939fc0dcec29ec4",
+      "dimensions": {
+        "width": 1503,
+        "height": 1046
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-8a2eec19b2f1d2d5b91e"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-f577153808a5492d69f6",
+      "path": "assets/photos/zubenko-wedding-f577153808a5492d69f6.png",
+      "sha256": "f577153808a5492d69f609543449fb38f9cc5298894e35d2b6127e36c4b7348d",
+      "dimensions": {
+        "width": 1489,
+        "height": 1056
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-f577153808a5492d69f6"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-975aa1ccf23799fae11b",
+      "path": "assets/photos/zubenko-wedding-975aa1ccf23799fae11b.png",
+      "sha256": "975aa1ccf23799fae11b7c552956793bcef12234a9afd82ee2249798b6ebfbd4",
+      "dimensions": {
+        "width": 1056,
+        "height": 1489
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-975aa1ccf23799fae11b"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-6695f5cee9be961fd06a",
+      "path": "assets/photos/zubenko-wedding-6695f5cee9be961fd06a.png",
+      "sha256": "6695f5cee9be961fd06a679d9bb25f3bad1eb2c3cb60d80317f212ad78bbab3c",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-6695f5cee9be961fd06a"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-d07cea92bbec1fff4af0",
+      "path": "assets/photos/zubenko-wedding-d07cea92bbec1fff4af0.png",
+      "sha256": "d07cea92bbec1fff4af0308176fd6209c7d7fce82828138e319e0bd4f1f20f51",
+      "dimensions": {
+        "width": 1061,
+        "height": 1483
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-d07cea92bbec1fff4af0"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-fbac8515ceeebb16e18d",
+      "path": "assets/photos/zubenko-wedding-fbac8515ceeebb16e18d.png",
+      "sha256": "fbac8515ceeebb16e18db6f96c239ddd7790c7e785cc897cf84a63af9f76b4c7",
+      "dimensions": {
+        "width": 1622,
+        "height": 969
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-fbac8515ceeebb16e18d"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-wedding-b36edab49675f9b113f2",
+      "path": "assets/photos/zubenko-wedding-b36edab49675f9b113f2.png",
+      "sha256": "b36edab49675f9b113f2179077bc3c0074b6227a6c42dc5069f368bfd4418b50",
+      "dimensions": {
+        "width": 1025,
+        "height": 1535
+      },
+      "mimeType": "image/png",
+      "title": "Одруження",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-wedding-b36edab49675f9b113f2"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-b533ca6a4752e61e5415",
+      "path": "assets/photos/zubenko-selected-b533ca6a4752e61e5415.png",
+      "sha256": "b533ca6a4752e61e5415f06a5d59961fc3cd296cdef00ab94cf2605391d867f8",
+      "dimensions": {
+        "width": 1610,
+        "height": 977
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-b533ca6a4752e61e5415"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-20414efa0b1042943268",
+      "path": "assets/photos/zubenko-selected-20414efa0b1042943268.png",
+      "sha256": "20414efa0b10429432681706320e9d869b33302d6d51f3ec1a55e0187323b18f",
+      "dimensions": {
+        "width": 1552,
+        "height": 1013
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-20414efa0b1042943268"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-30c9583299882b5802b7",
+      "path": "assets/photos/zubenko-selected-30c9583299882b5802b7.png",
+      "sha256": "30c9583299882b5802b755f11cfd94869b3e37c953d25e1f83bc68a112454156",
+      "dimensions": {
+        "width": 1048,
+        "height": 1501
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-30c9583299882b5802b7"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-88623cc7bfa12cc6a006",
+      "path": "assets/photos/zubenko-selected-88623cc7bfa12cc6a006.png",
+      "sha256": "88623cc7bfa12cc6a006d281a733bf22483b663bed050eb32fc7d19f978e5a17",
+      "dimensions": {
+        "width": 1562,
+        "height": 1007
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-88623cc7bfa12cc6a006"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-666baf6b6301ef93bd82",
+      "path": "assets/photos/zubenko-selected-666baf6b6301ef93bd82.png",
+      "sha256": "666baf6b6301ef93bd82d87cc3ec758c391f32d8b9cd6df340082f192ef987b5",
+      "dimensions": {
+        "width": 1618,
+        "height": 972
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-666baf6b6301ef93bd82"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-920f3615699f849f70e4",
+      "path": "assets/photos/zubenko-selected-920f3615699f849f70e4.png",
+      "sha256": "920f3615699f849f70e4a6cadd621992fe0fad409ab9b49acee4c30496f6f49e",
+      "dimensions": {
+        "width": 1552,
+        "height": 1013
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-920f3615699f849f70e4"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-1a0a17392b5621c8eabe",
+      "path": "assets/photos/zubenko-selected-1a0a17392b5621c8eabe.png",
+      "sha256": "1a0a17392b5621c8eabe3c14597cd226070831d35bf3e80e49f25d2d6188bd00",
+      "dimensions": {
+        "width": 1054,
+        "height": 1493
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-1a0a17392b5621c8eabe"
+        }
+      ]
+    },
+    {
+      "id": "zubenko-selected-e8c60471d88948805adc",
+      "path": "assets/photos/zubenko-selected-e8c60471d88948805adc.png",
+      "sha256": "e8c60471d88948805adc87d895fdb9ce6fc227a24b35e4999c568b444d194417",
+      "dimensions": {
+        "width": 1089,
+        "height": 1445
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "photoCategories": [
+        "zubenko-selected"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "zubenko-selected-e8c60471d88948805adc"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-bd04e877262d39ea7dd0",
+      "path": "assets/photos/chapliivka-added-bd04e877262d39ea7dd0.png",
+      "sha256": "bd04e877262d39ea7dd02419d66eb0947116317a72b5d1e2c43f783e9bdb8160",
+      "dimensions": {
+        "width": 1526,
+        "height": 1031
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-bd04e877262d39ea7dd0"
+        }
+      ]
+    },
+    {
+      "id": "chapliivka-added-80ce49b69bf0209c1a25",
+      "path": "assets/photos/chapliivka-added-80ce49b69bf0209c1a25.png",
+      "sha256": "80ce49b69bf0209c1a251e9aedae37a0cb793d4a8b303d9162cf0b0fcc25743c",
+      "dimensions": {
+        "width": 1025,
+        "height": 1535
+      },
+      "mimeType": "image/png",
+      "title": "",
+      "unidentifiedPhotoBranch": "zubenko",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chapliivka-added-80ce49b69bf0209c1a25"
         }
       ]
     }

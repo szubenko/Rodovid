@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router'
 import { useFamily } from '../navigation/context'
 import { AtlasNavigation } from '../edition/AtlasNavigation'
-import { collectFamilyPhotos, collectUnidentifiedPhotos, type CollectedPhoto } from './photo-collection'
+import { collectFamilyPhotos, collectUnidentifiedPhotos, type PhotoBranch, type CollectedPhoto } from './photo-collection'
 import { PhotoLightbox } from './PhotoLightbox'
 import { AlbumIcon } from './PhotoDecoration'
 import styles from './PhotoCollectionPage.module.css'
@@ -14,7 +14,7 @@ export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavig
   const navigate = useNavigate()
   const location = useLocation()
   const [params, setParams] = useSearchParams()
-  const branch = params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
+  const branch = params.get('branch') === 'zubenko-selected' ? 'zubenko-selected' : params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
   const unidentified = params.get('unidentified') === '1'
   const viewerOpen = params.get('viewer') === '1'
   const selectedId = params.get('photo')
@@ -22,7 +22,7 @@ export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavig
   const visiblePhotos = unidentified ? collectUnidentifiedPhotos(family, branch, regularPhotos) : regularPhotos
   const index = Math.max(0, visiblePhotos.findIndex(photo => photo.media.id === selectedId))
   const currentId = visiblePhotos[index]?.media.id
-  const updateUrl = (id: string | undefined, nextBranch: 'kernytski' | 'zubenko', unknown: boolean, viewer: boolean, replace = false) => {
+  const updateUrl = (id: string | undefined, nextBranch: PhotoBranch, unknown: boolean, viewer: boolean, replace = false) => {
     const next = new URLSearchParams()
     next.set('branch', nextBranch)
     if (id) next.set('photo', id)
@@ -38,7 +38,7 @@ export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavig
       setParams(next, { state: location.state, replace: true })
     }
   }, [branch, currentId, location.state, params, selectedId, setParams])
-  const updateSelection = (photo: CollectedPhoto | undefined, nextBranch: 'kernytski' | 'zubenko', unknown: boolean) => {
+  const updateSelection = (photo: CollectedPhoto | undefined, nextBranch: PhotoBranch, unknown: boolean) => {
     updateUrl(photo?.media.id, nextBranch, unknown, viewerOpen)
   }
   const origin = (location.state as { returnTo?: unknown } | null)?.returnTo
@@ -47,7 +47,7 @@ export function PhotoAlbumPage({ showAtlasNavigation = false }: { showAtlasNavig
     <header className={styles.header}>
       <div className={styles.headingGroup}>
         <h1><AlbumIcon kind="camera" />Фотогалерея</h1>
-        <label className={styles.branch}>Родина <select value={branch} onChange={event => updateUrl(undefined, event.target.value as 'kernytski' | 'zubenko', unidentified, viewerOpen)}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option></select></label>
+        <label className={styles.branch}>Родина <select value={branch} onChange={event => updateUrl(undefined, event.target.value as PhotoBranch, unidentified, viewerOpen)}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option></select></label>
         <div className={styles.albumToolbar} ref={setToolbarTarget} />
       </div>
       {showAtlasNavigation ? <AtlasNavigation /> : <Link className={styles.back} to={returnTo}>До родоводу</Link>}

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router'
 import { useFamily } from '../navigation/context'
 import type { Media } from '../data/schema'
-import { collectFamilyPhotos, collectUnidentifiedPhotos, photoCollectionCaption } from './photo-collection'
+import { collectFamilyPhotos, collectUnidentifiedPhotos, type PhotoBranch, photoCollectionCaption } from './photo-collection'
 import { photoPersonMentionMatcher } from './photo-person-mentions'
 import { AlbumIcon } from './PhotoDecoration'
 import { PhotoLightbox } from './PhotoLightbox'
@@ -18,7 +18,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
   const family = useFamily()
   const location = useLocation()
   const [params, setParams] = useSearchParams()
-  const branch = params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
+  const branch = params.get('branch') === 'zubenko-selected' ? 'zubenko-selected' : params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
   const heading = useRef<HTMLHeadingElement>(null)
   const photos = collectFamilyPhotos(family, branch)
   const unidentified = params.get('unidentified') === '1'
@@ -26,7 +26,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
   const photoId = params.get('photo')
   const photoIndex = visiblePhotos.findIndex(photo => photo.media.id === photoId)
   const opened = params.get('viewer') === '1' || photoId !== null
-  const updateViewer = (id: string | undefined, nextBranch: 'kernytski' | 'zubenko', unknown: boolean) => {
+  const updateViewer = (id: string | undefined, nextBranch: PhotoBranch, unknown: boolean) => {
     const next = new URLSearchParams()
     next.set('branch', nextBranch)
     next.set('viewer', '1')
@@ -53,7 +53,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
         <label className={styles.branch}><span>Родина</span><select value={branch} onChange={event => {
           setParams({ branch: event.target.value }, { state: location.state })
         }}>
-          <option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option>
+          <option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option>
         </select></label>
       </div>
       {showAtlasNavigation ? <AtlasNavigation /> : <Link className={styles.back} to={hasReturn ? returnTo : `/tree/${family.config.homePersonId}`} state={fromMemories ? (location.state as { returnState?: unknown } | null)?.returnState : undefined}>{hasReturn ? fromMemories ? '← Повернутися до спогадів' : returnTo.startsWith('/person/') ? '← Повернутися до людини' : '← Повернутися до родоводу' : '← До родоводу'}</Link>}

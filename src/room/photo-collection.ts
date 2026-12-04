@@ -3,6 +3,8 @@ import { sortPhotosChronologically } from './photo-chronology'
 import { photoDescriptionParts, photoDisplayDescription, photoYear } from './photo-description'
 import { memoryBranchPeople, type MemoryBranch } from './memory-branches'
 
+export type PhotoBranch = MemoryBranch | 'zubenko-selected'
+
 export type CollectedPhoto = { media: Media; descriptions: string[]; personIds: string[] }
 
 function removeRepeatedTitle(body: string, title: string): string {
@@ -35,7 +37,12 @@ export function photoCollectionCaption(photo: CollectedPhoto) {
   return { title, dates, descriptions: [...new Set(descriptions)] }
 }
 
-export function collectFamilyPhotos(family: FamilyData, branch?: MemoryBranch): CollectedPhoto[] {
+export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): CollectedPhoto[] {
+  if (branch === 'zubenko-selected') {
+    const all = collectFamilyPhotos(family)
+    const byId = new Map(all.map(photo => [photo.media.id, photo]))
+    return family.media.filter(media => media.photoCategories?.includes('zubenko-selected') && media.mimeType.startsWith('image/')).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
+  }
   const mediaById = new Map(family.media.map(item => [item.id, item]))
   const photos = new Map<string, CollectedPhoto>()
   const branchPeople = branch ? memoryBranchPeople(family, branch) : undefined
@@ -60,7 +67,7 @@ export function collectFamilyPhotos(family: FamilyData, branch?: MemoryBranch): 
 }
 
 /** Explicitly marked photos do not require a person and never include incidental portraits or scans. */
-export function collectUnidentifiedPhotos(family: FamilyData, branch: 'kernytski' | 'zubenko', existing: CollectedPhoto[] = []): CollectedPhoto[] {
+export function collectUnidentifiedPhotos(family: FamilyData, branch: PhotoBranch, existing: CollectedPhoto[] = []): CollectedPhoto[] {
   const seen = new Set(existing.map(photo => photo.media.sha256 ?? photo.media.path))
   const photos: Media[] = []
   for (const media of family.media) {

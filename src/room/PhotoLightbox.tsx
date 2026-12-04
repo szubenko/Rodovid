@@ -2,15 +2,15 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { createPortal } from 'react-dom'
 import { useFamily } from '../navigation/context'
-import { collectFamilyPhotos, collectUnidentifiedPhotos, photoCollectionCaption, type CollectedPhoto } from './photo-collection'
+import { collectFamilyPhotos, collectUnidentifiedPhotos, photoCollectionCaption, type CollectedPhoto, type PhotoBranch } from './photo-collection'
 import { photoPersonMentionMatcher } from './photo-person-mentions'
 import styles from './PhotoLightbox.module.css'
 import { AlbumIcon } from './PhotoDecoration'
 
-type Branch = 'kernytski' | 'zubenko'
+type Branch = PhotoBranch
 export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernytski', initialUnidentified = false, showFilters = true, onSelectionChange, albumPage = false, toolbarTarget, onOpenViewer }: { photos: CollectedPhoto[]; index: number; onClose: () => void; initialBranch?: Branch; initialUnidentified?: boolean; showFilters?: boolean; onSelectionChange?: (photo: CollectedPhoto | undefined, branch: Branch, unidentified: boolean) => void; albumPage?: boolean; toolbarTarget?: HTMLElement | null; onOpenViewer?: () => void }) {
   const [current, setCurrent] = useState(index)
-  const [branch, setBranch] = useState<'kernytski' | 'zubenko'>(initialBranch)
+  const [branch, setBranch] = useState<Branch>(initialBranch)
   const [branchChanged, setBranchChanged] = useState(false)
   const [showUnidentified, setShowUnidentified] = useState(initialUnidentified)
   const [showDescription, setShowDescription] = useState(true)
@@ -86,7 +86,7 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
           if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); event.currentTarget.value = String(current + 1); event.currentTarget.blur() }
         }}
       /> : '0'} / <span>{visiblePhotos.length}</span></div>
-        {showFilters && !albumPage && <label className={styles.branch}>Родина <select value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = collectFamilyPhotos(family, nextBranch); const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option></select></label>}
+        {showFilters && !albumPage && <label className={styles.branch}>Родина <select value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = collectFamilyPhotos(family, nextBranch); const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option></select></label>}
       </div>
       {showFilters && <label className={styles.unidentified}><input type="checkbox" checked={showUnidentified} onChange={event => { const checked = event.target.checked; setShowUnidentified(checked); select(0, checked ? unidentifiedPhotos : regularPhotos, branch, checked) }} />Не ідентиковані фотографії</label>}
       {!albumPage && <div className={styles.actions}>

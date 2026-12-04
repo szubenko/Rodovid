@@ -114,6 +114,7 @@ export const mediaSchema = z.strictObject({
     path: assetPath, mimeType: z.enum(['image/jpeg', 'image/png']),
   }).optional(),
   title: z.string(), description: text.optional(), photoPlace: text.optional(),
+  photoCategories: z.array(z.literal('zubenko-selected')).optional(),
   unidentifiedPhotoBranch: z.enum(['kernytski', 'zubenko']).optional(), identifiedPhotoBranch: z.enum(['kernytski', 'zubenko']).optional(), provenance,
 }).refine((media) => !media.unidentifiedPhotoBranch || media.mimeType.startsWith('image/'), {
   message: 'Unidentified photos must be images', path: ['unidentifiedPhotoBranch'],

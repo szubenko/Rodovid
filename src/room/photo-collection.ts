@@ -7,6 +7,24 @@ export type PhotoBranch = MemoryBranch | 'zubenko-selected'
 
 export type CollectedPhoto = { media: Media; descriptions: string[]; personIds: string[] }
 
+export function portraitFilter(family: FamilyData): (media: Media) => boolean {
+  const mediaById = new Map(family.media.map(media => [media.id, media]))
+  const portraits = family.people.flatMap(person => {
+    const portrait = person.portraitId ? mediaById.get(person.portraitId) : undefined
+    return portrait ? [portrait] : []
+  })
+  const paths = new Set(portraits.map(portrait => portrait.path))
+  const hashes = new Set(portraits.flatMap(portrait => portrait.sha256 ? [portrait.sha256] : []))
+  return media => !paths.has(media.path) && (!media.sha256 || !hashes.has(media.sha256))
+}
+
+export function countFamilyPhotos(family: FamilyData): number {
+  const identified = collectFamilyPhotos(family)
+  const kernytski = collectUnidentifiedPhotos(family, 'kernytski', identified)
+  const zubenko = collectUnidentifiedPhotos(family, 'zubenko', [...identified, ...kernytski])
+  return identified.length + kernytski.length + zubenko.length
+}
+
 function removeRepeatedTitle(body: string, title: string): string {
   const [firstLine = '', ...rest] = body.split('\n')
   const comparable = (text: string) => text.trim().replace(/[.!?…]+$/u, '').trim()
@@ -38,10 +56,11 @@ export function photoCollectionCaption(photo: CollectedPhoto) {
 }
 
 export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): CollectedPhoto[] {
+  const isGalleryPhoto = portraitFilter(family)
   if (branch === 'zubenko-selected') {
     const all = collectFamilyPhotos(family)
     const byId = new Map(all.map(photo => [photo.media.id, photo]))
-    return family.media.filter(media => media.photoCategories?.includes('zubenko-selected') && !media.unidentifiedPhotoBranch && media.mimeType.startsWith('image/')).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
+    return family.media.filter(media => media.photoCategories?.includes('zubenko-selected') && !media.unidentifiedPhotoBranch && media.mimeType.startsWith('image/') && isGalleryPhoto(media)).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
   }
   const mediaById = new Map(family.media.map(item => [item.id, item]))
   const photos = new Map<string, CollectedPhoto>()
@@ -49,7 +68,7 @@ export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): C
   for (const person of family.people) for (const id of person.photoIds) {
     if (branchPeople && !branchPeople.has(person.id)) continue
     const media = mediaById.get(id)
-    if (!media?.mimeType.startsWith('image/') || media.unidentifiedPhotoBranch || (branch && media.identifiedPhotoBranch && media.identifiedPhotoBranch !== branch)) continue
+    if (!media?.mimeType.startsWith('image/') || !isGalleryPhoto(media) || media.unidentifiedPhotoBranch || (branch && media.identifiedPhotoBranch && media.identifiedPhotoBranch !== branch)) continue
     const key = media.sha256 ?? media.path
     const photo = photos.get(key) ?? { media, descriptions: [], personIds: [] }
     const description = photoDisplayDescription(media.description ?? '')
@@ -58,7 +77,7 @@ export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): C
     photos.set(key, photo)
   }
   for (const media of family.media) {
-    if (!media.identifiedPhotoBranch || (branch && media.identifiedPhotoBranch !== branch) || !media.mimeType.startsWith('image/')) continue
+    if (!media.identifiedPhotoBranch || (branch && media.identifiedPhotoBranch !== branch) || !media.mimeType.startsWith('image/') || !isGalleryPhoto(media)) continue
     const key = media.sha256 ?? media.path
     if (!photos.has(key)) photos.set(key, { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
   }
@@ -68,11 +87,12 @@ export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): C
 
 /** Explicitly marked photos do not require a person and never include incidental portraits or scans. */
 export function collectUnidentifiedPhotos(family: FamilyData, branch: PhotoBranch, existing: CollectedPhoto[] = []): CollectedPhoto[] {
+  const isGalleryPhoto = portraitFilter(family)
   const seen = new Set(existing.map(photo => photo.media.sha256 ?? photo.media.path))
   const photos: Media[] = []
   for (const media of family.media) {
     const key = media.sha256 ?? media.path
-    if (media.unidentifiedPhotoBranch !== branch || !media.mimeType.startsWith('image/') || seen.has(key)) continue
+    if (media.unidentifiedPhotoBranch !== branch || !media.mimeType.startsWith('image/') || !isGalleryPhoto(media) || seen.has(key)) continue
     seen.add(key)
     photos.push(media)
   }

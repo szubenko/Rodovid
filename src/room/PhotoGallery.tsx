@@ -6,7 +6,7 @@ import { PhotoLightbox } from './PhotoLightbox'
 import { PhotoViewer } from './PhotoViewer'
 import { AlbumIcon, PhotoDescription } from './PhotoDecoration'
 import { sortPhotosChronologically } from './photo-chronology'
-import { collectFamilyPhotos, photoCollectionCaption } from './photo-collection'
+import { collectFamilyPhotos, photoCollectionCaption, portraitFilter } from './photo-collection'
 import { photoPersonMentionMatcher } from './photo-person-mentions'
 import styles from './Room.module.css'
 
@@ -72,7 +72,8 @@ export function PhotoGallery({ personId }: { personId: string }) {
   const family = useFamily()
   const person = family.people.find(p => p.id === personId)!
   const ids = [...new Set(person.photoIds)]
-  const items = sortPhotosChronologically(ids.flatMap(id => { const media = family.media.find(m => m.id === id && m.mimeType.startsWith('image/') && !m.unidentifiedPhotoBranch); return media ? [media] : [] }))
+  const isGalleryPhoto = portraitFilter(family)
+  const items = sortPhotosChronologically(ids.flatMap(id => { const media = family.media.find(m => m.id === id && m.mimeType.startsWith('image/') && !m.unidentifiedPhotoBranch && isGalleryPhoto(m)); return media ? [media] : [] }))
   if (!items.length) return null
   return <section className={`${styles.paper} ${styles.photoAlbum}`} id="photos" aria-label="Фотографії">
     <div className={styles.photoAlbumHeading}>

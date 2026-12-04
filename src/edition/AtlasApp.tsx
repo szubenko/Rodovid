@@ -14,7 +14,7 @@ import { VerticalTree } from '../graph/VerticalTree'
 import { VerticalMinimalTree } from '../graph/VerticalMinimalTree'
 import type { MapScreen } from '../navigation/view-state'
 import { PersonRoom } from '../room/PersonRoom'
-import { collectFamilyPhotos, collectUnidentifiedPhotos } from '../room/photo-collection'
+import { countFamilyPhotos } from '../room/photo-collection'
 import { groupPlaceEntries } from '../room/places-data'
 import { PhotoCollectionPage } from '../room/PhotoCollectionPage'
 import { PhotoAlbumPage } from '../room/PhotoAlbumPage'
@@ -155,11 +155,7 @@ function Workspace() {
 
 function Sidebar() {
   const family = useFamily()
-  const familyPhotos = collectFamilyPhotos(family)
-  const kernytskiPhotos = collectUnidentifiedPhotos(family, 'kernytski', familyPhotos)
-  const zubenkoPhotos = collectUnidentifiedPhotos(family, 'zubenko', [...familyPhotos, ...kernytskiPhotos])
-  const photoCount = familyPhotos.length
-    + kernytskiPhotos.length + zubenkoPhotos.length
+  const photoCount = countFamilyPhotos(family)
   const placeCount = groupPlaceEntries(family.places.map(place => ({ place, events: [] }))).length
   const { state } = useView()
   const { pathname } = useLocation()

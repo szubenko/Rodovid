@@ -18,9 +18,9 @@ function Navigation() {
   const { state, goBack } = useView()
   const location = useLocation()
   return <nav className={styles.actions} aria-label="Основна навігація">
+    {import.meta.env.DEV && <RouteLink to="/photos" state={{ returnTo: location.pathname }}>Галерея</RouteLink>}
     <button disabled={state.position === 0} onClick={goBack}>Назад</button>
     <RouteLink to="/photo-album" state={{ returnTo: location.pathname }}>Фотоальбом</RouteLink>
-    <RouteLink to="/photos" state={{ returnTo: location.pathname }}>Галерея</RouteLink>
     <Link to={`/tree/${state.homePersonId}`} resetMap>До мене</Link>
   </nav>
 }

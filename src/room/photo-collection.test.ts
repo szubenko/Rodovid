@@ -103,6 +103,7 @@ it('links confirmed caption variants to the right people without partial names',
 it('only includes explicitly marked unlinked photos for the selected family, without duplicates', () => {
   const family = familyDataSchema.parse(fixture)
   const original = family.media.find(item => item.id === 'media-photo')!
+  family.people.forEach(person => { delete person.portraitId })
   family.people[0]!.photoIds = [original.id]
   const unknown = { ...original, id: 'unknown', path: 'assets/photos/unknown.jpg', unidentifiedPhotoBranch: 'zubenko' as const }
   const duplicate = { ...unknown, id: 'unknown-copy' }
@@ -126,6 +127,19 @@ it('honors an explicit gallery branch for a photo linked across families', () =>
   expect(family.people.find(person => person.id === 'I2')!.photoIds).toContain(id)
 })
 
+it('keeps the selected photos of Petro and Iryna out of Stara Sil', () => {
+  const family = familyDataSchema.parse(familyData)
+  const photos = family.media.filter(media => media.photoCategories?.includes('zubenko-selected')
+    && media.description?.includes('Петр Зубенко') && media.description.includes('Ірина Іванівна Керницька'))
+  expect(photos.length).toBeGreaterThan(0)
+  const staraSil = new Set(collectFamilyPhotos(family, 'kernytski').map(photo => photo.media.id))
+  const selected = new Set(collectFamilyPhotos(family, 'zubenko-selected').map(photo => photo.media.id))
+  for (const photo of photos) {
+    expect(staraSil.has(photo.id)).toBe(false)
+    expect(selected.has(photo.id)).toBe(true)
+  }
+})
+
 
 it('shows only explicitly selected photos in the Зубенко category', () => {
   const family = familyDataSchema.parse(familyData)
@@ -140,8 +154,8 @@ it('shows only explicitly selected photos in the Зубенко category', () =>
 
 it('separates unidentified photos within the selected Зубенко category', () => {
   const family = familyDataSchema.parse(familyData)
-  const media = family.media.find(item => item.id.startsWith('zubenko-selected-'))!
-  expect(media).toBeDefined()
+  const media = { ...family.media.find(item => item.id.startsWith('zubenko-selected-'))!, id: 'test-unidentified-selected', path: 'assets/photos/test-unidentified-selected.jpg', sha256: undefined, unidentifiedPhotoBranch: 'zubenko-selected' as const }
+  family.media.push(media)
   expect(collectFamilyPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(false)
   expect(collectUnidentifiedPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(true)
 })

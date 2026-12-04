@@ -334,6 +334,177 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-photos-i203",
+      "personId": "I203",
+      "photoIds": [
+        "media-unidentified-stara-sil-618340158aa311c24e96"
+      ]
+    },
+    {
+      "id": "person-media-photos-i285",
+      "personId": "I285",
+      "photoIds": [
+        "media-unidentified-stara-ropa-4204d8ce"
+      ]
+    },
+    {
+      "id": "person-media-photos-i224",
+      "personId": "I224",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-28760264a44f"
+      ]
+    },
+    {
+      "id": "person-media-photos-i229",
+      "personId": "I229",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-6b2d702c04e7"
+      ],
+      "portraitId": "media-i229-valentyna-avatar"
+    },
+    {
+      "id": "person-media-photos-i252",
+      "personId": "I252",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-14cd26464509"
+      ]
+    },
+    {
+      "id": "person-media-photos-i257",
+      "personId": "I257",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2"
+      ]
+    },
+    {
+      "id": "person-media-photos-i287",
+      "personId": "I287",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-208b888d6bc7"
+      ],
+      "portraitId": "media-i287-mariia-avatar"
+    },
+    {
+      "id": "person-media-photos-i288",
+      "personId": "I288",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-208b888d6bc7"
+      ],
+      "portraitId": "media-i288-yurii-avatar"
+    },
+    {
+      "id": "person-media-photos-i212",
+      "personId": "I212",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-400a1488d5b4"
+      ],
+      "portraitId": "media-i212-halyna-avatar"
+    },
+    {
+      "id": "person-media-photos-i262",
+      "personId": "I262",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-400a1488d5b4"
+      ],
+      "portraitId": "media-i262-volodymyr-avatar"
+    },
+    {
+      "id": "person-media-photos-i264",
+      "personId": "I264",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-400a1488d5b4"
+      ]
+    },
+    {
+      "id": "person-media-photos-i263",
+      "personId": "I263",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-400a1488d5b4"
+      ]
+    },
+    {
+      "id": "person-media-photos-i327",
+      "personId": "I327",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-9e2107fd"
+      ]
+    },
+    {
+      "id": "person-media-photos-i265",
+      "personId": "I265",
+      "photoIds": [
+        "media-unidentified-stara-ropa-9e2107fd",
+        "media-unidentified-stara-sil-fae250eca0290799e27e"
+      ],
+      "portraitId": "media-i265-antonina-avatar"
+    },
+    {
+      "id": "person-media-photos-i266",
+      "personId": "I266",
+      "photoIds": [
+        "media-unidentified-stara-sil-fae250eca0290799e27e"
+      ],
+      "portraitId": "media-i266-volodymyr-avatar"
+    },
+    {
+      "id": "person-media-photos-i204",
+      "personId": "I204",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-1a0852ec11f1",
+        "media-unidentified-stara-sil-5fc95603fb057d515f37"
+      ],
+      "portraitId": "media-i204-tadei-avatar"
+    },
+    {
+      "id": "person-media-photos-i207",
+      "personId": "I207",
+      "photoIds": [
+        "media-unidentified-stara-sil-5fc95603fb057d515f37"
+      ],
+      "portraitId": "media-i207-olha-avatar"
+    },
+    {
+      "id": "person-media-photos-i232",
+      "personId": "I232",
+      "photoIds": [
+        "media-unidentified-stara-sil-75638e1a174ac8a5483b"
+      ],
+      "portraitId": "media-i232-nataliia-avatar"
+    },
+    {
+      "id": "person-media-photos-i230",
+      "personId": "I230",
+      "photoIds": [
+        "media-unidentified-stara-sil-75638e1a174ac8a5483b"
+      ],
+      "portraitId": "media-i230-taras-avatar"
+    },
+    {
+      "id": "person-media-photos-i237",
+      "personId": "I237",
+      "photoIds": [
+        "media-unidentified-stara-sil-2dfdb2bb8e35cf82143f"
+      ],
+      "portraitId": "media-i237-tetiana-avatar"
+    },
+    {
+      "id": "person-media-photos-i193",
+      "personId": "I193",
+      "photoIds": [
+        "media-unidentified-stara-sil-57ea3799acbd91326210"
+      ]
+    },
+    {
+      "id": "person-media-photos-i39",
+      "personId": "I39",
+      "photoIds": [
+        "media-unidentified-stara-sil-34a9356bbb039876c5a9"
+      ],
+      "portraitId": "media-i39-karolina-avatar"
+    },
+    {
       "id": "person-media-photos-i308",
       "personId": "I308",
       "photoIds": [
@@ -444,7 +615,10 @@
     {
       "id": "person-media-i177",
       "personId": "I177",
-      "photoIds": [],
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2"
+      ],
       "portraitId": "media-i177-stefaniia-avatar"
     },
     {
@@ -456,14 +630,21 @@
     {
       "id": "person-media-i282",
       "personId": "I282",
-      "photoIds": [],
-      "portraitId": "media-i282-kazymyr-avatar"
+      "photoIds": [
+        "media-unidentified-stara-sil-1950-05-06",
+        "media-unidentified-stara-ropa-4204d8ce",
+        "media-unidentified-stara-ropa-teshcha-33a9dbe8d0ab"
+      ],
+      "portraitId": "media-i282-kazymyr-avatar-20261204"
     },
     {
       "id": "person-media-i283",
       "personId": "I283",
-      "photoIds": [],
-      "portraitId": "media-i283-mariia-avatar"
+      "photoIds": [
+        "media-unidentified-stara-sil-1950-05-06",
+        "media-unidentified-stara-ropa-4204d8ce"
+      ],
+      "portraitId": "media-i283-mariia-avatar-20261204"
     },
     {
       "id": "person-media-i284",
@@ -560,6 +741,7 @@
       "id": "person-media-i215",
       "personId": "I215",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-d05e6638ad67",
         "zubenko-selected-20414efa0b1042943268",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc"
       ],
@@ -600,6 +782,8 @@
       "id": "person-media-i205",
       "personId": "I205",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
+        "media-unidentified-stara-ropa-teshcha-14cd26464509",
         "media-vanivski-patsykevychi-group-photo",
         "media-unidentified-stara-ropa-teshcha-d1b5c211f9e8"
       ],
@@ -609,6 +793,8 @@
       "id": "person-media-i206",
       "personId": "I206",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
+        "media-unidentified-stara-ropa-teshcha-14cd26464509",
         "media-vanivski-patsykevychi-group-photo",
         "media-unidentified-stara-ropa-teshcha-d1b5c211f9e8"
       ],
@@ -618,6 +804,9 @@
       "id": "person-media-i106",
       "personId": "I106",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-14cd26464509",
+        "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
         "media-i106-i178-chaban-patsykevych-photo",
         "media-vanivski-patsykevychi-group-photo"
       ],
@@ -627,6 +816,8 @@
       "id": "person-media-i178",
       "personId": "I178",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-14cd26464509",
         "media-i106-i178-chaban-patsykevych-photo",
         "media-vanivski-patsykevychi-group-photo"
       ],
@@ -668,6 +859,9 @@
       "id": "person-media-i41",
       "personId": "I41",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
+        "media-unidentified-stara-sil-f6aca89acaaad51e4e68",
         "media-wedding-zemlianska-kravchyk-1946"
       ],
       "portraitId": "media-i41-illia-avatar"
@@ -676,6 +870,9 @@
       "id": "person-media-i43",
       "personId": "I43",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
+        "media-unidentified-stara-sil-f6aca89acaaad51e4e68",
         "media-i43-mariia-photo"
       ],
       "portraitId": "media-i43-mariia-photo"
@@ -684,6 +881,9 @@
       "id": "person-media-i103",
       "personId": "I103",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-6b2d702c04e7",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
+        "media-unidentified-stara-sil-1cdd86b82ea5bb208a47",
         "media-unidentified-stara-sil-44319c65c9277453d83e",
         "media-unidentified-stara-sil-d4552b2920be69c3f1ca",
         "media-i103-history-photo",
@@ -695,6 +895,9 @@
       "id": "person-media-i105",
       "personId": "I105",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
+        "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
         "media-wedding-zemlianska-kravchyk-1946",
         "media-i105-kateryna-photo-1",
         "media-i105-kateryna-photo-2"
@@ -705,6 +908,8 @@
       "id": "person-media-i179",
       "personId": "I179",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
         "media-wedding-zemlianska-kravchyk-1946"
       ],
       "portraitId": "media-i179-ivan-avatar"
@@ -713,6 +918,7 @@
       "id": "person-media-i47",
       "personId": "I47",
       "photoIds": [
+        "media-unidentified-stara-sil-b0d86a120ba661935dd8",
         "media-kernytskyi-endzevych-stara-ropa-1957",
         "media-i47-kopeysk-1956",
         "media-unidentified-stara-ropa-teshcha-956848b1ad5a",
@@ -726,6 +932,7 @@
       "id": "person-media-i49",
       "personId": "I49",
       "photoIds": [
+        "media-unidentified-stara-sil-e3b9bff5fd0d8012a3d6",
         "media-kernytskyi-endzevych-stara-ropa-1957",
         "media-kernytskyi-visit-after-katorha-stara-ropa-1957"
       ],
@@ -761,6 +968,24 @@
       "id": "person-media-i29",
       "personId": "I29",
       "photoIds": [
+        "media-unidentified-stara-sil-618340158aa311c24e96",
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-38f9a015c748",
+        "media-unidentified-stara-ropa-teshcha-c5f16708e555",
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
+        "media-unidentified-stara-ropa-teshcha-6a877aca0d06",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
+        "media-unidentified-stara-sil-6194fbd4166fd8904e62",
+        "media-unidentified-stara-sil-cb39a1a89894f55358db",
+        "media-unidentified-stara-sil-dff57d1d60158bcd3830",
+        "media-unidentified-stara-sil-e7d9c76def309be21875",
+        "media-unidentified-stara-sil-b106a67ed59e51d8ce3b",
+        "media-unidentified-stara-sil-e3b9bff5fd0d8012a3d6",
+        "media-unidentified-stara-sil-916659877ce78284ad5c",
+        "media-unidentified-stara-sil-58e77796b3ac8e5274d7",
+        "media-unidentified-stara-sil-541f599f543e3405b311",
+        "media-unidentified-stara-sil-6200fd5c036069a1456b",
         "zubenko-selected-88623cc7bfa12cc6a006",
         "zubenko-wedding-fbac8515ceeebb16e18d",
         "media-unidentified-stara-sil-167f16b7916b4df2289e",
@@ -794,6 +1019,9 @@
       "id": "person-media-i52",
       "personId": "I52",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-f739180c5c29",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
         "media-unidentified-stara-sil-44319c65c9277453d83e",
         "media-unidentified-stara-sil-d4552b2920be69c3f1ca",
@@ -808,6 +1036,20 @@
       "id": "person-media-i34",
       "personId": "I34",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-69f2ad93dd8d",
+        "media-unidentified-stara-ropa-teshcha-28760264a44f",
+        "media-unidentified-stara-ropa-teshcha-4060f59a50ca",
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-a02dbfeb3883",
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
+        "media-unidentified-stara-ropa-teshcha-6a877aca0d06",
+        "media-unidentified-stara-ropa-teshcha-33a9dbe8d0ab",
+        "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
+        "media-unidentified-stara-sil-e7d9c76def309be21875",
+        "media-unidentified-stara-sil-f6aca89acaaad51e4e68",
+        "media-unidentified-stara-sil-0e54dc74784aa9ba04d7",
         "media-unidentified-stara-sil-167f16b7916b4df2289e",
         "media-unidentified-stara-sil-36ca470835202fedac96",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
@@ -825,6 +1067,7 @@
       "id": "person-media-i54",
       "personId": "I54",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
         "media-chabany-kopeysk-1961",
         "media-i54-mykhailo-photo"
       ],
@@ -834,6 +1077,16 @@
       "id": "person-media-i32",
       "personId": "I32",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-28760264a44f",
+        "media-unidentified-stara-ropa-teshcha-4060f59a50ca",
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
+        "media-unidentified-stara-sil-e7d9c76def309be21875",
+        "media-unidentified-stara-sil-64bab2daae4027e3957b",
+        "media-unidentified-stara-sil-0e54dc74784aa9ba04d7",
+        "media-unidentified-stara-sil-34a9356bbb039876c5a9",
         "media-unidentified-stara-sil-167f16b7916b4df2289e",
         "media-unidentified-stara-sil-77075fc276c24be839b6",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
@@ -855,6 +1108,12 @@
       "id": "person-media-i58",
       "personId": "I58",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-d05e6638ad67",
+        "media-unidentified-stara-ropa-teshcha-ad10410e50ef",
+        "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
+        "media-unidentified-stara-ropa-teshcha-6a877aca0d06",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
+        "media-unidentified-stara-sil-62f876ac549f0fbc1c45",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-chabany-kopeysk-1961",
@@ -867,6 +1126,10 @@
       "id": "person-media-i53",
       "personId": "I53",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
+        "media-unidentified-stara-sil-2dfdb2bb8e35cf82143f",
         "media-unidentified-stara-sil-44319c65c9277453d83e",
         "media-unidentified-stara-sil-d4552b2920be69c3f1ca",
         "media-unidentified-stara-sil-aedc65a7f1317b08031c",
@@ -881,6 +1144,11 @@
       "id": "person-media-i104",
       "personId": "I104",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
+        "media-unidentified-stara-ropa-teshcha-ec59996ccc27",
+        "media-unidentified-stara-ropa-teshcha-81065ad1525f",
+        "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
+        "media-unidentified-stara-ropa-teshcha-2008fead35b7",
         "media-unidentified-stara-sil-5215f4004a2bf1b7e9d8",
         "media-unidentified-stara-sil-44319c65c9277453d83e",
         "media-unidentified-stara-sil-d4552b2920be69c3f1ca",
@@ -897,6 +1165,17 @@
       "id": "person-media-i28",
       "personId": "I28",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-815915870fda",
+        "media-unidentified-stara-ropa-teshcha-ab1e183aff6d",
+        "media-unidentified-stara-ropa-teshcha-c5f16708e555",
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
+        "media-unidentified-stara-sil-a348b4e39653cdff8e83",
+        "media-unidentified-stara-sil-e3b9bff5fd0d8012a3d6",
+        "media-unidentified-stara-sil-916659877ce78284ad5c",
+        "media-unidentified-stara-sil-58e77796b3ac8e5274d7",
+        "media-unidentified-stara-sil-e6711e7e3226ddd31987",
+        "media-unidentified-stara-sil-28bda11d452b6a7bf1ab",
+        "media-unidentified-stara-sil-7a459a7865fb923fada0",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
@@ -909,6 +1188,7 @@
       "id": "person-media-i31",
       "personId": "I31",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
         "media-unidentified-stara-ropa-teshcha-ce82f909d8de",
         "media-chabany-havali-kopeysk-1958"
@@ -919,6 +1199,8 @@
       "id": "person-media-i30",
       "personId": "I30",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
+        "media-unidentified-stara-sil-58e77796b3ac8e5274d7",
         "media-unidentified-stara-sil-9f6256c2b901f7686d20",
         "media-unidentified-stara-sil-86677494136a36af3a77",
         "media-unidentified-stara-ropa-teshcha-ce82f909d8de",
@@ -938,6 +1220,8 @@
       "id": "person-media-i55",
       "personId": "I55",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
+        "media-unidentified-stara-sil-e7d9c76def309be21875",
         "media-chabany-havali-kopeysk-1958"
       ],
       "portraitId": "media-i55-kopeysk-1958-portrait"
@@ -946,6 +1230,9 @@
       "id": "person-media-i3",
       "personId": "I3",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-28760264a44f",
+        "media-unidentified-stara-ropa-teshcha-b7963d85329f",
+        "media-unidentified-stara-sil-5f93e33245228255e374",
         "chapliivka-added-80ce49b69bf0209c1a25",
         "zubenko-selected-e8c60471d88948805adc",
         "zubenko-selected-666baf6b6301ef93bd82",
@@ -988,6 +1275,7 @@
       "id": "person-media-i213",
       "personId": "I213",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-28760264a44f",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
       ],
@@ -997,6 +1285,7 @@
       "id": "person-media-i214",
       "personId": "I214",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-f739180c5c29",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
       ]
@@ -1005,6 +1294,8 @@
       "id": "person-media-i108",
       "personId": "I108",
       "photoIds": [
+        "media-unidentified-stara-sil-a5471b1230b5ff5b8b03",
+        "media-unidentified-stara-sil-e942c7e308b623153f38",
         "media-i108-vasyl-photo"
       ],
       "portraitId": "media-i108-vasyl-avatar"
@@ -6149,6 +6440,291 @@
   ],
   "media": [
     {
+      "id": "media-i283-mariia-avatar-20261204",
+      "path": "assets/photos/марія-i283-аватар-20261204.png",
+      "sha256": "f7250d5b7cb9ab445a186e4a25453f249ae0fe8d09eed2ff179998e3f2ce209c",
+      "dimensions": {
+        "width": 215,
+        "height": 257
+      },
+      "mimeType": "image/png",
+      "title": "Марія — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/марія-i283/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i283-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i282-kazymyr-avatar-20261204",
+      "path": "assets/photos/землянський-казимир-i282-аватар-20261204.png",
+      "sha256": "e883d600990e4c3233f684c0f4a7da42e964447f4acd384379cecce81cf742b9",
+      "dimensions": {
+        "width": 192,
+        "height": 205
+      },
+      "mimeType": "image/png",
+      "title": "Казимир Землянський — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-казимир-i282/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i282-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i229-valentyna-avatar",
+      "path": "assets/photos/валентина-i229-аватар.png",
+      "sha256": "0d6a7b3d041719efe02162d1664fe75e17192c16386d8eb2f593d678f3ab4597",
+      "dimensions": {
+        "width": 430,
+        "height": 442
+      },
+      "mimeType": "image/png",
+      "title": "Валентина — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/валентина-i229/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i229-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i288-yurii-avatar",
+      "path": "assets/photos/кравчик-юрій-i288-аватар.png",
+      "sha256": "1732825fddfd3671ecc4f39a99ed0823cbfdd20400e1a025691e0a22fd70c6a7",
+      "dimensions": {
+        "width": 230,
+        "height": 227
+      },
+      "mimeType": "image/png",
+      "title": "Юрій Кравчик — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/кравчик-юрій-i288/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i288-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i287-mariia-avatar",
+      "path": "assets/photos/землянський-марія-i287-аватар.png",
+      "sha256": "290bc4ccab529d3f6f06bb20cb3297546ac3825e2e71bd7a8b520f2c9053799d",
+      "dimensions": {
+        "width": 242,
+        "height": 232
+      },
+      "mimeType": "image/png",
+      "title": "Марія Землянський — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-марія-i287/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i287-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i262-volodymyr-avatar",
+      "path": "assets/photos/володимир-i262-аватар.png",
+      "sha256": "2785cc75dcab05269e96685231848670e271a0a646c198931d63ab723aeff87f",
+      "dimensions": {
+        "width": 255,
+        "height": 300
+      },
+      "mimeType": "image/png",
+      "title": "Володимир — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/володимир-i262/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i262-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i212-halyna-avatar",
+      "path": "assets/photos/гаваль-галина-i212-аватар.png",
+      "sha256": "aad72226d2b944161ee39d4f5ddb3537e4c8363f719dd449a4559fc49ce6f95d",
+      "dimensions": {
+        "width": 247,
+        "height": 271
+      },
+      "mimeType": "image/png",
+      "title": "Галина Миколаївна Гаваль — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/гаваль-галина-i212/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i212-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i265-antonina-avatar",
+      "path": "assets/photos/землянський-антоніна-i265-аватар.png",
+      "sha256": "5aa578145ae9fadd8d38c2e8e2ec5ed4ea44a1192176c3021c33b89c91f594e3",
+      "dimensions": {
+        "width": 206,
+        "height": 237
+      },
+      "mimeType": "image/png",
+      "title": "Антоніна Землянський — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/землянський-антоніна-i265/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i265-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i266-volodymyr-avatar",
+      "path": "assets/photos/кравчик-володимир-i266-аватар.png",
+      "sha256": "6eeb109d5f032bd4d69d71cb07374acd4b08c17942a8b90ee05fc56ffe651b23",
+      "dimensions": {
+        "width": 151,
+        "height": 160
+      },
+      "mimeType": "image/png",
+      "title": "Володимир Кравчик — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/кравчик-володимир-i266/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i266-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i207-olha-avatar",
+      "path": "assets/photos/ольга-i207-аватар.png",
+      "sha256": "548b9769d4aac84b1c8c54b7fc2e637bf99662570b076dbb64b2ec2ef5b74487",
+      "dimensions": {
+        "width": 452,
+        "height": 498
+      },
+      "mimeType": "image/png",
+      "title": "Ольга — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/ольга-i207/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i207-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i204-tadei-avatar",
+      "path": "assets/photos/пацикевич-тадей-i204-аватар.png",
+      "sha256": "f78ad9122b2780bc4dd75c80649e5a317db4927356aa23d341f575f1e024e94a",
+      "dimensions": {
+        "width": 437,
+        "height": 536
+      },
+      "mimeType": "image/png",
+      "title": "Тадей Пацикевич — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/пацикевич-тадей-i204/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i204-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i232-nataliia-avatar",
+      "path": "assets/photos/наталія-i232-аватар.png",
+      "sha256": "7c304d84cc2efb383295354be33a69567d9be80af011c783ea8e7a358bcaa26d",
+      "dimensions": {
+        "width": 222,
+        "height": 267
+      },
+      "mimeType": "image/png",
+      "title": "Наталія — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/наталія-i232/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i232-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i230-taras-avatar",
+      "path": "assets/photos/чабан-тарас-i230-аватар.png",
+      "sha256": "b64b851ce6641f2dcab590eff688c233fecb4b95e3f030494745e86fde525086",
+      "dimensions": {
+        "width": 235,
+        "height": 270
+      },
+      "mimeType": "image/png",
+      "title": "Тарас Чабан — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/чабан-тарас-i230/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i230-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i237-tetiana-avatar",
+      "path": "assets/photos/тетьяна-i237-аватар.png",
+      "sha256": "bb3a47c8d699f09d4f1ace5633cce6a5aa06d8b2517dcc6cdbab8877f8995a85",
+      "dimensions": {
+        "width": 215,
+        "height": 212
+      },
+      "mimeType": "image/png",
+      "title": "Тетьяна — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/тетьяна-i237/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i237-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "media-i39-karolina-avatar",
+      "path": "assets/photos/кароліна-i39-аватар.png",
+      "sha256": "59b463124e95f2c22acde5f691a8e94205b8fd596428b73016a32b4a6e376fa1",
+      "dimensions": {
+        "width": 330,
+        "height": 337
+      },
+      "mimeType": "image/png",
+      "title": "Кароліна — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/кароліна-i39/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i39-avatar-2026-12-04"
+        }
+      ]
+    },
+    {
       "id": "media-i179-ivan-avatar",
       "path": "assets/photos/землянський-іван-i179-аватар.png",
       "sha256": "fb39c0c8c15493c8ef5850aa1b70937b720f7afa057077acb047a95e2bd580bf",
@@ -6704,8 +7280,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-33af8842c4c6.jpg",
       "sha256": "fe1636c3925ac5bb5ef37d59b8fa627ac8d93c9efb5b152da354b2f1fe8f6610",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Чабанів",
+      "description": "Чабани: Іван Чабан, Марія Чабан, Богдан Чабан, Наталія Іванівна Чабан, Славко, Михайло Чабан.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6719,8 +7297,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-38f9a015c748.jpg",
       "sha256": "28ec9abc977f364f6fd182731867216a242b9ec4789e7dfac0661e0906706dcb",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Групова фотографія",
+      "description": "Наталія Іванівна Чабан внизу, друга зліва.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6787,8 +7367,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-815915870fda.jpg",
       "sha256": "4819980c5bdbda83e746f6668b718427b5e63e7cf2741efe1a49f405c8d4e713",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Керницький з друзями",
+      "description": "Іван Керницький (посередині) з друзями.",
+      "photoPlace": "Стара Ропа",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6889,8 +7471,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-ab1e183aff6d.jpg",
       "sha256": "0186ce95fd53c1e6a2a57c5b17abac436b705e9c832a91ee27a070b5372b050d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Духовий оркестр",
+      "description": "Іван Керницький з духовим оркестром, знизу зліва другий.",
+      "photoPlace": "Стара Ропа",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6919,8 +7503,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-d05e6638ad67.jpg",
       "sha256": "62a17070a9c593b19d8256c6e6cf21826dbc9f65e06792d5188c6720fb6ed532",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Керницьких",
+      "description": "Родина Керницьких. Марія Степанівна Чабан тримає на руках Любу — Любов Іванівна Керницька.",
+      "photoPlace": "Богачеве",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6934,8 +7520,9 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-b87f34833678.jpg",
       "sha256": "21709866eb4ebd91156264d521972c057f6bfc4e1be3052b94d2743e61039646",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Керницькі з друзями",
+      "photoPlace": "Богачеве, річка Шполка",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6949,8 +7536,9 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-4a5397b7d079.jpg",
       "sha256": "359ba60a80c818a9889ecd0ac5f6ac101cc24a9ed04b107ac17ec00dea56bd63",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Приїзд Гавалів",
+      "photoPlace": "Богачеве",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6979,8 +7567,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-f739180c5c29.jpg",
       "sha256": "b674bc0948587f9f7ac040340159ef48bf872a635231e3ae373360986036cc20",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Богдан Чабан з Оксаною Іванівною Керницькою.",
+      "photoPlace": "Бахмут",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -6994,8 +7584,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-69f2ad93dd8d.jpg",
       "sha256": "18082cc44dcb7cd869b2f54ef807e6434f764a718ccb564011276c0ce5ad2ada",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Чабан з родичами",
+      "description": "Чабан Іван з родичами: Гавалі, Піцекевичі, Ванівські.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7028,8 +7620,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-aa6625d0044c.jpg",
       "sha256": "8cdb900dec70460b53ed0b7a88717ee014307e1725af1366ef577d8f351d23ea",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Хата, в якій народилася Наталія",
+      "description": "Хата, в якій народилася Наталія Іванівна Чабан.\nСтара Сіль, 2013",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7043,8 +7637,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-ec59996ccc27.jpg",
       "sha256": "f23c5750d24ead0b557354e487192919f9e9984ec3714286afaa1fb3225867c7",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Михайло Чабан",
+      "description": "Михайло Чабан.",
+      "photoPlace": "Далекий Схід, Росія",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7079,8 +7675,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-ad10410e50ef.jpg",
       "sha256": "72514813053d0951ee8cd14e0dd4d942c7a4c6d1a6fc7332f0538798630ab489",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Керницьких",
+      "description": "Родина Керницьких, Марія Степанівна Чабан, подруга і сусідка родини полька Ядвіга Цезарівна.",
+      "photoPlace": "Богачеве",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7094,8 +7692,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-c5f16708e555.jpg",
       "sha256": "c7d0eb7e3e59b458f2e710c24c2b866f89eacc256c38be9b271fe5cf431a5fa9",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Іван Керницький і Наталія Іванівна Чабан.\nКопейськ, 1962",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7124,8 +7724,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-28760264a44f.jpg",
       "sha256": "8f043577dd9ca32489b9d4cc7992b7d21dcc545cbc3db77a2d365582e7ce7a5b",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван і Марія Чабани з онуками",
+      "description": "Іван Чабан і Марія Чабан з онуками: Ірина Іванівна Керницька, Оля Іванівна Керницька і Наталка Чабан (Богдана).",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7154,8 +7756,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-6b2d702c04e7.jpg",
       "sha256": "4ace9a57daec4bbd5676a4eaaaa33732034fa2609b944b74cd700d5534d9b8e7",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Ярослав Чабан і Валентина.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7169,8 +7773,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-4060f59a50ca.jpg",
       "sha256": "fe62506e9a04bdc0d3c5fe30a5b40da63a79817b630ac3015b65f42e902d0dae",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Чабанів",
+      "description": "Іван Чабан і Марія Чабан з дітьми.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7199,8 +7805,9 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-96d0dd817e1d.jpg",
       "sha256": "c235d71377e2294800afa95f668297f21b0f8375fba1275c7f0b35a20a01dbb1",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Геня зліва, Антоніна Чабан, Михайло Іванович Пацикевич — чоловік Ганни Чабан, Марія Степ, Марія Чабан і Іван Чабан, Іван Землянський з донькою Марією Кравчик.\nПосередині: Ганна Іллівна Чабан, Ілля Степ Чабан з жінкою Марією Іванівною Чабан, Кася Земнянська, Михайло Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7214,8 +7821,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-a467b6efab3f.jpg",
       "sha256": "51167afbdb68d393e650224742507aeb665ed6eafa7d52c55cfb9f136df06953",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля Михайла і Стефанії",
+      "description": "Весілля: Михайло Ілліч Чабан і Стефанія Іванівна Кудли. Праворуч від молодих — Ілля Чабан, ліворуч — Броніслава. Зверху — Катерина Іллівна Чабан і Іван Землянський з дитиною; праворуч на фото — Марій Михайлова Пацикевич з чоловіком Михайлом Ванівським.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7229,8 +7838,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-a02dbfeb3883.jpg",
       "sha256": "c3a1a755ac0f8c16a59e5aba1e85a6736fb3fb9f7007210648cd14612c4a7f09",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Чабан з родичами",
+      "description": "Чабан Іван з родичами: Гавалі, Піцекевичі, Ванівські.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7244,8 +7855,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-81065ad1525f.jpg",
       "sha256": "5935c453dd196f8197e791376a5dcf6ff83ab2c604e1db20c90169ce8facd67a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Михаїл Чабан",
+      "description": "Михаїл Чабан.",
+      "photoPlace": "Бахмут",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7259,8 +7872,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-b7963d85329f.jpg",
       "sha256": "752b13632cf61d4e4adbbfb8c4d61f4679a95db0931de22c56730d3903a2784d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Біля дому на Сафакулівській",
+      "description": "Ірина Іванівна Керницька біля дому на Сафакулівській.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7304,8 +7919,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-d74d5137df3c.jpg",
       "sha256": "1d2f9a18eaf6faf59e412417cf20d4517e6a5b6bf3b91701a015c35b0712ee9a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Посередині — свати: Марія Чабан і Іван Чабан, Катерина Сидір і Микола Керницький.\nЗверху — Наталія Іванівна Чабан і Іван Керницький.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7319,8 +7936,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-6a877aca0d06.jpg",
       "sha256": "27d3bbc4bd53373efb2f076d53bfdea5b12fedc861d0e13392249116fb6bfb86",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Наталія Іванівна Чабан, Іван Чабан і Марія Степанівна Чабан.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7349,8 +7968,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-14cd26464509.jpg",
       "sha256": "c21f67b16cfb23bb5bc27844d1fd000490c2c5f368f8f6661320238626f90276",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Пацикевичів і Ванівських",
+      "description": "Сидять: Ганна Іллівна Чабан і Михайло Іванович Пацикевич з онуком; онук — Іван Ванівський. Зверху Марій Михайлова Пацикевич і Михайло Ванівський.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7379,8 +8000,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-36fddff10aa2.jpg",
       "sha256": "3219c367f2e20fa21f053b5b0571e4d5d18bcbf426767ef74b7029687e40a6c3",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Посередині Марія Іванівна Чабан, над нею Наталія Іванівна Чабан, праворуч Михайло Чабан з Стефанією, Ганя Кудла, ліворуч хресна мама Семена Тоня Бачинська. Діти: ліворуч Роман Чабан, Лесин брат, Семен Чабан, праворуч Славко.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7394,8 +8017,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-33a9dbe8d0ab.jpg",
       "sha256": "18cba6571be36dacd9b6a0ad2acc4dedce8fb07b6f37ae910d75f65217ef57d0",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Родина Івана Чабана і Казимир Землянський.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7409,8 +8034,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-a3f4f0c73a48.jpg",
       "sha256": "d6347d439ca84b25df7da142aad82cc906ab19facc8ecc97a68f982d1177ec4b",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Чабан із сестрами",
+      "description": "Іван Чабан із сестрами: Катерина Іллівна Чабан, Ганна Іллівна Чабан і Стефанія Іллівна Чабан.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7424,8 +8051,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-2008fead35b7.jpg",
       "sha256": "bec3440036bb2b3b50e71378674c8ceff99674f63ab22f389490abf6c31517a8",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родина Чабанів",
+      "description": "Іван Чабан і Марія Чабан з дітьми: Наталія Іванівна Чабан, Ярослав Чабан, Михайло Чабан, Богдан Чабан і Семен Чабан.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7439,8 +8068,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-1a0852ec11f1.jpg",
       "sha256": "e3f9260a0efd716e416f9e6e911866929b2e23ab7debc1afb69d3a40dd8faadc",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Тадей Піцикевич",
+      "description": "Тадей Піцикевич.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7499,8 +8130,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-208b888d6bc7.jpg",
       "sha256": "462c2ef296a65d74b6871958c67350a38ba4484aadd82d12a54040b3ff7b835f",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Марія Землянський і Юрій Кравчик.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7514,8 +8147,10 @@
       "path": "assets/photos/stara-ropa-unidentified-teshcha-400a1488d5b4.jpg",
       "sha256": "ce2a7832010ea9978945091871fef453ee9440e523db482794d75dfc30eca4cd",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Гавалі",
+      "description": "Галина Миколаївна Гаваль, Володимир, Микола та Ірина.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7546,6 +8181,7 @@
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
       "description": "1950",
+      "photoPlace": "Стара Ропа",
       "unidentifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -7820,8 +8456,9 @@
       "sha256": "ef2ab5b7f2c53e0373811534d7ededdde2c7c53b8b6d42c62a5f6b825077d0c9",
       "mimeType": "image/jpeg",
       "title": "На спомин хрестній мамі",
-      "description": "На спомин хрестній мамі і братчикові дарує Оля!\n27.05.1959 рік",
-      "unidentifiedPhotoBranch": "kernytski",
+      "description": "На спомин хрестній мамі і братчикові дарує Оля!\nКазимир Землянський з донькою — Ольга Землянський, Марія.\n27.05.1959 рік",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7912,9 +8549,9 @@
       "sha256": "003f578bb13f8ce79ed61b344450fa26eed77960efc64e54f710c8c757e86c5f",
       "mimeType": "image/jpeg",
       "title": "Фотографія 6.05.1950",
-      "description": "6.05.1950\nсело Стара Сіль",
+      "description": "село Стара Сіль\nКазимир Землянський і Марія посередині зверху.\n6.05.1950",
       "photoPlace": "Стара Сіль",
-      "unidentifiedPhotoBranch": "kernytski",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -7943,8 +8580,10 @@
       "path": "assets/photos/stara-ropa-unidentified-2e7c3995.jpg",
       "sha256": "aff2b10d7c6bf92a867794d288a5b3bca3fdd14962f84b149938ea5fe86dd7e6",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Сімейний портрет",
+      "description": "1. Де зроблена фотографія\nНапис на клеймі, найімовірніше, такий:\n\nW. SELINGER\nFOTOGRAF\nBORYSŁAW\n\nТобто фотограф В. Зелінгер (Селінгер), місто Борислав, нинішня Львівська область.\n\nУ польському антикварному каталозі я знайшов іншу фотографію з таким самим підписом фотографа. Її орієнтовно датують 1920-ми роками.\nOneBid+1\n\n2. Коли зроблена фотографія\nЗа зачісками, фасоном жіночої сукні, чоловічим костюмом, комірцем та вусами я б датував знімок так:\nПеріод: 1910–1925 роки\nНайімовірніше: близько 1915–1920 року\nВік чоловіка: 25–35 років\nВік жінки: 20–28 років\nТип фотографії: постановочний сімейний портрет\nФотограф: W. Selinger\n\nПричому знайшлася згадка про фотографії W. Selinger у польському журналі нафтової промисловості ROPA ще за 1911 рік. Отже, фотограф працював у Бориславі вже за часів Австро-Угорщини.",
+      "photoPlace": "Борислав (імовірно)",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8018,8 +8657,9 @@
       "path": "assets/photos/stara-ropa-unidentified-9e2107fd.jpg",
       "sha256": "31cf2643e4cefa82e6053ed5d44ea6753f46dc8f714a5229a29c9cddc13af07a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Геня та Антоніна",
+      "description": "Геня з Антоніною Землянський — подруги. Разом жили в Польщі з Марією Степанівною Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12022,8 +12662,9 @@
       "path": "assets/photos/stara-sil-unidentified-2230aa1fe5a690bb78b1.jpg",
       "sha256": "2230aa1fe5a690bb78b13c444dbb04031ffcd986a93eb92a3bd246706861209a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Традиційне вбрання",
+      "description": "Фотографія відображає поєднання традиційної та сучасної (на той час) культури. У середині XX століття, особливо в радянській Україні, традиційний одяг часто одягали на свята, фестивалі, виступи самодіяльності або для урочистих сімейних фотографій. Контраст між святковим народним вбранням молодих дівчат і повсякденною сукнею старшої жінки підкреслює зміну поколінь та збереження національної ідентичності в умовах модернізації та радянської дійсності.\n\n1940-ві – 1950-ті роки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12238,8 +12879,10 @@
       "path": "assets/photos/stara-sil-unidentified-62f876ac549f0fbc1c45.jpg",
       "sha256": "62f876ac549f0fbc1c4543e91ebd0afe32ae123cdaf1016abab4c9bbf4598c5c",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Марія Степанівна Чабан",
+      "description": "Марія Степанівна Чабан.",
+      "photoPlace": "Богачеве",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12253,8 +12896,10 @@
       "path": "assets/photos/stara-sil-unidentified-a5471b1230b5ff5b8b03.jpg",
       "sha256": "a5471b1230b5ff5b8b03cee6706c8bf6c7218ac924ba08c93eac3837bb89215c",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "У крамниці",
+      "description": "Василь Антонович Чабан в крамниці.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12268,8 +12913,10 @@
       "path": "assets/photos/stara-sil-unidentified-a348b4e39653cdff8e83.jpg",
       "sha256": "a348b4e39653cdff8e8325baefffeb6c57ba6f70cd5eb4c4c123fb5d1361e189",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Клас Івана Керницького",
+      "description": "Клас Івана Керницького (зверху праворуч), священик Йосип Новак.",
+      "photoPlace": "Стара Ропа",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12283,8 +12930,10 @@
       "path": "assets/photos/stara-sil-unidentified-6194fbd4166fd8904e62.jpg",
       "sha256": "6194fbd4166fd8904e62c6da5760127fc3177e1106531615e1af60fa731a9dda",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Перший клас",
+      "description": "Наталія Іванівна Чабан з квіткою, перший ряд, з права.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12298,8 +12947,10 @@
       "path": "assets/photos/stara-sil-unidentified-cb39a1a89894f55358db.jpg",
       "sha256": "cb39a1a89894f55358db5d019ba4557dda3edc9f060163257a7ab8cde50daadf",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Дитячий садок",
+      "description": "Наталія Іванівна Чабан у дитячому садку (перед вихователькою).",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12328,8 +12979,10 @@
       "path": "assets/photos/stara-sil-unidentified-dff57d1d60158bcd3830.jpg",
       "sha256": "dff57d1d60158bcd3830a83afabe24530a10b2669994d30243467d89fdd8934d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Наталія Іванівна Чабан з братами.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12343,8 +12996,10 @@
       "path": "assets/photos/stara-sil-unidentified-fae250eca0290799e27e.jpg",
       "sha256": "fae250eca0290799e27ed9be8b393ed7c054dc89969556a1607944d942e945d1",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Антоніна Землянський і Володимир Кравчик.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12720,8 +13375,10 @@
       "path": "assets/photos/stara-sil-unidentified-298b8a1c23919bedf280.jpg",
       "sha256": "298b8a1c23919bedf28099df83affed2e3ff27f86c292ad8d091deaf3da93011",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Подруги з інституту",
+      "description": "Подруги Наталії Іванівни Чабан по інституту.",
+      "photoPlace": "Кустанай, Казахстан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12735,8 +13392,10 @@
       "path": "assets/photos/stara-sil-unidentified-e7d9c76def309be21875.jpg",
       "sha256": "e7d9c76def309be21875eddce3a111d5b8bb75640c287f3e118d241f21223e75",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Портрет Стефанії Іллівни Чабан в чорній рамці повісили на стіну, коли вона написала лист рідним, що не виживе після повстання в тюрмі, але сталося чудо...\nНаталія Іванівна Чабан, Іван Чабан, Марія Чабан.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12750,8 +13409,9 @@
       "path": "assets/photos/stara-sil-unidentified-a8d5d955095478b523c2.jpg",
       "sha256": "a8d5d955095478b523c2c695e8beeb1bac82e4bb476b7b8d211f7530f1ed7147",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Подруга по роддому",
+      "description": "Подруга Наталії Іванівни Чабан по роддому. На шиї вісьорок з бісеру, який їй дала поносити Марій Михайлова Пацикевич перед виселенням, а після подарувала.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12901,8 +13561,10 @@
       "path": "assets/photos/stara-sil-unidentified-b106a67ed59e51d8ce3b.jpg",
       "sha256": "b106a67ed59e51d8ce3bcca1127dadb4a1d72c74c0229d9734e7529e9019e452",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Наталія Іванівна Чабан",
+      "description": "Наталія Іванівна Чабан.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13052,8 +13714,10 @@
       "path": "assets/photos/stara-sil-unidentified-1cdd86b82ea5bb208a47.jpg",
       "sha256": "1cdd86b82ea5bb208a47c5db936fdf9edab59c904464fcb49126e97957fef660",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ярослав Чабан",
+      "description": "Ярослав Чабан.",
+      "photoPlace": "Новосибірськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13086,8 +13750,10 @@
       "path": "assets/photos/stara-sil-unidentified-b0d86a120ba661935dd8.jpg",
       "sha256": "b0d86a120ba661935dd801fc3d84f6b64e25f14fcb897e2286a3e55581473301",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Василь Керницький з друзями",
+      "description": "Василь Керницький з друзями (ліворуч зверху).",
+      "photoPlace": "Сибір",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13146,8 +13812,10 @@
       "path": "assets/photos/stara-sil-unidentified-5fc95603fb057d515f37.jpg",
       "sha256": "5fc95603fb057d515f372eac28ec79fc3b3e005e4d41893d63c0c7481a79ce1a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Тадей Пацикевич і Ольга.",
+      "photoPlace": "Гребінки",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13161,8 +13829,10 @@
       "path": "assets/photos/stara-sil-unidentified-e3b9bff5fd0d8012a3d6.jpg",
       "sha256": "e3b9bff5fd0d8012a3d6fe2dc2659edaedaf33326711a66c30a77c2f7727ae9f",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Іван Керницький, Наталія Іванівна Чабан і Петро Керницький.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13176,8 +13846,10 @@
       "path": "assets/photos/stara-sil-unidentified-916659877ce78284ad5c.jpg",
       "sha256": "916659877ce78284ad5c9d52d5107c363df2fd183f6060267daa446e32618ccc",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Іван Керницький і Наталія Іванівна Чабан.\nКопейськ, 1962",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13191,8 +13863,10 @@
       "path": "assets/photos/stara-sil-unidentified-58e77796b3ac8e5274d7.jpg",
       "sha256": "58e77796b3ac8e5274d7e6cc3ceb479aed541d088046d36a4cfea6f43c27a95d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Іван Керницький і Наталія Іванівна Чабан. Микола Керницький.\nКопейськ, 1962",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13278,8 +13952,9 @@
       "path": "assets/photos/stara-sil-unidentified-5f93e33245228255e374.jpg",
       "sha256": "5f93e33245228255e374570299d865dfa4240acba2c04135a9749e69f5b4935b",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ірина Іванівна Керницька",
+      "description": "Ірина Іванівна Керницька.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13338,8 +14013,9 @@
       "path": "assets/photos/stara-sil-unidentified-618340158aa311c24e96.jpg",
       "sha256": "618340158aa311c24e96318b3dc4e333a9b43affd6aaf1f964d21c26fd904d36",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Казимир Васильович Чабан і Наталія Іванівна Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13428,8 +14104,10 @@
       "path": "assets/photos/stara-sil-unidentified-59033542dcb02c8b55a9.jpg",
       "sha256": "59033542dcb02c8b55a9ce728c454ca72979da3e551bddc033c6da2b66bda505",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Учні",
+      "description": "Учні Наталії Іванівни Чабан.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13503,8 +14181,10 @@
       "path": "assets/photos/stara-sil-unidentified-541f599f543e3405b311.jpg",
       "sha256": "541f599f543e3405b3119ffb0a0748c73c4bd8b2afa9049d24abed53112f87fc",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Наталія Іванівна Чабан з колективом",
+      "description": "Наталія Іванівна Чабан з колективом.",
+      "photoPlace": "Юрківка, село біля Богачевого",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13563,8 +14243,10 @@
       "path": "assets/photos/stara-sil-unidentified-2dfdb2bb8e35cf82143f.jpg",
       "sha256": "2dfdb2bb8e35cf82143f3e7a5e3215b44a9afe2c06f51ec67f4c9a1b1e1304cb",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Семен Чабан і Тетьяна.",
+      "photoPlace": "Бахмут",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13728,8 +14410,9 @@
       "path": "assets/photos/stara-sil-unidentified-77d8da388ff7a1a64ff1.jpg",
       "sha256": "77d8da388ff7a1a64ff17f105189b5980b109405bc1e6a7cddd95862ade1c124",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ядвіга Цезарівна",
+      "description": "Ядвіга Цезарівна, друг родини Керницьких.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13803,8 +14486,9 @@
       "path": "assets/photos/stara-sil-unidentified-75638e1a174ac8a5483b.jpg",
       "sha256": "75638e1a174ac8a5483b74709398269400d201680a607fe9311f0d9f4e414ae7",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля",
+      "description": "Весілля: Тарас Чабан і Наталія.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13818,8 +14502,9 @@
       "path": "assets/photos/stara-sil-unidentified-df57a2757cc24de2cd4b.jpg",
       "sha256": "df57a2757cc24de2cd4bf20f0c0514ad8dfd38bd62164189e9ca33e35f19e054",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Гуртожиток педінституту",
+      "description": "Гуртожиток педінституту, бувша тюрма Агатангела Кримського.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13863,8 +14548,10 @@
       "path": "assets/photos/stara-sil-unidentified-25df23add94fac5e6aa4.jpg",
       "sha256": "25df23add94fac5e6aa462aecf5d0a865341cbf8d4ac07b6738a5778cdcad828",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Друзі Івана Керницького",
+      "description": "Друзі Івана Керницького.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13878,8 +14565,10 @@
       "path": "assets/photos/stara-sil-unidentified-f6aca89acaaad51e4e68.jpg",
       "sha256": "f6aca89acaaad51e4e681a413e17d8d9f3d401b569bb3f043a4a57167d249d09",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Ілля Чабан і його дружина Марія Іванівна Чабан; Іван Чабан з родиною.\nСтара Сіль, 1947",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13908,8 +14597,10 @@
       "path": "assets/photos/stara-sil-unidentified-e6711e7e3226ddd31987.jpg",
       "sha256": "e6711e7e3226ddd31987437e550cefc5ee334f16cd414ef89dac01bb2aac7dd6",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Керницький з друзями",
+      "description": "Іван Керницький (другий ліворуч) з друзями.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13968,8 +14659,10 @@
       "path": "assets/photos/stara-sil-unidentified-57ea3799acbd91326210.jpg",
       "sha256": "57ea3799acbd913262107e92039795fe3cfb5b5577b62d27f95462410ae515c7",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Михайло Антонович Чабан",
+      "description": "Михайло Антонович Чабан (ліворуч).",
+      "photoPlace": "Далекий Схід",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14058,8 +14751,9 @@
       "path": "assets/photos/stara-sil-unidentified-e942c7e308b623153f38.jpg",
       "sha256": "e942c7e308b623153f386daabe6fcf0ad521a775ef7120cdc35faf90240bb450",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Василь Антонович Чабан",
+      "description": "Василь Антонович Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14073,8 +14767,10 @@
       "path": "assets/photos/stara-sil-unidentified-64bab2daae4027e3957b.jpg",
       "sha256": "64bab2daae4027e3957b1f90043d1f56b307e9f2554a347207bba90fdf87048a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Марія Чабан з подругою",
+      "description": "Марія Чабан з подругою.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14088,8 +14784,9 @@
       "path": "assets/photos/stara-sil-unidentified-28bda11d452b6a7bf1ab.jpg",
       "sha256": "28bda11d452b6a7bf1abd3d403e09a026fe5455b8d89774c64210cc21bfd3776",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Керницький",
+      "description": "Іван Керницький.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14103,8 +14800,10 @@
       "path": "assets/photos/stara-sil-unidentified-6200fd5c036069a1456b.jpg",
       "sha256": "6200fd5c036069a1456b19fa27019a532be5df0578aa9e19b0ff006af31d0d2d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Наталія Іванівна Чабан з братами.",
+      "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14118,8 +14817,10 @@
       "path": "assets/photos/stara-sil-unidentified-7a459a7865fb923fada0.jpg",
       "sha256": "7a459a7865fb923fada00bf447b0416e66056c154fb55636fe59a6efb144110a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Керницький",
+      "description": "Іван Керницький (праворуч).",
+      "photoPlace": "Стара Ропа",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14133,8 +14834,10 @@
       "path": "assets/photos/stara-sil-unidentified-0e54dc74784aa9ba04d7.jpg",
       "sha256": "0e54dc74784aa9ba04d7626b7f97ff2cfcf8dafd0bea67e1ba9d04afe25b1676",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Іван Чабан і Марія Чабан.",
+      "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14148,8 +14851,10 @@
       "path": "assets/photos/stara-sil-unidentified-34a9356bbb039876c5a9.jpg",
       "sha256": "34a9356bbb039876c5a99493a2a944dba7b23dfcf17d51d9a55a2e3e5319b97c",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Родинна фотографія",
+      "description": "Марія Чабан з мамою Кароліною.",
+      "photoPlace": "Село Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",

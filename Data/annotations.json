@@ -517,6 +517,9 @@
       "id": "person-media-i2",
       "personId": "I2",
       "photoIds": [
+        "zubenko-selected-e8c60471d88948805adc",
+        "zubenko-selected-1a0a17392b5621c8eabe",
+        "zubenko-selected-666baf6b6301ef93bd82",
         "chapliivka-added-27c03807bdb1fbd3c105",
         "chapliivka-added-178c2546cacf2adf9bea",
         "chapliivka-added-54317c27706d53f47d8e",
@@ -557,6 +560,7 @@
       "id": "person-media-i215",
       "personId": "I215",
       "photoIds": [
+        "zubenko-selected-20414efa0b1042943268",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc"
       ],
       "portraitId": "media-i215-liubov-avatar"
@@ -565,6 +569,14 @@
       "id": "person-media-i216",
       "personId": "I216",
       "photoIds": [
+        "chapliivka-added-80ce49b69bf0209c1a25",
+        "chapliivka-added-bd04e877262d39ea7dd0",
+        "zubenko-selected-e8c60471d88948805adc",
+        "zubenko-selected-920f3615699f849f70e4",
+        "zubenko-selected-666baf6b6301ef93bd82",
+        "zubenko-selected-88623cc7bfa12cc6a006",
+        "zubenko-selected-20414efa0b1042943268",
+        "zubenko-selected-b533ca6a4752e61e5415",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "chapliivka-added-a60f6b0a2ca4098085d9",
         "chapliivka-added-1ed84071b80809d557d0",
@@ -749,6 +761,8 @@
       "id": "person-media-i29",
       "personId": "I29",
       "photoIds": [
+        "zubenko-selected-88623cc7bfa12cc6a006",
+        "zubenko-wedding-fbac8515ceeebb16e18d",
         "media-unidentified-stara-sil-167f16b7916b4df2289e",
         "media-unidentified-stara-sil-36ca470835202fedac96",
         "media-unidentified-stara-sil-bc3b466a8958570ce475",
@@ -932,6 +946,12 @@
       "id": "person-media-i3",
       "personId": "I3",
       "photoIds": [
+        "chapliivka-added-80ce49b69bf0209c1a25",
+        "zubenko-selected-e8c60471d88948805adc",
+        "zubenko-selected-666baf6b6301ef93bd82",
+        "zubenko-selected-88623cc7bfa12cc6a006",
+        "zubenko-selected-30c9583299882b5802b7",
+        "zubenko-selected-b533ca6a4752e61e5415",
         "chapliivka-added-7ac1e2d23b764de312b7",
         "chapliivka-added-39171926720385ecbe62",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
@@ -1173,6 +1193,13 @@
       "id": "person-media-photos-i1",
       "personId": "I1",
       "photoIds": [
+        "zubenko-selected-e8c60471d88948805adc",
+        "zubenko-selected-920f3615699f849f70e4",
+        "zubenko-selected-666baf6b6301ef93bd82",
+        "zubenko-selected-88623cc7bfa12cc6a006",
+        "zubenko-selected-30c9583299882b5802b7",
+        "zubenko-selected-20414efa0b1042943268",
+        "zubenko-selected-b533ca6a4752e61e5415",
         "chapliivka-added-6a7e006b91721773ec32",
         "chapliivka-added-944eee982d0b8f46e634",
         "chapliivka-added-1ed84071b80809d557d0",
@@ -1193,6 +1220,7 @@
       "id": "person-media-photos-i4",
       "personId": "I4",
       "photoIds": [
+        "zubenko-wedding-fbac8515ceeebb16e18d",
         "chapliivka-added-178c2546cacf2adf9bea",
         "chapliivka-added-da47b53298c210c7b2ba",
         "chapliivka-added-6a7e006b91721773ec32",
@@ -16887,7 +16915,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька. Толік Лапада.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -16909,7 +16937,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька.\nТолік Лапада і Петр Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -16953,7 +16981,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петр Зубенко і Ірина Іванівна Керницька. Ольга Дейкало і Наталія Іванівна Чабан.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -16996,7 +17024,8 @@
         "height": 977
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17017,7 +17046,8 @@
         "height": 1013
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Любов Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17038,7 +17068,8 @@
         "height": 1501
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Ірина Іванівна Керницька і Сегрій Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17059,7 +17090,9 @@
         "height": 1007
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Наталія Зубенко, Сегрій Зубенко, Наталія Іванівна Чабан, Ірина Іванівна Керницька.",
+      "photoPlace": "Ватутіне",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17080,7 +17113,8 @@
         "height": 972
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Петр Зубенко, Наталія Зубенко, Ірина Іванівна Керницька і Сегрій Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17101,7 +17135,9 @@
         "height": 1013
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "На березі моря",
+      "description": "Наталія Зубенко і Сегрій Зубенко.",
+      "photoPlace": "Крим, берег моря",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17122,7 +17158,9 @@
         "height": 1493
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Петр Зубенко",
+      "description": "Петр Зубенко.",
+      "photoPlace": "Крим",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17143,7 +17181,8 @@
         "height": 1445
       },
       "mimeType": "image/png",
-      "title": "",
+      "title": "Родинна фотографія",
+      "description": "Петр Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -17164,8 +17203,9 @@
         "height": 1031
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Наталія Зубенко",
+      "description": "Наталія Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -17183,8 +17223,9 @@
         "height": 1535
       },
       "mimeType": "image/png",
-      "title": "",
-      "unidentifiedPhotoBranch": "zubenko",
+      "title": "Родинна фотографія",
+      "description": "Ірина Іванівна Керницька і Наталія Зубенко.",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",

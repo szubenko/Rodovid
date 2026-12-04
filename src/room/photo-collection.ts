@@ -41,7 +41,7 @@ export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): C
   if (branch === 'zubenko-selected') {
     const all = collectFamilyPhotos(family)
     const byId = new Map(all.map(photo => [photo.media.id, photo]))
-    return family.media.filter(media => media.photoCategories?.includes('zubenko-selected') && media.mimeType.startsWith('image/')).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
+    return family.media.filter(media => media.photoCategories?.includes('zubenko-selected') && !media.unidentifiedPhotoBranch && media.mimeType.startsWith('image/')).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
   }
   const mediaById = new Map(family.media.map(item => [item.id, item]))
   const photos = new Map<string, CollectedPhoto>()

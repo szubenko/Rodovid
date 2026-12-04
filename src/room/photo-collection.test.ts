@@ -129,9 +129,19 @@ it('honors an explicit gallery branch for a photo linked across families', () =>
 
 it('shows only explicitly selected photos in the Зубенко category', () => {
   const family = familyDataSchema.parse(familyData)
+  family.media.forEach(media => { delete media.photoCategories })
   expect(collectFamilyPhotos(family, 'zubenko-selected')).toEqual([])
   const photo = family.media.find(item => item.id === 'media-unidentified-stara-ropa-teshcha-71420e1227dc')!
   photo.photoCategories = ['zubenko-selected']
   expect(collectFamilyPhotos(family, 'zubenko-selected').map(item => item.media.id)).toEqual([photo.id])
   expect(collectFamilyPhotos(family, 'kernytski').some(item => item.media.id === photo.id)).toBe(true)
+})
+
+
+it('separates unidentified photos within the selected Зубенко category', () => {
+  const family = familyDataSchema.parse(familyData)
+  const media = family.media.find(item => item.id.startsWith('zubenko-selected-'))!
+  expect(media).toBeDefined()
+  expect(collectFamilyPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(false)
+  expect(collectUnidentifiedPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(true)
 })

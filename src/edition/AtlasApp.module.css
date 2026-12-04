@@ -17,7 +17,8 @@
 .navigation button:disabled { opacity: 0.45; cursor: default; }
 .audioStatus { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; width: min(18rem, calc(100vw - 24px)); padding: 0.75rem; border: 1px solid #d9e1d5; border-radius: 8px; background: #fff; color: var(--color-text); font-size: 0.8rem; box-shadow: 0 4px 16px #243b3414; }
 .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100dvh; }
-.sidebar { min-width: 0; background: linear-gradient(110deg, #faf9f2, #f3f5ee); border-right: 1px solid #e1e7de; padding: 1rem 0.75rem; }
+.sidebar { position: relative; min-width: 0; background: linear-gradient(110deg, #faf9f2, #f3f5ee); border-right: 1px solid #e1e7de; padding: 1rem 0.75rem; }
+.sidebarToggle { display: none; }
 .sidebarMenu > summary { display: none; }
 .eyebrow { color: #46674f; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.17em; }
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; margin: 0 0 1rem; padding: 0.5rem 0; border-bottom: 1px solid #dce4d5; }
@@ -102,7 +103,14 @@
   .viewTabs { gap: 1rem; }
 }
 @media (min-width: 761px) {
+  .layoutCollapsed { grid-template-columns: 0 minmax(0, 1fr); }
   .sidebar { height: 100dvh; }
+  .sidebarCollapsed { padding: 0; border: 0; }
+  .sidebarCollapsed .sidebarMenu { display: none; }
+  .sidebarToggle { position: absolute; z-index: 5; top: 0; left: 100%; display: grid; place-items: center; width: 28px; height: 44px; padding: 0; border: 1px solid #d0dac9; border-radius: 0 6px 6px 0; background: #f5f8f1; color: #29664f; font: 28px/1 var(--font-body); cursor: pointer; }
+  .sidebarToggle:hover { background: #e4ecdc; }
+  .sidebarToggle:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .main { padding-left: 2rem; }
   .sidebarBrand { padding-block: 0 1rem; }
   .sidebarContent { display: flex; flex-direction: column; height: calc(100dvh - 2rem); min-height: 0; }
   .sidebarBrand, .contact, .stats, .sidebarFooter { flex-shrink: 0; }

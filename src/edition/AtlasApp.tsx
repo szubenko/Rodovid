@@ -128,10 +128,11 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
 
 function Workspace() {
   const { state } = useView()
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   return <div className={styles.app}>
     <a className={styles.skipLink} href="#atlas-content">До вмісту</a>
-    <div className={styles.layout}>
-      <Sidebar />
+    <div className={`${styles.layout} ${sidebarCollapsed ? styles.layoutCollapsed : ''}`}>
+      <Sidebar collapsed={sidebarCollapsed} onToggle={() => setSidebarCollapsed(value => !value)} />
       <main className={styles.main} id="atlas-content" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<Navigate to={`/tree/${state.homePersonId}`} replace />} />
@@ -153,7 +154,7 @@ function Workspace() {
   </div>
 }
 
-function Sidebar() {
+function Sidebar({ collapsed, onToggle }: { collapsed: boolean; onToggle: () => void }) {
   const family = useFamily()
   const photoCount = countFamilyPhotos(family)
   const placeCount = groupPlaceEntries(family.places.map(place => ({ place, events: [] }))).length
@@ -168,8 +169,11 @@ function Sidebar() {
     return () => desktop.removeEventListener('change', update)
   }, [pathname])
   // Native details supplies keyboard access; navigation closes only the mobile menu.
-  return <aside className={styles.sidebar}>
-    <details ref={menu} className={styles.sidebarMenu}>
+  return <aside className={`${styles.sidebar} ${collapsed ? styles.sidebarCollapsed : ''}`}>
+    <button className={styles.sidebarToggle} type="button" onClick={onToggle} aria-expanded={!collapsed} aria-controls="atlas-sidebar-menu" aria-label={collapsed ? 'Розгорнути бічну панель' : 'Згорнути бічну панель'} title={collapsed ? 'Розгорнути бічну панель' : 'Згорнути бічну панель'}>
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d={collapsed ? "M6 3.5 10.5 8 6 12.5" : "M10 3.5 5.5 8 10 12.5"} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+    </button>
+    <details id="atlas-sidebar-menu" ref={menu} className={styles.sidebarMenu}>
       <summary>Знайти людину · покажчик родоводу</summary>
       <div className={styles.sidebarContent}>
         <div className={styles.sidebarBrand}>

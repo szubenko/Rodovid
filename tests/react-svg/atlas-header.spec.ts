@@ -169,3 +169,26 @@ test('брендинг і всі дії бічної панелі доступн
   await expect(page.getByLabel('Масштаб карти')).toHaveText('100%')
   await page.screenshot({ path: testInfo.outputPath('compact-atlas.png') })
 })
+test('бічна панель згортається і відновлюється', async ({ page, isMobile }) => {
+  await page.goto('/person/I1')
+  if (isMobile) {
+    await expect(page.getByRole('button', { name: 'Згорнути бічну панель' })).toBeHidden()
+    await page.getByText('Знайти людину · покажчик родоводу', { exact: true }).click()
+    await expect(page.getByRole('searchbox', { name: 'Пошук людей' })).toBeVisible()
+    return
+  }
+  const search = page.getByRole('searchbox', { name: 'Пошук людей' })
+  await search.fill('Зубенко')
+  const main = page.locator('#atlas-content')
+  const width = (await main.boundingBox())!.width
+  await page.getByRole('button', { name: 'Згорнути бічну панель' }).click()
+  await expect(search).toBeHidden()
+  expect((await main.boundingBox())!.width).toBeGreaterThan(width)
+  await page.getByRole('link', { name: 'Родинне коло', exact: true }).click()
+  const expand = page.getByRole('button', { name: 'Розгорнути бічну панель' })
+  await expect(expand).toHaveAttribute('aria-expanded', 'false')
+  await expand.focus()
+  await page.keyboard.press('Enter')
+  await expect(search).toHaveValue('Зубенко')
+  await expect(search).toBeVisible()
+})

@@ -49,6 +49,14 @@ export function memoryBranchPeople(family: FamilyData, branch: MemoryBranch) {
   return result
 }
 
+/** An explicit branch wins; otherwise locate the person's memories, defaulting to Stara Sil. */
+export function resolveMemoryBranch(family: FamilyData, branch: string | null, personId: string | null): MemoryBranch {
+  if (branch === 'kernytski' || branch === 'zubenko') return branch
+  if (!personId || !family.memories.some(memory => memory.personIds.includes(personId))) return 'kernytski'
+  if (memoryBranchPeople(family, 'kernytski').has(personId)) return 'kernytski'
+  return memoryBranchPeople(family, 'zubenko').has(personId) ? 'zubenko' : 'kernytski'
+}
+
 export function sortedMemoryPeople(family: FamilyData, branch: MemoryBranch) {
   const branchIds = memoryBranchPeople(family, branch)
   const generation = new Map<string, number>([[roots[branch], 0]])

@@ -114,7 +114,7 @@ export type TooltipTimelineEntry = {
 export function tooltipTimelineYear(entry: TooltipTimelineEntry): string {
   const dates = entry.claims.filter(claim => claim.field === 'date')
     .sort((a, b) => Number(b.isPrimary) - Number(a.isPrimary))
-  const date = dates.find(claim => claim.value.kind !== 'unknown' && claim.value.kind !== 'phrase'
+  const date = dates.find(claim => claim.value.kind !== 'unknown' && claim.value.kind !== 'phrase' && claim.value.kind !== 'month-day'
     && ['gregorian', 'unspecified'].includes(claim.value.calendar))
   if (date?.value.kind === 'range') return String(date.value.from.year)
   if (date?.value.kind === 'period' && date.value.from && date.value.to) return String(date.value.from.year)

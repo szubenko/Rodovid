@@ -21,7 +21,7 @@ function pointBounds(point: DatePoint): [FullDate, FullDate] | undefined {
 }
 
 function dateBounds(date: HistoricalDate): [FullDate, FullDate] | undefined {
-  if (date.kind === 'unknown' || date.kind === 'phrase'
+  if (date.kind === 'unknown' || date.kind === 'phrase' || date.kind === 'month-day'
     || !['gregorian', 'unspecified'].includes(date.calendar)) return undefined
   if (date.kind === 'point') return date.qualifier === 'exact' ? pointBounds(date.value) : undefined
   if (!date.from || !date.to) return undefined

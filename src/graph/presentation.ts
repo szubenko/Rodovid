@@ -5,6 +5,7 @@ import { radialPoint, type LayoutNode, type Point } from './layout'
 
 export function dateYears(date: HistoricalDate): string {
   if (date.kind === 'unknown') return date.raw ?? ''
+  if (date.kind === 'month-day') return ''
   if (!['unspecified', 'gregorian'].includes(date.calendar)) return date.raw
   if (date.kind === 'range') return date.from.year === date.to.year ? String(date.from.year) : `${date.from.year}–${date.to.year}`
   if (date.kind === 'period') {

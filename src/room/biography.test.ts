@@ -18,6 +18,11 @@ describe('historical dates in biographies', () => {
     expect(dateSortKey({ ...base, calendar: 'julian' })).toBe(Infinity)
     expect(formatDate({ kind: 'unknown' })).toBe('Дата невідома')
   })
+  it('shows a day and month without inventing a year or sorting it as a complete date', () => {
+    const date = { kind: 'month-day', raw: '24 DEC', calendar: 'unspecified', month: 12, day: 24 } as const
+    expect(formatDate(date)).toBe('24 грудня (рік невідомий)')
+    expect(dateSortKey(date)).toBe(Infinity)
+  })
   it('sorts only prepared primary dates, preserves repeated events and does not mutate data', () => {
     const family = familyDataSchema.parse(fixture)
     const event = family.events[0]!

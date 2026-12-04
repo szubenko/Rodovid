@@ -1,9 +1,19 @@
 import { describe, expect, it } from 'vitest'
 import fixture from '../../tests/fixtures/data-contract/full.json' with { type: 'json' }
 import { familyDataSchema, type Relationship } from '../data/schema'
-import { memoryBranchPeople, memoryPagePersonId, sortedMemoryPeople } from './memory-branches'
+import { memoryBranchPeople, memoryPagePersonId, resolveMemoryBranch, sortedMemoryPeople } from './memory-branches'
+import realFamily from '../../generated/family.json'
 
 describe('родинні гілки спогадів', () => {
+  it('обирає гілку за людиною, якщо її не вказано в адресі', () => {
+    const family = familyDataSchema.parse(realFamily)
+    expect(resolveMemoryBranch(family, null, 'I71')).toBe('zubenko')
+    expect(resolveMemoryBranch(family, null, 'I29')).toBe('kernytski')
+    expect(resolveMemoryBranch(family, 'kernytski', 'I71')).toBe('kernytski')
+    expect(resolveMemoryBranch(family, 'zubenko', 'I29')).toBe('zubenko')
+    expect(resolveMemoryBranch(family, null, null)).toBe('kernytski')
+    expect(resolveMemoryBranch(family, null, 'I999999')).toBe('kernytski')
+  })
   it('включає предків, їхніх нащадків та подружжя без переходу до другої гілки', () => {
     const family = familyDataSchema.parse(fixture)
     for (const id of ['I3', 'I4', 'I5', 'I6', 'I7', 'I8']) family.people.push({ ...family.people[0]!, id })

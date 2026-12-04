@@ -3,6 +3,17 @@ import fixture from '../fixtures/data-contract/full.json' with { type: 'json' }
 import { familyDataSchema } from '../../src/data/schema'
 import { personFullName } from '../../src/data/person-name'
 
+test('відкриває спогад людини у правильній гілці та запам’ятовує позицію', async ({ page }) => {
+  await page.goto('/memories?person=I71')
+  await expect(page.getByLabel('Родина')).toHaveValue('zubenko')
+  await expect(page.getByRole('article', { name: 'Біографія: Іван Петров Дейкало' })).toBeVisible()
+  await page.getByLabel('Родина').selectOption('kernytski')
+  await page.getByLabel('Родина').selectOption('zubenko')
+  await expect(page.getByRole('article', { name: 'Біографія: Іван Петров Дейкало' })).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('article', { name: 'Біографія: Іван Петров Дейкало' })).toBeVisible()
+})
+
 test('зберігає позицію окремо для кожної родини', async ({ page }) => {
   const family = familyDataSchema.parse(fixture)
   family.datasetKind = 'family'

@@ -13,8 +13,17 @@ export function portraitFilter(family: FamilyData): (media: Media) => boolean {
     const portrait = person.portraitId ? mediaById.get(person.portraitId) : undefined
     return portrait ? [portrait] : []
   })
-  const paths = new Set(portraits.map(portrait => portrait.path))
-  const hashes = new Set(portraits.flatMap(portrait => portrait.sha256 ? [portrait.sha256] : []))
+  // A portrait also explicitly linked as a photo is a gallery photo, even if
+  // a different media ID refers to the same file. Portrait-only assets are avatars.
+  const photos = family.people.flatMap(person => person.photoIds.flatMap(id => {
+    const photo = mediaById.get(id)
+    return photo ? [photo] : []
+  }))
+  const photoPaths = new Set(photos.map(photo => photo.path))
+  const photoHashes = new Set(photos.flatMap(photo => photo.sha256 ? [photo.sha256] : []))
+  const avatars = portraits.filter(portrait => !photoPaths.has(portrait.path) && (!portrait.sha256 || !photoHashes.has(portrait.sha256)))
+  const paths = new Set(avatars.map(avatar => avatar.path))
+  const hashes = new Set(avatars.flatMap(avatar => avatar.sha256 ? [avatar.sha256] : []))
   return media => !paths.has(media.path) && (!media.sha256 || !hashes.has(media.sha256))
 }
 

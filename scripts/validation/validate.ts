@@ -351,6 +351,12 @@ function checkDates(data: FamilyData, issues: Diagnostic[]) {
     if (claim.field !== 'date' || claim.value.kind === 'unknown' || claim.value.kind === 'phrase') continue
     const date = claim.value
     if (!['unspecified', '@#DGREGORIAN@', '@#DJULIAN@', 'gregorian', 'julian'].includes(date.calendar)) continue
+    if (date.kind === 'month-day') {
+      if (date.day > [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][date.month - 1]!) {
+        issues.push({ severity: 'error', code: 'INVALID_CALENDAR_DATE', message: `Неможливий день у календарі ${date.calendar}: ${date.raw}.`, recordIds: records([claim]), entityIds: [claim.id] })
+      }
+      continue
+    }
     const days = (point: DatePoint) => {
       const gregorian = ['@#DGREGORIAN@', 'gregorian'].includes(date.calendar)
       const leap = point.year % 4 === 0 && (!gregorian || point.year % 100 !== 0 || point.year % 400 === 0)

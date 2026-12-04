@@ -7,7 +7,7 @@ import { useFamily } from '../navigation/context'
 import { lastBranchMemoryPath, rememberMemoryPath } from '../navigation/memory-location'
 import { Memories } from './Memories'
 import { FamilyStory } from './FamilyStory'
-import { memoryPagePersonId, sortedMemoryPeople, type MemoryBranch } from './memory-branches'
+import { memoryPagePersonId, resolveMemoryBranch, sortedMemoryPeople, type MemoryBranch } from './memory-branches'
 import { AtlasNavigation, NavigationIcon } from '../edition/AtlasNavigation'
 import styles from './MemoryCollectionPage.module.css'
 
@@ -27,7 +27,7 @@ export function MemoryCollectionPage() {
   const family = useFamily()
   const location = useLocation()
   const [params, setParams] = useSearchParams()
-  const branch: MemoryBranch = params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
+  const branch = useMemo(() => resolveMemoryBranch(family, params.get('branch'), params.get('person')), [family, params])
   const heading = useRef<HTMLHeadingElement>(null)
   const people = useMemo(() => sortedMemoryPeople(family, branch), [family, branch])
   const entries = useMemo(() => [
@@ -43,8 +43,11 @@ export function MemoryCollectionPage() {
     .filter(memory => memory.personIds.includes(person.id))
     .flatMap(memory => memory.personIds)])].filter(id => family.people.some(entry => entry.id === id)) : []
   useEffect(() => {
-    rememberMemoryPath(location.pathname + location.search)
-  }, [location.pathname, location.search])
+    const savedParams = new URLSearchParams(location.search)
+    if (branch === 'zubenko' && savedParams.get('branch') !== branch) savedParams.set('branch', branch)
+    const query = savedParams.toString()
+    rememberMemoryPath(location.pathname + (query ? `?${query}` : ''))
+  }, [branch, location.pathname, location.search])
   useEffect(() => {
     document.title = `Спогади — ${family.config.title}`
     heading.current?.focus()

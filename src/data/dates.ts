@@ -27,6 +27,10 @@ export const historicalDateSchema = z.discriminatedUnion('kind', [
     explanation: text.optional(),
   }),
   z.strictObject({
+    kind: z.literal('month-day'), ...knownDate, month,
+    day: z.number().int().min(1).max(31),
+  }),
+  z.strictObject({
     kind: z.literal('point'), ...knownDate,
     qualifier: z.enum(['exact', 'about', 'estimated', 'calculated', 'before', 'after']),
     value: datePointSchema,

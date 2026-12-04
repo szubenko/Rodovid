@@ -68,7 +68,7 @@ export function groupPlaceEntries(entries: PlaceEvents[]): PlaceEvents[] {
 }
 
 export function formatPlaceYear(date?: HistoricalDate): string {
-  if (!date || date.kind === 'unknown' || date.kind === 'phrase') return 'рік невідомий'
+  if (!date || date.kind === 'unknown' || date.kind === 'phrase' || date.kind === 'month-day') return 'рік невідомий'
   const year = (point: { year: number }) => ({ precision: 'year' as const, year: point.year })
   if (date.kind === 'point') return formatDate({ ...date, value: year(date.value) })
   if (date.kind === 'range') return formatDate({ ...date, from: year(date.from), to: year(date.to) })

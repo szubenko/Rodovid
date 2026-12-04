@@ -12,12 +12,13 @@ export function formatDate(date: HistoricalDate): string {
   if (date.kind === 'unknown') return date.raw ? `Дата невідома · ${date.raw}` : 'Дата невідома'
   if (!['gregorian', 'unspecified'].includes(date.calendar)) return `${date.raw} (календар: ${date.calendar}; без перерахунку)`
   if (date.kind === 'phrase') return `${date.raw} (дату не уточнено)`
+  if (date.kind === 'month-day') return `${date.day} ${months[date.month - 1]} (рік невідомий)`
   if (date.kind === 'point') return ({ exact: '', about: 'близько ', estimated: 'орієнтовно ', calculated: 'обчислено: ', before: 'до ', after: 'після ' })[date.qualifier] + point(date.value)
   if (date.kind === 'range') return `між ${point(date.from)} і ${point(date.to)}`
   return `${date.from ? `від ${point(date.from)}` : ''}${date.to ? ` до ${point(date.to)}` : ''}`.trim()
 }
 export function dateSortKey(date?: HistoricalDate): number {
-  if (!date || date.kind === 'unknown' || date.kind === 'phrase' || !['gregorian', 'unspecified'].includes(date.calendar)) return Infinity
+  if (!date || date.kind === 'unknown' || date.kind === 'phrase' || date.kind === 'month-day' || !['gregorian', 'unspecified'].includes(date.calendar)) return Infinity
   const value = date.kind === 'point' ? date.value : date.from ?? date.to
   if (!value) return Infinity
   // Missing components are zero ONLY in the ordering key, never invented dates.

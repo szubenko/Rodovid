@@ -1172,7 +1172,15 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
   }
   // Row insertion reserves space across the pedigree. Once horizontal positions
   // are final, reclaim the free rows beneath each expanded family, parents first.
-  if (options?.separateAncestorColumns) for (const group of childGroups) {
+  const movableGroups = [...childGroups]
+  // The center and its siblings can also be displaced by distant expansions.
+  // Their original family is present before any child arrow is opened.
+  const centerFamily = familyByChild.get(focus.personId)
+  if (options?.separateAncestorColumns && centerFamily?.parents.length) {
+    movableGroups.push({ personId: centerFamily.parents[0]!.personId,
+      addedPersonIds: centerFamily.children.map(child => child.personId) })
+  }
+  if (options?.separateAncestorColumns) for (const group of movableGroups) {
     const parent = byPersonId.get(group.personId)!
     const children = group.addedPersonIds.map(id => byPersonId.get(id)!)
     if (!children.length || !rows.has(parent.generation + 1)) continue

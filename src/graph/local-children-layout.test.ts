@@ -101,7 +101,7 @@ it.each([false, true])('keeps the expanded Patsykevych and Haval families togeth
   }
   expect(cards.get('I326')!.x).toBeLessThan(cards.get('I320')!.x)
   expect(cards.get('I326')!.x).toBeLessThan(cards.get('I321')!.x)
-  for (const id of ['I208', 'I209', 'I252', 'I253', 'I261', 'I263', 'I264', 'I250', 'I251', 'I254', 'I256']) {
+  for (const id of ['I1', 'I216', 'I218', 'I219', 'I208', 'I209', 'I252', 'I253', 'I261', 'I263', 'I264', 'I250', 'I251', 'I254', 'I256']) {
     const child = cards.get(id)!
     const parents = graph.neighbors.get(id)!.filter(link => link.direction === 'parents')
     for (const link of parents) {

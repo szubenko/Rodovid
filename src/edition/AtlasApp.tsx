@@ -75,7 +75,7 @@ function Missing() {
   </section>
 }
 
-function PersonView({ screen, headerCollapsed, onToggleHeader }: { screen: MapScreen | 'person'; headerCollapsed: boolean; onToggleHeader: () => void }) {
+function PersonView({ screen }: { screen: MapScreen | 'person' }) {
   const family = useFamily()
   const isMap = screen !== 'person'
   const { personId } = useParams()
@@ -95,7 +95,6 @@ function PersonView({ screen, headerCollapsed, onToggleHeader }: { screen: MapSc
   const relationCount = new Set(family.relationships.flatMap(relation => relation.fromPersonId === personId ? [relation.toPersonId]
     : relation.toPersonId === personId ? [relation.fromPersonId] : [])).size
   return <>
-    <div id="person-view-header" hidden={headerCollapsed}>
     <header className={styles.personHeader}>
       <div className={styles.personHeading}>
         <h1 ref={heading} tabIndex={-1}><Icon kind="tree" />{personFullName(family, personId)}</h1>
@@ -114,10 +113,6 @@ function PersonView({ screen, headerCollapsed, onToggleHeader }: { screen: MapSc
       <Link to={`/vertical-minimal/${personId}`} aria-current={screen === 'vertical-minimal' ? 'page' : undefined}><Icon kind="vertical" />Вертикальна мін</Link>
       <span>{relationCount} рідних · {eventCount} подій</span>
     </div>
-    </div>
-    <button className={styles.headerToggle} type="button" onClick={onToggleHeader} aria-expanded={!headerCollapsed} aria-controls="person-view-header" aria-label={headerCollapsed ? 'Розгорнути верхню панель' : 'Згорнути верхню панель'} title={headerCollapsed ? 'Розгорнути верхню панель' : 'Згорнути верхню панель'}>
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d={headerCollapsed ? 'M3.5 6 8 10.5 12.5 6' : 'M3.5 10 8 5.5 12.5 10'} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
-    </button>
     <div className={isMap ? styles.mapSurface : styles.roomSurface}>
       {isMap ? <>
         <div className={styles.mapIntro}><p className={styles.eyebrow}>Кожна людина — центр свого світу</p>
@@ -134,7 +129,6 @@ function PersonView({ screen, headerCollapsed, onToggleHeader }: { screen: MapSc
 function Workspace() {
   const { state } = useView()
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
-  const [headerCollapsed, setHeaderCollapsed] = useState(false)
   return <div className={styles.app}>
     <a className={styles.skipLink} href="#atlas-content">До вмісту</a>
     <div className={`${styles.layout} ${sidebarCollapsed ? styles.layoutCollapsed : ''}`}>
@@ -142,14 +136,14 @@ function Workspace() {
       <main className={styles.main} id="atlas-content" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<Navigate to={`/tree/${state.homePersonId}`} replace />} />
-          <Route path="/tree/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="tree" />} />
-          <Route path="/horizontal/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="horizontal" />} />
-          <Route path="/vertical/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="vertical" />} />
-          <Route path="/vertical-design/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="vertical-design" />} />
-          <Route path="/isi-relatives/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="isi-relatives" />} />
-          <Route path="/isi-relatives-2/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="isi-relatives-2" />} />
-          <Route path="/vertical-minimal/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="vertical-minimal" />} />
-          <Route path="/person/:personId" element={<PersonView headerCollapsed={headerCollapsed} onToggleHeader={() => setHeaderCollapsed(value => !value)} screen="person" />} />
+          <Route path="/tree/:personId" element={<PersonView screen="tree" />} />
+          <Route path="/horizontal/:personId" element={<PersonView screen="horizontal" />} />
+          <Route path="/vertical/:personId" element={<PersonView screen="vertical" />} />
+          <Route path="/vertical-design/:personId" element={<PersonView screen="vertical-design" />} />
+          <Route path="/isi-relatives/:personId" element={<PersonView screen="isi-relatives" />} />
+          <Route path="/isi-relatives-2/:personId" element={<PersonView screen="isi-relatives-2" />} />
+          <Route path="/vertical-minimal/:personId" element={<PersonView screen="vertical-minimal" />} />
+          <Route path="/person/:personId" element={<PersonView screen="person" />} />
           <Route path="/photo-album" element={<PhotoAlbumPage showAtlasNavigation />} />
           <Route path="/photos" element={<PhotoCollectionPage showAtlasNavigation />} />
           <Route path="/memories" element={<MemoryCollectionPage />} />

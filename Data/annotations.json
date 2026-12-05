@@ -334,6 +334,41 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i339",
+      "personId": "I339",
+      "portraitId": "media-i339-denys-avatar"
+    },
+    {
+      "id": "person-media-i337",
+      "personId": "I337",
+      "photoIds": [],
+      "portraitId": "media-i337-artem-avatar"
+    },
+    {
+      "id": "person-media-i221",
+      "personId": "I221",
+      "photoIds": [],
+      "portraitId": "media-i221-taras-avatar"
+    },
+    {
+      "id": "person-media-i222",
+      "personId": "I222",
+      "photoIds": [],
+      "portraitId": "media-i222-ivan-avatar"
+    },
+    {
+      "id": "person-media-i338",
+      "personId": "I338",
+      "photoIds": [],
+      "portraitId": "media-i338-serhii-avatar"
+    },
+    {
+      "id": "person-media-i336",
+      "personId": "I336",
+      "photoIds": [],
+      "portraitId": "media-i336-oleksandra-avatar"
+    },
+    {
       "id": "person-media-photos-i319",
       "personId": "I319",
       "photoIds": [
@@ -1305,7 +1340,8 @@
         "media-unidentified-stara-ropa-teshcha-f739180c5c29",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
-      ]
+      ],
+      "portraitId": "media-i214-oksana-avatar"
     },
     {
       "id": "person-media-i108",
@@ -1500,7 +1536,6 @@
     {
       "id": "person-media-photos-i1",
       "personId": "I1",
-      "portraitId": "media-i1-serhii-avatar",
       "photoIds": [
         "zubenko-selected-e8c60471d88948805adc",
         "zubenko-selected-920f3615699f849f70e4",
@@ -1523,7 +1558,8 @@
         "chapliivka-added-dc79f4d54f18aa7da485",
         "chapliivka-added-27c832ef95247f712a36",
         "chapliivka-added-4cfabecc4507c5b02de4"
-      ]
+      ],
+      "portraitId": "media-i1-serhii-avatar"
     },
     {
       "id": "person-media-photos-i4",
@@ -3926,6 +3962,11 @@
     {
       "id": "review-place-959619e763e64bd06ac4ed39",
       "placeId": "place-959619e763e64bd06ac4ed39",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-7c897d73a0c52efafb466b46",
+      "placeId": "place-7c897d73a0c52efafb466b46",
       "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
     }
   ],
@@ -6457,6 +6498,139 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i339-denys-avatar",
+      "path": "assets/photos/denys-i339-avatar.png",
+      "sha256": "0231d1a5c807b34e6262fcb828417c34b2e924a282a2b47609abeb9ce9fa5b63",
+      "dimensions": {
+        "width": 513,
+        "height": 607
+      },
+      "mimeType": "image/png",
+      "title": "Денис Павленко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/denys-i339/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i339-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i337-artem-avatar",
+      "path": "assets/photos/artem-i337-avatar.png",
+      "sha256": "4a145166fc3fcf8cb53291ce59f7a1097ec29b55494d31ab8b0b2a85efb8c752",
+      "dimensions": {
+        "width": 337,
+        "height": 398
+      },
+      "mimeType": "image/png",
+      "title": "Артем Колоша — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/artem-i337/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i337-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i214-oksana-avatar",
+      "path": "assets/photos/oksana-i214-avatar.png",
+      "sha256": "ae234a426dacc0aa46aa0d7f108fdfc2986f0aa4ee7d158f6ff1904f29e666eb",
+      "dimensions": {
+        "width": 452,
+        "height": 502
+      },
+      "mimeType": "image/png",
+      "title": "Оксана Іванівна Керницька — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/oksana-i214/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i214-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i221-taras-avatar",
+      "path": "assets/photos/taras-i221-avatar.png",
+      "sha256": "03bacbbea220b6cf67af11e45a19629fee5bba7a1ac32e4f0fc7befadcec6f6a",
+      "dimensions": {
+        "width": 403,
+        "height": 472
+      },
+      "mimeType": "image/png",
+      "title": "Тарас Корой — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/taras-i221/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i221-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i222-ivan-avatar",
+      "path": "assets/photos/ivan-i222-avatar.png",
+      "sha256": "1642d7628a615a0dbdccd69dc34ce0555913fd91ef2fd29a4384bf10b8e82ebb",
+      "dimensions": {
+        "width": 562,
+        "height": 582
+      },
+      "mimeType": "image/png",
+      "title": "Іван Корой — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/ivan-i222/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i222-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i338-serhii-avatar",
+      "path": "assets/photos/serhii-i338-avatar.png",
+      "sha256": "32d41e5c8f1fb2ec5617f26cd3f9370762d00534d87f50746a73d16cbffe2f43",
+      "dimensions": {
+        "width": 252,
+        "height": 250
+      },
+      "mimeType": "image/png",
+      "title": "Сергій Колоша — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/serhii-i338/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i338-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i336-oleksandra-avatar",
+      "path": "assets/photos/oleksandra-i336-avatar.png",
+      "sha256": "abd41b66fedf5bfa53746fe770990af42d971235f1b32060a1a417e3def40c2d",
+      "dimensions": {
+        "width": 380,
+        "height": 353
+      },
+      "mimeType": "image/png",
+      "title": "Олександра Колоша — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/oleksandra-i336/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i336-avatar-2026-12-05"
+        }
+      ]
+    },
     {
       "id": "media-i1-serhii-avatar",
       "path": "assets/photos/serhii-i1-avatar.png",

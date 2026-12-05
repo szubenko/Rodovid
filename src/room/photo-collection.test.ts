@@ -159,3 +159,16 @@ it('separates unidentified photos within the selected Зубенко category', 
   expect(collectFamilyPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(false)
   expect(collectUnidentifiedPhotos(family, 'zubenko-selected').some(item => item.media.id === media.id)).toBe(true)
 })
+
+
+it('keeps explicitly exclusive Зубенко photos out of Чапліївка while retaining person links', () => {
+  const family = familyDataSchema.parse(familyData)
+  const ids = ['chapliivka-added-29a68567896b230eaca4', 'zubenko-selected-920f3615699f849f70e4', 'zubenko-selected-e8c60471d88948805adc']
+  const selected = collectFamilyPhotos(family, 'zubenko-selected')
+  const chapliivka = collectFamilyPhotos(family, 'zubenko')
+  for (const id of ids) {
+    expect(selected.some(photo => photo.media.id === id)).toBe(true)
+    expect(chapliivka.some(photo => photo.media.id === id)).toBe(false)
+  }
+  expect(family.people.find(person => person.id === 'I2')!.photoIds).toContain(ids[0])
+})

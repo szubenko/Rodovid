@@ -897,6 +897,7 @@
       "id": "person-media-i103",
       "personId": "I103",
       "photoIds": [
+        "media-unidentified-stara-sil-618340158aa311c24e96",
         "media-unidentified-stara-ropa-teshcha-6b2d702c04e7",
         "media-unidentified-stara-ropa-teshcha-2008fead35b7",
         "media-unidentified-stara-sil-1cdd86b82ea5bb208a47",
@@ -1499,6 +1500,7 @@
     {
       "id": "person-media-photos-i1",
       "personId": "I1",
+      "portraitId": "media-i1-serhii-avatar",
       "photoIds": [
         "zubenko-selected-e8c60471d88948805adc",
         "zubenko-selected-920f3615699f849f70e4",
@@ -6455,6 +6457,25 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i1-serhii-avatar",
+      "path": "assets/photos/serhii-i1-avatar.png",
+      "sha256": "9df6323fac3fce8ee361292f682e31a2399ff104b83e1b32a6c836ffc3e7f71b",
+      "dimensions": {
+        "width": 278,
+        "height": 190
+      },
+      "mimeType": "image/png",
+      "title": "Сергій — аватар",
+      "description": "Фотографію надано власником 04.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/serhii-i1/аватар-наданий-власником-2026-12-04.png",
+          "entryId": "owner-i1-avatar-2026-12-04"
+        }
+      ]
+    },
     {
       "id": "media-i283-mariia-avatar-20261204",
       "path": "assets/photos/марія-i283-аватар-20261204.png",
@@ -14030,7 +14051,7 @@
       "sha256": "618340158aa311c24e96318b3dc4e333a9b43affd6aaf1f964d21c26fd904d36",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
-      "description": "Казимир Васильович Чабан і Наталія Іванівна Чабан.",
+      "description": "Казимир Васильович Чабан, Наталія Іванівна Чабан і її брат Ярослав Іванович Чабан.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -16025,7 +16046,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17508,7 +17529,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17531,7 +17552,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17554,7 +17575,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17577,7 +17598,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17600,7 +17621,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17623,7 +17644,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17646,7 +17667,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17669,7 +17690,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17692,7 +17713,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17715,7 +17736,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17738,7 +17759,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17783,6 +17804,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17805,6 +17827,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17828,6 +17851,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17850,7 +17874,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17874,6 +17898,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17897,6 +17922,7 @@
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",
@@ -17914,12 +17940,12 @@
         "height": 1445
       },
       "mimeType": "image/png",
-      "title": "Родинна фотографія",
+      "title": "Крим Родинна фотографія",
       "description": "Петр Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
-      "identifiedPhotoBranch": "zubenko",
+      "identifiedPhotoBranch": "zubenko-selected",
       "provenance": [
         {
           "kind": "supplement",

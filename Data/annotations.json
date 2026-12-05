@@ -334,6 +334,11 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i340",
+      "personId": "I340",
+      "portraitId": "media-i340-mykolai-avatar"
+    },
+    {
       "id": "person-media-i330",
       "personId": "I330",
       "photoIds": [],
@@ -4013,6 +4018,11 @@
       "id": "review-place-7c897d73a0c52efafb466b46",
       "placeId": "place-7c897d73a0c52efafb466b46",
       "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
+    },
+    {
+      "id": "review-place-3b09eb9b87819729c94d3539",
+      "placeId": "place-3b09eb9b87819729c94d3539",
+      "explanation": "D06: оригінальну назву збережено з експорту 14.11.2026."
     }
   ],
   "sources": [
@@ -6543,6 +6553,25 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i340-mykolai-avatar",
+      "path": "assets/photos/mykolai-i340-avatar.png",
+      "sha256": "c474722634a3ec2128c7f80d3e4e47b2e934daa136006781bb5c5f02695881cd",
+      "dimensions": {
+        "width": 426,
+        "height": 468
+      },
+      "mimeType": "image/png",
+      "title": "Миколай Троян — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/mykolai-i340/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i340-avatar-2026-12-05"
+        }
+      ]
+    },
     {
       "id": "media-i330-vera-avatar",
       "path": "assets/photos/vera-i330-avatar.png",

@@ -336,41 +336,49 @@
     {
       "id": "person-media-i330",
       "personId": "I330",
+      "photoIds": [],
       "portraitId": "media-i330-vera-avatar"
     },
     {
       "id": "person-media-i325",
       "personId": "I325",
+      "photoIds": [],
       "portraitId": "media-i325-nina-avatar"
     },
     {
       "id": "person-media-i321",
       "personId": "I321",
+      "photoIds": [],
       "portraitId": "media-i321-olia-avatar"
     },
     {
       "id": "person-media-i320",
       "personId": "I320",
+      "photoIds": [],
       "portraitId": "media-i320-valera-avatar"
     },
     {
       "id": "person-media-i326",
       "personId": "I326",
+      "photoIds": [],
       "portraitId": "media-i326-yulia-avatar"
     },
     {
       "id": "person-media-i322",
       "personId": "I322",
+      "photoIds": [],
       "portraitId": "media-i322-kateryna-avatar"
     },
     {
       "id": "person-media-i26",
       "personId": "I26",
+      "photoIds": [],
       "portraitId": "media-i26-olha-avatar"
     },
     {
       "id": "person-media-i339",
       "personId": "I339",
+      "photoIds": [],
       "portraitId": "media-i339-denys-avatar"
     },
     {
@@ -406,7 +414,6 @@
     {
       "id": "person-media-photos-i319",
       "personId": "I319",
-      "portraitId": "media-i319-toma-avatar",
       "photoIds": [
         "chapliivka-added-3f08b41a8129bad3e5f5",
         "chapliivka-added-39171926720385ecbe62",
@@ -418,7 +425,8 @@
         "chapliivka-added-5f489dbd43ae60c326f7",
         "chapliivka-added-d9b49340a8908e5ccd88",
         "chapliivka-added-2bacba3f7550f0f4c60f"
-      ]
+      ],
+      "portraitId": "media-i319-toma-avatar"
     },
     {
       "id": "person-media-photos-i203",
@@ -784,7 +792,6 @@
     {
       "id": "person-media-i2",
       "personId": "I2",
-      "portraitId": "media-i2-petr-avatar",
       "photoIds": [
         "zubenko-selected-e8c60471d88948805adc",
         "zubenko-selected-1a0a17392b5621c8eabe",
@@ -823,7 +830,8 @@
         "zubenko-wedding-d07cea92bbec1fff4af0",
         "zubenko-wedding-fbac8515ceeebb16e18d",
         "zubenko-wedding-b36edab49675f9b113f2"
-      ]
+      ],
+      "portraitId": "media-i2-petr-avatar"
     },
     {
       "id": "person-media-i215",

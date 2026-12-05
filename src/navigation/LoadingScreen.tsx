@@ -16,7 +16,7 @@ function Foliage() {
 }
 
 function RootsOrnament() {
-  return <svg viewBox="0 0 400 100" aria-hidden="true">
+  return <svg viewBox="0 -20 400 120" aria-hidden="true">
     <path d="M0 65H112M288 65H400" />
     <g transform="translate(200 82)">
       <path d="M-20 12Q0 5 0-22V-68M20 12Q0 5 0-22M0-24Q-27-30-38-52M0-35Q24-45 35-66M0-48Q-15-56-19-74M0-10Q27-16 46-38" fill="none" />

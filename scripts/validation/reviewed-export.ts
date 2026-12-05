@@ -41,6 +41,7 @@ export const december4SecondOriginalMergeSha256 = '9d3a260986f1ba2679971500db9b1
 export const december5MergeSha256 = '9f6e12cd673fc09023c0a9487b8de56b1e8a4e8b2ace61c55972fcba35988e22'
 export const december5SecondMergeSha256 = 'a45b45a76408153e749037836e9761f57753a1b5864769663a1576b6c5afc8b6'
 export const december5ThirdMergeSha256 = 'f3774b99e7a5dacc51e290343b478e2f3de84cb55dc1fa2ff02f62910daae325'
+export const december5FourthMergeSha256 = 'aa3cc2d2ec9dfa082c64d804a1f4af9a604044ef48e2df6e68b54c7f5ce2af60'
 export const chronologyReviewId = 'relationship-259066879720fd7dd7184cf9'
 export const reviewedGraphIssues = [
   { code: 'CONFLICTING_ROLES', review: 'D07', recordIds: ['@F10@', '@F6@'],

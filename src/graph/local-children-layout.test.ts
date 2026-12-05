@@ -93,6 +93,9 @@ it.each([false, true])('keeps the expanded Patsykevych and Haval families togeth
   // Each occupied row uses one step, plus at most one extra routing channel.
   expect(Math.max(...pitches)).toBeLessThanOrEqual(Math.min(...pitches) + options.joinOffset + .01)
   const cards = new Map(nodes.map(node => [node.personId, node]))
+  const henia = cards.get('I327')!, maria = cards.get('I58')!, tadeusz = cards.get('I328')!
+  expect(henia.x).toBeCloseTo((maria.x + tadeusz.x) / 2)
+  expect(henia.generation).toBeGreaterThan(Math.max(maria.generation, tadeusz.generation))
   expect(cards.get('I26')!.generation).toBe(cards.get('I1')!.generation)
   expect(projection.edges.some(edge => graph.relationships.get(edge.relationshipId)?.kind === 'spouse'
     && new Set([edge.fromAppearanceId, edge.toAppearanceId]).has(cards.get('I26')!.appearanceId))).toBe(true)

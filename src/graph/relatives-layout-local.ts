@@ -1243,6 +1243,45 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
       anchors.set(local, preferredAnchor(local))
     }
   }
+  // A sibling discovered through a married-in partner can have parents in a
+  // distant visible branch. Place the unattached sibling in that birth family.
+  if (options?.separateAncestorColumns) for (const group of projection.siblingGroups ?? []) {
+    if (!byPersonId.get(group.personId)?.spouseOf) continue
+    for (const id of group.addedPersonIds) {
+      const child = byPersonId.get(id)!
+      const links = graph.neighbors.get(id) ?? []
+      if (directLine?.has(id) || links.some(link => link.direction !== 'parents' && byPersonId.has(link.personId))) continue
+      const family = familyByChild.get(id)
+      if (!family || family.parents.length !== 2) continue
+      const parents = family.parents.map(parent => byPersonId.get(parent.personId)!)
+      const parentRow = Math.max(...parents.map(parent => parent.generation))
+      const middle = (parents[0]!.x + parents[1]!.x) / 2
+      const lastRow = child.generation
+      let bestDistance = Infinity
+      for (const row of generations.filter(row => row > parentRow && row <= lastRow)) {
+        const occupied = nodes.filter(node => node !== child && node.generation === row).sort((a, b) => a.x - b.x)
+        let left = padding + child.width / 2
+        const considerGap = (right: number) => {
+          if (left > right) return
+          const x = Math.max(left, Math.min(middle, right))
+          const distance = Math.abs(x - middle)
+          if (distance < bestDistance) {
+            bestDistance = distance
+            child.x = x
+            child.generation = row
+          }
+        }
+        for (const other of occupied) {
+          const clearance = (other.width + child.width) / 2 + familyGap
+          considerGap(other.x - clearance)
+          left = Math.max(left, other.x + clearance)
+        }
+        considerGap(Infinity)
+        if (bestDistance === 0) break
+      }
+      if (bestDistance < Infinity) anchors.set(family, middle)
+    }
+  }
   // Branches can vacate an entire row. Keep the routing tracks of each occupied
   // row, but assign pixel coordinates only after the final card positions are known.
   const occupiedRows = new Set(nodes.map(node => node.generation))

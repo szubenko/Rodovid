@@ -76,7 +76,7 @@ it.each([false, true])('keeps the expanded Patsykevych and Haval families togeth
   const graph = buildFamilyGraph(familyDataSchema.parse(data))
   const all = [...graph.personIds]
   const projection = projectVerticalFamily(graph, 'I1', {
-    generations: 12, includeChildOtherParent: true, expandedSiblingPersonIds: all,
+    generations: 12, includeChildOtherParent: true, includeCenterSpouses: true, expandedSiblingPersonIds: all,
     expandedHalfSiblingParentIds: all, expandedChildPersonIds: all,
   })
   const measure = (s: string) => s.length * 12
@@ -93,6 +93,9 @@ it.each([false, true])('keeps the expanded Patsykevych and Haval families togeth
   // Each occupied row uses one step, plus at most one extra routing channel.
   expect(Math.max(...pitches)).toBeLessThanOrEqual(Math.min(...pitches) + options.joinOffset + .01)
   const cards = new Map(nodes.map(node => [node.personId, node]))
+  expect(cards.get('I26')!.generation).toBe(cards.get('I1')!.generation)
+  expect(projection.edges.some(edge => graph.relationships.get(edge.relationshipId)?.kind === 'spouse'
+    && new Set([edge.fromAppearanceId, edge.toAppearanceId]).has(cards.get('I26')!.appearanceId))).toBe(true)
   const mykolai = cards.get('I27')!, firstWife = cards.get('I319')!, secondWife = cards.get('I325')!
   expect(mykolai.x - firstWife.x - (mykolai.width + firstWife.width) / 2).toBeCloseTo(options.spouseGap)
   expect(firstWife.x - secondWife.x - (firstWife.width + secondWife.width) / 2).toBeCloseTo(options.spouseGap)

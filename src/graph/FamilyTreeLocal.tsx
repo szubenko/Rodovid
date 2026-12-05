@@ -152,6 +152,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   const projection = useMemo(() => includeRelatives && fullFamily ? projectAllRelatives(graph, personId, {
     collapsedSiblingIds: settings.collapsedSiblingIds, collapsedAncestorIds: settings.collapsedAncestorIds,
   }) : vertical ? projectVerticalFamily(graph, personId, {
+    includeCenterSpouses: isiRelatives,
     includeChildOtherParent: isiRelatives,
     generations: includeRelatives ? 12 : Math.min(12, generations + 1),
     collapsedAppearanceIds: includeRelatives ? undefined : settings.collapsedAppearanceIds,
@@ -204,6 +205,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
       collapsedSiblingIds: changes.collapsedSiblingIds ?? settings.collapsedSiblingIds,
       collapsedAncestorIds: collapsedAncestors,
     }) : projectVerticalFamily(graph, personId, {
+      includeCenterSpouses: isiRelatives,
       includeChildOtherParent: isiRelatives,
       generations: includeRelatives ? 12 : Math.min(12, generations + 1),
       collapsedAppearanceIds: includeRelatives ? undefined : settings.collapsedAppearanceIds,

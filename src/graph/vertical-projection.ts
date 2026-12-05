@@ -7,6 +7,7 @@ type VerticalProjection = Omit<Projection, 'appearances'> & {
 }
 export type VerticalProjectionOptions = ProjectionOptions & {
   includeChildOtherParent?: boolean
+  includeCenterSpouses?: boolean
   expandedChildPersonIds?: readonly string[]
   expandedHalfSiblingParentIds?: readonly string[]
   expandedSiblingPersonIds?: readonly string[]; collapsedAncestorPersonIds?: readonly string[]
@@ -142,11 +143,12 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
   const childGroups: SiblingGroup[] = []
   for (let cursor = 0; cursor < queue.length; cursor++) {
     const owner = queue[cursor]!
+    const showSpouses = options.includeCenterSpouses && owner === root
     // The upper control folds parents; the lateral control owns siblings.
     // Folded parents remain blocked even when this person's siblings open.
     if (collapsed.has(owner.appearanceId)) continue
     const lateralOpen = expandedSiblings.has(owner.personId)
-    if (!lateralOpen && !halfParents.size && !expandedChildren.has(owner.personId)) continue
+    if (!showSpouses && !lateralOpen && !halfParents.size && !expandedChildren.has(owner.personId)) continue
     const branches = options.expandedHalfSiblingParentIds ? siblingBranches(graph, owner.personId) : undefined
     const lateral = lateralOpen ? branches?.lateral ?? siblingPersonIds(graph, owner.personId) : []
     const groups = [{ ownerId: owner.personId, children: lateral, destination: siblingGroups }]
@@ -160,7 +162,7 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
     const coveredChildren = childrenCoveredBySiblingBranches(graph, owner.personId, new Set(people.keys()))
     const directChildren = expandedChildren.has(owner.personId)
       ? (graph.neighbors.get(owner.personId) ?? []).filter(link => link.direction === 'children' && !coveredChildren.has(link.personId)).map(link => link.personId) : []
-    if (groups.every(group => !group.children.length) && !directChildren.length) continue
+    if (!showSpouses && groups.every(group => !group.children.length) && !directChildren.length) continue
     const add = (id: string, generation: number, lane: RelativeAppearance['lane'], spouseOf?: string) => {
       if (people.has(id)) return
       if (people.size >= budget) { truncated = true; return }
@@ -187,6 +189,11 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
             if (add(parent.personId, owner.generation, 'relatives', owner.personId)) addedPartners.push(parent.personId)
           }
         }
+      }
+    }
+    if (showSpouses) {
+      for (const link of graph.neighbors.get(owner.personId) ?? []) {
+        if (link.direction === 'spouses') add(link.personId, owner.generation, 'relatives', owner.personId)
       }
     }
     const addedChildren: string[] = []
@@ -228,7 +235,6 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
         : collapsed.has(node.appearanceId) || collapsedPeople.has(node.personId) ? 'collapsed' as const : truncated ? 'limit' as const : 'depth' as const })),
   }))
   // Keep real links between visible ancestors, including their marriages.
-  // A marriage never adds another person's card to this view.
   const edges = [...graph.relationships.values()]
     .filter(relation => people.has(relation.fromPersonId) && people.has(relation.toPersonId))
     .filter(relation => relation.kind !== 'parent-child' || !collapsedPeople.has(relation.toPersonId))

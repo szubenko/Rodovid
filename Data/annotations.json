@@ -334,6 +334,41 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i330",
+      "personId": "I330",
+      "portraitId": "media-i330-vera-avatar"
+    },
+    {
+      "id": "person-media-i325",
+      "personId": "I325",
+      "portraitId": "media-i325-nina-avatar"
+    },
+    {
+      "id": "person-media-i321",
+      "personId": "I321",
+      "portraitId": "media-i321-olia-avatar"
+    },
+    {
+      "id": "person-media-i320",
+      "personId": "I320",
+      "portraitId": "media-i320-valera-avatar"
+    },
+    {
+      "id": "person-media-i326",
+      "personId": "I326",
+      "portraitId": "media-i326-yulia-avatar"
+    },
+    {
+      "id": "person-media-i322",
+      "personId": "I322",
+      "portraitId": "media-i322-kateryna-avatar"
+    },
+    {
+      "id": "person-media-i26",
+      "personId": "I26",
+      "portraitId": "media-i26-olha-avatar"
+    },
+    {
       "id": "person-media-i339",
       "personId": "I339",
       "portraitId": "media-i339-denys-avatar"
@@ -371,6 +406,7 @@
     {
       "id": "person-media-photos-i319",
       "personId": "I319",
+      "portraitId": "media-i319-toma-avatar",
       "photoIds": [
         "chapliivka-added-3f08b41a8129bad3e5f5",
         "chapliivka-added-39171926720385ecbe62",
@@ -748,6 +784,7 @@
     {
       "id": "person-media-i2",
       "personId": "I2",
+      "portraitId": "media-i2-petr-avatar",
       "photoIds": [
         "zubenko-selected-e8c60471d88948805adc",
         "zubenko-selected-1a0a17392b5621c8eabe",
@@ -1494,7 +1531,7 @@
         "chapliivka-added-404fae1e248f08668cc4",
         "chapliivka-added-6d564ad51fec0cac"
       ],
-      "portraitId": "media-i27-nykolai-avatar"
+      "portraitId": "media-i27-mykolai-avatar-20261205"
     },
     {
       "id": "person-media-chapliivka-i5",
@@ -6498,6 +6535,196 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i330-vera-avatar",
+      "path": "assets/photos/vera-i330-avatar.png",
+      "sha256": "391db3990959542948cd5bf12b6dbd0c7fdcb1b847404b80f2a6221b91f9a0f7",
+      "dimensions": {
+        "width": 600,
+        "height": 617
+      },
+      "mimeType": "image/png",
+      "title": "Вера — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/vera-i330/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i330-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i325-nina-avatar",
+      "path": "assets/photos/nina-i325-avatar.png",
+      "sha256": "933640280153a9b80f45d052db6f2aa520d896bb315290383b17cb01152fb8a3",
+      "dimensions": {
+        "width": 591,
+        "height": 477
+      },
+      "mimeType": "image/png",
+      "title": "Ніна — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/nina-i325/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i325-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i321-olia-avatar",
+      "path": "assets/photos/olia-i321-avatar.png",
+      "sha256": "60c39ed2df695397f69b561f4b7b96a95ba55c861eb4ec3696f79424b05ffade",
+      "dimensions": {
+        "width": 345,
+        "height": 360
+      },
+      "mimeType": "image/png",
+      "title": "Оля Зубенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/olia-i321/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i321-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i320-valera-avatar",
+      "path": "assets/photos/valera-i320-avatar.png",
+      "sha256": "dabc3f7db4b9819a1b67515cf9d3926c1aba9b51329dcc3a56f7989bfe9e185d",
+      "dimensions": {
+        "width": 402,
+        "height": 422
+      },
+      "mimeType": "image/png",
+      "title": "Валера Зубенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/valera-i320/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i320-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i326-yulia-avatar",
+      "path": "assets/photos/yulia-i326-avatar.png",
+      "sha256": "34f95954d1169af1aeb5597825ca100225b4c58f81ada84635bfe74441cbadd2",
+      "dimensions": {
+        "width": 577,
+        "height": 617
+      },
+      "mimeType": "image/png",
+      "title": "Юля Зубенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/yulia-i326/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i326-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i322-kateryna-avatar",
+      "path": "assets/photos/kateryna-i322-avatar.png",
+      "sha256": "9f529b058177370fadb4e852e24029c76ed456133cba9bb94807c8860b243b4d",
+      "dimensions": {
+        "width": 531,
+        "height": 646
+      },
+      "mimeType": "image/png",
+      "title": "Катерина — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/kateryna-i322/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i322-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i27-mykolai-avatar-20261205",
+      "path": "assets/photos/mykolai-i27-avatar-20261205.png",
+      "sha256": "bbe1dfa31430d90029d3098b0fa1374795161a802462e10e2e4b6b27c1dc465d",
+      "dimensions": {
+        "width": 367,
+        "height": 396
+      },
+      "mimeType": "image/png",
+      "title": "Миколай Зубенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/mykolai-i27/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i27-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i319-toma-avatar",
+      "path": "assets/photos/toma-i319-avatar.png",
+      "sha256": "b2f3d090e5176f089664e330bf54c70bd0b6545854900aaa8b30706561e7b7e5",
+      "dimensions": {
+        "width": 363,
+        "height": 332
+      },
+      "mimeType": "image/png",
+      "title": "Тома — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/toma-i319/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i319-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i2-petr-avatar",
+      "path": "assets/photos/petr-i2-avatar.png",
+      "sha256": "bf0ab4fa78a26cad68c6f8e224585468cf3b905763c444c7afbeb41008b065fb",
+      "dimensions": {
+        "width": 1027,
+        "height": 735
+      },
+      "mimeType": "image/png",
+      "title": "Петр Зубенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/petr-i2/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i2-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i26-olha-avatar",
+      "path": "assets/photos/olha-i26-avatar.png",
+      "sha256": "28956cf83c071048111b711302ef560378c8f0cf935992619a5ae14559927bf1",
+      "dimensions": {
+        "width": 467,
+        "height": 458
+      },
+      "mimeType": "image/png",
+      "title": "Ольга Володимирівна Василенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/olha-i26/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i26-avatar-2026-12-05"
+        }
+      ]
+    },
     {
       "id": "media-i339-denys-avatar",
       "path": "assets/photos/denys-i339-avatar.png",

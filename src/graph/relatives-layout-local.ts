@@ -1195,6 +1195,13 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
     // Establish the whole movable family before inspecting its links: both
     // parents have a link to the same child, even if only one owns the arrow.
     for (const [id, generation] of targetGeneration) {
+      if (id === focus.personId) {
+        for (const link of graph.neighbors.get(id) ?? []) {
+          if (link.direction === 'spouses' && byPersonId.get(link.personId)?.spouseOf === id) {
+            targetGeneration.set(link.personId, generation)
+          }
+        }
+      }
       const branch = childrenByOwner.get(id)
       if (!branch) continue
       for (const partner of branch.addedOtherParentIds ?? []) targetGeneration.set(partner, generation)

@@ -752,7 +752,17 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
     }, graph, blocks, directLine, options)
     for (const node of base.nodes) byPersonId.get(node.personId)!.x = node.x
   }
-  const childGroups = [...projection.childGroups ?? []].sort((a, b) =>
+  const childGroups = [...projection.childGroups ?? []].map(group => {
+    const partners = group.addedOtherParentIds ?? []
+    if (!options?.separateAncestorColumns || partners.length < 2) return group
+    const side = expandedPartnerSide(graph, group.personId)
+    const rank = (child: string) => {
+      const parents = graph.neighbors.get(child) ?? []
+      const index = partners.findIndex(id => parents.some(link => link.direction === 'parents' && link.personId === id))
+      return index < 0 ? partners.length : side < 0 ? partners.length - 1 - index : index
+    }
+    return { ...group, addedPersonIds: [...group.addedPersonIds].sort((a, b) => rank(a) - rank(b)) }
+  }).sort((a, b) =>
     byPersonId.get(a.personId)!.generation - byPersonId.get(b.personId)!.generation)
   // Measure from the leaves up. A child's slot includes the spouse and
   // descendants that will open with it, with their actual card widths.
@@ -781,16 +791,20 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
     let left = parent.width / 2, right = left, center = 0
     if (options?.separateAncestorColumns) {
       for (const id of group.addedPersonIds) pendingCards.add(id)
-      if (group.addedOtherParentIds?.length === 1) {
-        const id = group.addedOtherParentIds[0]!, partner = byPersonId.get(id)!
+      if (group.addedOtherParentIds?.length) {
         const side = expandedPartnerSide(graph, parent.personId)
-        const offset = side * ((parent.width + partner.width) / 2 + spouseGap)
-        partnerOffsets.set(parent.personId, offset)
-        pendingCards.add(id)
-        const outerPadding = partner.spouseOf ? husbandSiblingPadding(graph, id, familyGap) : 0
-        left = Math.max(left, partner.width / 2 - offset + (side < 0 ? outerPadding : 0))
-        right = Math.max(right, partner.width / 2 + offset + (side > 0 ? outerPadding : 0))
-        center = offset / 2
+        let edge = parent.width / 2
+        for (const id of group.addedOtherParentIds) {
+          const partner = byPersonId.get(id)!
+          const offset = side * (edge + spouseGap + partner.width / 2)
+          edge += spouseGap + partner.width
+          pendingCards.add(id)
+          const outerPadding = partner.spouseOf ? husbandSiblingPadding(graph, id, familyGap) : 0
+          left = Math.max(left, partner.width / 2 - offset + (side < 0 ? outerPadding : 0))
+          right = Math.max(right, partner.width / 2 + offset + (side > 0 ? outerPadding : 0))
+          if (group.addedOtherParentIds.length === 1) center = offset / 2
+        }
+        partnerOffsets.set(parent.personId, center * 2)
       }
     }
     const { span, offset } = childRow(group)

@@ -93,6 +93,14 @@ it.each([false, true])('keeps the expanded Patsykevych and Haval families togeth
   // Each occupied row uses one step, plus at most one extra routing channel.
   expect(Math.max(...pitches)).toBeLessThanOrEqual(Math.min(...pitches) + options.joinOffset + .01)
   const cards = new Map(nodes.map(node => [node.personId, node]))
+  const mykolai = cards.get('I27')!, firstWife = cards.get('I319')!, secondWife = cards.get('I325')!
+  expect(mykolai.x - firstWife.x - (mykolai.width + firstWife.width) / 2).toBeCloseTo(options.spouseGap)
+  expect(firstWife.x - secondWife.x - (firstWife.width + secondWife.width) / 2).toBeCloseTo(options.spouseGap)
+  for (const id of ['I320', 'I321', 'I326']) {
+    expect(cards.get(id)!.generation).toBe(mykolai.generation + 1)
+  }
+  expect(cards.get('I326')!.x).toBeLessThan(cards.get('I320')!.x)
+  expect(cards.get('I326')!.x).toBeLessThan(cards.get('I321')!.x)
   for (const id of ['I208', 'I209', 'I252', 'I253', 'I261', 'I263', 'I264', 'I250', 'I251', 'I254', 'I256']) {
     const child = cards.get(id)!
     const parents = graph.neighbors.get(id)!.filter(link => link.direction === 'parents')

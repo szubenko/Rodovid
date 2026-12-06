@@ -94,10 +94,27 @@ it('links confirmed caption variants to the right people without partial names',
     ['Чабан Наталія Іванівна', 'I29'], ['Марія Антонівна', 'I32'],
     ['Катерина Федірівна', 'I31'], ['Микола Йосопович', 'I30'],
     ['Стефанія-Марія Ендзевич', 'I191'],
-    ['Марія (Стефанія друге імя) Василівна Пихуль (Ендзевич)', 'I191'],
+    ['Марія (Стефанія друге імя) Василівна Пихунь (Ендзевич)', 'I191'],
     ['Марії Степанівни Чабан', 'I58'],
   ] as const
   for (const [text, personId] of expected) expect(match(text)).toEqual([{ text, personId }])
+})
+
+it('links corrected names in photo captions to their profiles', () => {
+  const family = familyDataSchema.parse(familyData)
+  const match = photoPersonMentionMatcher(family)
+  const expected = [
+    ['Марія Михайлова Пацикевич', 'I205'],
+    ['Антоніною Землянською', 'I265'],
+    ['Марія Землянська', 'I287'],
+    ['Ольга Землянська', 'I285'],
+    ['Марія (Стефанія друге імя) Василівна Пихунь (Ендзевич)', 'I191'],
+  ] as const
+  for (const [name, id] of expected) {
+    expect(family.media.some(media => media.description?.includes(name))).toBe(true)
+    expect(match(name, [id])).toContainEqual({ text: name, personId: id })
+  }
+  expect(match('Тетяна', ['I237'])).toEqual([{ text: 'Тетяна', personId: 'I237' }])
 })
 
 it('only includes explicitly marked unlinked photos for the selected family, without duplicates', () => {

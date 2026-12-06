@@ -7,9 +7,9 @@
 4 CONT South Jordan, UT 84095
 4 CONT USA
 1 DEST PAF
-1 DATE 5 DEC 2026
-2 TIME 18:01:52
-1 FILE ZubenkoNewFormat.reviewed.12.05.26 5.ged
+1 DATE 6 DEC 2026
+2 TIME 14:36:54
+1 FILE ZubenkoNewFormat.reviewed.12.06.26.ged
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -4603,7 +4603,7 @@
 1 _UID 92409F6B5771384984841BD0C3D6517D7FCC
 1 FAMS @F77@
 0 @I184@ INDI
-1 NAME Іван /Пихуль/
+1 NAME Іван /Пихунь/
 2 ROMN Ivan /Pikhul/
 1 SEX M
 1 BIRT
@@ -4616,7 +4616,7 @@
 2 DATE 1990
 2 PLAC Стара Сіль, Украина
 0 @I185@ INDI
-1 NAME Марія /Пихуль/
+1 NAME Марія /Пихунь/
 2 ROMN Mariya /Pikhul/
 1 SEX F
 1 BIRT
@@ -4629,7 +4629,7 @@
 1 _UID EE12DBD2D54DF14589DB256D1B84C28BE7FF
 1 FAMC @F77@
 0 @I186@ INDI
-1 NAME Степан /Пихуль/
+1 NAME Степан /Пихунь/
 2 ROMN Stepan /Pikhul/
 1 SEX F
 1 BIRT
@@ -4642,7 +4642,7 @@
 1 _UID 379BCE5F47CE6143B6B2065424454CED1C29
 1 FAMC @F77@
 0 @I187@ INDI
-1 NAME Анна /Пихуль/
+1 NAME Анна /Пихунь/
 2 ROMN Anna /Pikhul/
 1 SEX M
 1 BIRT
@@ -4694,7 +4694,7 @@
 1 _UID 161198FF3F158946B91682FA8497C4C1CCBB
 1 FAMC @F77@
 0 @I191@ INDI
-1 NAME Стефанія /Пихуль/
+1 NAME Стефанія /Пихунь/
 2 ROMN Stefaniya /Pikhul/
 1 SEX F
 1 _FSFTID PJC2-1HT
@@ -4702,7 +4702,7 @@
 1 FAMC @F77@
 1 NOTE Друге імя Марія
 0 @I192@ INDI
-1 NAME Марія /Пихуль/
+1 NAME Марія /Пихунь/
 2 ROMN Mariya /Pikhul/
 1 SEX F
 1 _FSFTID PJCL-ZK6
@@ -4868,7 +4868,7 @@
 2 PLAC Гребінки, Васильківський район, Київська область, Україна
 1 NOTE Мужливо народився 1934
 0 @I205@ INDI
-1 NAME Марій Михайлова /Пацикевич/
+1 NAME Марія Михайлова /Пацикевич/
 1 SEX F
 1 _UID 62991FD2C1337A4CBAD1C2FB1084548B6119
 1 FAMS @F81@
@@ -5167,7 +5167,7 @@
 1 _UID 9FE3AB683446EA4085DDDF75151DCC968344
 1 FAMC @F91@
 0 @I237@ INDI
-1 NAME Тетьяна //
+1 NAME Тетяна //
 1 SEX F
 1 BIRT
 2 DATE 1954
@@ -5393,7 +5393,7 @@
 1 _UID 933B2857AA320241A9E61FD9E7FBFDCA9C95
 1 FAMC @F100@
 0 @I265@ INDI
-1 NAME Антоніна /Землянський/
+1 NAME Антоніна /Землянська/
 1 SEX F
 1 BIRT
 2 DATE 1926
@@ -5443,7 +5443,7 @@
 1 _UID 12582A718C97F54898E934A615CDB0EF4117
 1 FAMS @F103@
 0 @I271@ INDI
-1 NAME Броніслава /Землянський/
+1 NAME Броніслава /Землянська/
 1 SEX F
 1 BIRT
 2 DATE 1 DEC 1926
@@ -5529,7 +5529,7 @@
 1 FAMC @F107@
 1 NOTE Живе в Самборі
 0 @I281@ INDI
-1 NAME Іванна /Землянський/
+1 NAME Іванна /Землянська/
 1 SEX F
 1 BIRT
 2 DATE 28 SEP 1929
@@ -5566,7 +5566,7 @@
 1 FAMC @F108@
 1 NOTE Музикант і програміст
 0 @I285@ INDI
-1 NAME Ольга /Землянський/
+1 NAME Ольга /Землянська/
 1 SEX F
 1 _UID B3E32778759EA94093522A722CFD54B2E1E4
 1 FAMS @F109@
@@ -5577,7 +5577,7 @@
 1 _UID 9922486339DB534187CF50183E9BCD299BE6
 1 FAMS @F109@
 0 @I287@ INDI
-1 NAME Марія /Землянський/
+1 NAME Марія /Землянська/
 1 SEX F
 1 BIRT
 2 DATE 1935

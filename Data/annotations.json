@@ -334,6 +334,31 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i333",
+      "personId": "I333",
+      "portraitId": "media-i333-vadim-avatar"
+    },
+    {
+      "id": "person-media-i334",
+      "personId": "I334",
+      "portraitId": "media-i334-oksana-avatar"
+    },
+    {
+      "id": "person-media-i329",
+      "personId": "I329",
+      "portraitId": "media-i329-mykhoda-avatar"
+    },
+    {
+      "id": "person-media-i331",
+      "personId": "I331",
+      "portraitId": "media-i331-natasha-avatar"
+    },
+    {
+      "id": "person-media-i341",
+      "personId": "I341",
+      "portraitId": "media-i341-tania-avatar"
+    },
+    {
       "id": "person-media-i340",
       "personId": "I340",
       "portraitId": "media-i340-mykolai-avatar"
@@ -395,13 +420,17 @@
     {
       "id": "person-media-i221",
       "personId": "I221",
-      "photoIds": [],
+      "photoIds": [
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+      ],
       "portraitId": "media-i221-taras-avatar"
     },
     {
       "id": "person-media-i222",
       "personId": "I222",
-      "photoIds": [],
+      "photoIds": [
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+      ],
       "portraitId": "media-i222-ivan-avatar"
     },
     {
@@ -413,7 +442,9 @@
     {
       "id": "person-media-i336",
       "personId": "I336",
-      "photoIds": [],
+      "photoIds": [
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+      ],
       "portraitId": "media-i336-oleksandra-avatar"
     },
     {
@@ -875,7 +906,8 @@
         "chapliivka-added-4cfabecc4507c5b02de4",
         "chapliivka-added-5b919b711b7fc79b41e5",
         "chapliivka-added-b44b408a33225048c505",
-        "chapliivka-added-66a3141f324f3e225ff1"
+        "chapliivka-added-66a3141f324f3e225ff1",
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
       ],
       "portraitId": "media-i216-nataliia-avatar"
     },
@@ -1113,7 +1145,8 @@
         "media-unidentified-stara-ropa-teshcha-4ae0d56b29d4",
         "media-unidentified-stara-ropa-teshcha-de97fad6b95e",
         "media-chabany-havali-kopeysk-1958",
-        "media-chaban-kopeysk-meeting-1954"
+        "media-chaban-kopeysk-meeting-1954",
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
       ],
       "portraitId": "media-i29-avatar"
     },
@@ -1607,7 +1640,8 @@
         "chapliivka-added-df71848f695570f9fb22",
         "chapliivka-added-dc79f4d54f18aa7da485",
         "chapliivka-added-27c832ef95247f712a36",
-        "chapliivka-added-4cfabecc4507c5b02de4"
+        "chapliivka-added-4cfabecc4507c5b02de4",
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
       ],
       "portraitId": "media-i1-serhii-avatar"
     },
@@ -6554,6 +6588,211 @@
   ],
   "media": [
     {
+      "id": "four-sisters-32493e2a4855fcb9d598",
+      "path": "assets/photos/Чотири-сестри/four-sisters-32493e2a4855fcb9d598.png",
+      "sha256": "32493e2a4855fcb9d598a13811ca3a404e1e90a31264aa59ebb0049bad1eb6e5",
+      "dimensions": {
+        "width": 2596,
+        "height": 3610
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-32493e2a4855fcb9d598"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-6396d76810df8e34d106",
+      "path": "assets/photos/Чотири-сестри/four-sisters-6396d76810df8e34d106.png",
+      "sha256": "6396d76810df8e34d106da006f6690ace35dfc5e8c05f865011b4d267f80f529",
+      "dimensions": {
+        "width": 2592,
+        "height": 1944
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-6396d76810df8e34d106"
+        }
+      ]
+    },
+    {
+      "id": "media-i333-vadim-avatar",
+      "path": "assets/photos/Аватарки/vadim-i333-avatar.png",
+      "sha256": "53ba4f1cfbfd734d1629f1c7a8e65a252b4589a571b1e612341f44d14230c730",
+      "dimensions": {
+        "width": 406,
+        "height": 407
+      },
+      "mimeType": "image/png",
+      "title": "Вадім Сергіенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/vadim-i333/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i333-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i334-oksana-avatar",
+      "path": "assets/photos/Аватарки/oksana-i334-avatar.png",
+      "sha256": "7e4b3d1aec4a21fb7ca3c66d11bc89f24d88cd4484681b98b2e0eb4a83a5ade8",
+      "dimensions": {
+        "width": 252,
+        "height": 267
+      },
+      "mimeType": "image/png",
+      "title": "Оксана Сергіенко — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/oksana-i334/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i334-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i329-mykhoda-avatar",
+      "path": "assets/photos/Аватарки/mykhoda-i329-avatar.png",
+      "sha256": "0c4335bef94c54323b7081ee14e8448dac39a7d242fec692c1421c907050f674",
+      "dimensions": {
+        "width": 387,
+        "height": 346
+      },
+      "mimeType": "image/png",
+      "title": "Михода Юхимович Трухан — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/mykhoda-i329/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i329-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i331-natasha-avatar",
+      "path": "assets/photos/Аватарки/natasha-i331-avatar.png",
+      "sha256": "e8bff950b2deb8fc5a360305cbf52b897769dae4bc3caec5f9aebfdccef315ef",
+      "dimensions": {
+        "width": 255,
+        "height": 272
+      },
+      "mimeType": "image/png",
+      "title": "Наташа — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/natasha-i331/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i331-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "media-i341-tania-avatar",
+      "path": "assets/photos/Аватарки/tania-i341-avatar.png",
+      "sha256": "858bed94d2f93d68b4db693aa55e539bff85c9027bf86961ff3f59f5b82636a2",
+      "dimensions": {
+        "width": 263,
+        "height": 250
+      },
+      "mimeType": "image/png",
+      "title": "Таня Троян — аватар",
+      "description": "Фотографію надано власником 05.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/tania-i341/аватар-наданий-власником-2026-12-05.png",
+          "entryId": "owner-i341-avatar-2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-1f31587e85de2297e1f1",
+      "path": "assets/photos/Чотири-сестри/four-sisters-1f31587e85de2297e1f1.jpg",
+      "sha256": "1f31587e85de2297e1f1063a6dcd75b6c3eea575853e685ffb6ca533972a2a9a",
+      "dimensions": {
+        "width": 5184,
+        "height": 3456
+      },
+      "mimeType": "image/jpeg",
+      "title": "Чотири сестри — 11 серпня 2012 року",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-1f31587e85de2297e1f1"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-ee7eebebecd686238e6a",
+      "path": "assets/photos/Чотири-сестри/four-sisters-d2273daf188350bdf28c.png",
+      "sha256": "d2273daf188350bdf28c0db6240c4f0dcab32f16a5a7c01418c32fdac3e4e0ac",
+      "dimensions": {
+        "width": 2592,
+        "height": 1944
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-ee7eebebecd686238e6a"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-90a5f52e2e8bb3a689f8",
+      "path": "assets/photos/Чотири-сестри/four-sisters-90a5f52e2e8bb3a689f8.jpg",
+      "sha256": "90a5f52e2e8bb3a689f8ea9ca3bb2865e57d35b17437c0164bc35e3c6ded7fc9",
+      "dimensions": {
+        "width": 2592,
+        "height": 1944
+      },
+      "mimeType": "image/jpeg",
+      "title": "2007 рік",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-90a5f52e2e8bb3a689f8"
+        }
+      ]
+    },
+    {
       "id": "media-i340-mykolai-avatar",
       "path": "assets/photos/Аватарки/mykolai-i340-avatar.png",
       "sha256": "c474722634a3ec2128c7f80d3e4e47b2e934daa136006781bb5c5f02695881cd",
@@ -9560,7 +9799,7 @@
     },
     {
       "id": "media-i105-kateryna-photo-1",
-      "path": "assets/photos/Стара-Сіль/Чабани/i105-чабан-катерина-фото-1.png",
+      "path": "assets/photos/Аватарки/i105-чабан-катерина-фото-1.png",
       "sha256": "8560c1ffecf97cdb5145df356b74dbbf4014265c794d4c425255d2de553be282",
       "dimensions": {
         "width": 1031,
@@ -9568,7 +9807,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/i105-чабан-катерина-фото-1.png",
+        "path": "assets/photos/Аватарки/i105-чабан-катерина-фото-1.png",
         "mimeType": "image/png"
       },
       "title": "Чабан Катерина Іллівна",
@@ -9627,7 +9866,7 @@
     },
     {
       "id": "media-i43-mariia-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/i43-чабан-марія-іванівна-фото.png",
+      "path": "assets/photos/Аватарки/i43-чабан-марія-іванівна-фото.png",
       "sha256": "114801143ab5806caab9e890df7d2666b96e44754cb9f34447289ed9872bd8d9",
       "dimensions": {
         "width": 1168,
@@ -9635,7 +9874,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/i43-чабан-марія-іванівна-фото.png",
+        "path": "assets/photos/Аватарки/i43-чабан-марія-іванівна-фото.png",
         "mimeType": "image/png"
       },
       "title": "Чабан Марія Іванівна — фотографія",
@@ -11021,7 +11260,7 @@
     },
     {
       "id": "media-i103-diagram-portrait",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабан-ярослав-іванович-діаграми.png",
+      "path": "assets/photos/Аватарки/чабан-ярослав-іванович-діаграми.png",
       "sha256": "8d5dedc3ce312017cd8278d331550a4622e5dcaf144b299578b536eb628fcbac",
       "dimensions": {
         "width": 1254,
@@ -11029,7 +11268,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабан-ярослав-іванович-діаграми.png",
+        "path": "assets/photos/Аватарки/чабан-ярослав-іванович-діаграми.png",
         "mimeType": "image/png"
       },
       "title": "Ярослав Іванович Чабан — портрет для діаграм",
@@ -12679,7 +12918,7 @@
     },
     {
       "id": "media-child-boy-illustration",
-      "path": "assets/photos/child-boy-illustration.png",
+      "path": "assets/photos/Аватарки/child-boy-illustration.png",
       "sha256": "41b4d7e2694f9c2699e72616c096f0c349ad253ddf1bc7e5be1beb0d5c75d7e7",
       "dimensions": {
         "width": 1254,
@@ -12687,7 +12926,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/child-boy-illustration.png",
+        "path": "assets/photos/Аватарки/child-boy-illustration.png",
         "mimeType": "image/png"
       },
       "title": "Ілюстративний аватар хлопчика",
@@ -12695,14 +12934,14 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "assets/photos/child-boy-illustration.png",
+          "file": "assets/photos/Аватарки/child-boy-illustration.png",
           "entryId": "media-child-boy-illustration"
         }
       ]
     },
     {
       "id": "media-child-girl-illustration",
-      "path": "assets/photos/child-girl-illustration.png",
+      "path": "assets/photos/Аватарки/child-girl-illustration.png",
       "sha256": "b7a958ae153e19d712f1e0ced1fc0963e56cf065ef01d558bd985f225b56b25f",
       "dimensions": {
         "width": 1254,
@@ -12710,7 +12949,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/child-girl-illustration.png",
+        "path": "assets/photos/Аватарки/child-girl-illustration.png",
         "mimeType": "image/png"
       },
       "title": "Ілюстративний аватар дівчинки",
@@ -12718,14 +12957,14 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "assets/photos/child-girl-illustration.png",
+          "file": "assets/photos/Аватарки/child-girl-illustration.png",
           "entryId": "media-child-girl-illustration"
         }
       ]
     },
     {
       "id": "media-child-infant-illustration",
-      "path": "assets/photos/child-infant-illustration.png",
+      "path": "assets/photos/Аватарки/child-infant-illustration.png",
       "sha256": "82c647c8db6afd7ec20ef882acb7091fb1bbddcbb837704bfdcea069075077f3",
       "dimensions": {
         "width": 1254,
@@ -12733,7 +12972,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/child-infant-illustration.png",
+        "path": "assets/photos/Аватарки/child-infant-illustration.png",
         "mimeType": "image/png"
       },
       "title": "Ілюстративний аватар немовляти",
@@ -12741,14 +12980,14 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "assets/photos/child-infant-illustration.png",
+          "file": "assets/photos/Аватарки/child-infant-illustration.png",
           "entryId": "media-child-infant-illustration"
         }
       ]
     },
     {
       "id": "media-young-boy-illustration",
-      "path": "assets/photos/young-boy-illustration.png",
+      "path": "assets/photos/Аватарки/young-boy-illustration.png",
       "sha256": "618105c6ebac19bd803e7a2975fa7bd0deb0104cada2f04329c640c0f86cc43b",
       "dimensions": {
         "width": 1254,
@@ -12756,7 +12995,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/young-boy-illustration.png",
+        "path": "assets/photos/Аватарки/young-boy-illustration.png",
         "mimeType": "image/png"
       },
       "title": "Ілюстративний аватар юнака",
@@ -12764,14 +13003,14 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "assets/photos/young-boy-illustration.png",
+          "file": "assets/photos/Аватарки/young-boy-illustration.png",
           "entryId": "media-young-boy-illustration"
         }
       ]
     },
     {
       "id": "media-young-girl-illustration",
-      "path": "assets/photos/young-girl-illustration.png",
+      "path": "assets/photos/Аватарки/young-girl-illustration.png",
       "sha256": "c39e248c25163dccd8b5696f044b1ed127b7c96594d49974cc92a855ae6d3592",
       "dimensions": {
         "width": 1254,
@@ -12779,7 +13018,7 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/young-girl-illustration.png",
+        "path": "assets/photos/Аватарки/young-girl-illustration.png",
         "mimeType": "image/png"
       },
       "title": "Ілюстративний аватар дівчини",
@@ -12787,7 +13026,7 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "assets/photos/young-girl-illustration.png",
+          "file": "assets/photos/Аватарки/young-girl-illustration.png",
           "entryId": "media-young-girl-illustration"
         }
       ]
@@ -18429,6 +18668,26 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "chapliivka-added-80ce49b69bf0209c1a25"
+        }
+      ]
+    },
+    {
+      "id": "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+      "path": "assets/photos/chabany-grandmother-grandchildren-f432a1f74ad2794a9823.png",
+      "sha256": "f432a1f74ad2794a98235c09b1618c667e0ef4051a71e51eab07d814346f6a23",
+      "dimensions": {
+        "width": 5497,
+        "height": 4123
+      },
+      "mimeType": "image/png",
+      "title": "Бабуся з онуками",
+      "description": "Наталія Іванівна, Наталія Зубенко, Сегрій Зубенко, Іван Корой, Тарас Корой, Олександра Колоша.",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
         }
       ]
     }

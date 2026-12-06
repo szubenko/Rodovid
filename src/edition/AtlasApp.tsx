@@ -26,7 +26,7 @@ import chapliivkaArms from '../appearance/loading/chapliivka.png'
 import staraSilArms from '../appearance/loading/stara-sil.svg'
 import styles from './AtlasApp.module.css'
 
-function Icon({ kind }: { kind: Exclude<MapScreen, 'isi-relatives' | 'isi-relatives-2' | 'vertical-design' | 'vertical-minimal' | 'relatives-2'> | 'book' | 'search' | 'home' | 'music' | 'photos' }) {
+function Icon({ kind }: { kind: Exclude<MapScreen, 'isi-relatives' | 'isi-relatives-2' | 'isi-relatives-minimal' | 'vertical-design' | 'vertical-minimal' | 'relatives-2'> | 'book' | 'search' | 'home' | 'music' | 'photos' }) {
   const paths = {
     tree: <><circle cx="12" cy="5" r="2" /><circle cx="5" cy="19" r="2" /><circle cx="19" cy="19" r="2" /><path d="M12 7v6M5 17v-4h14v4" /></>,
     horizontal: <><rect x="2" y="9" width="6" height="6" rx="1" /><rect x="16" y="2" width="6" height="6" rx="1" /><rect x="16" y="16" width="6" height="6" rx="1" /><path d="M8 12h4V5h4M12 12v7h4" /></>,
@@ -84,7 +84,7 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
   const previousView = useRef({ key: location.key, screen })
   useEffect(() => {
     const name = personId ? personName(family, personId) : 'Родовід'
-    document.title = `${name} — ${screen === 'isi-relatives-2' ? 'Всі' : screen === 'isi-relatives' ? 'Усі' : screen === 'relatives-2' ? 'Всі Родичі 2' : screen === 'relatives' ? 'Стара Всі родичі' : screen === 'vertical-minimal' ? 'Вертикальна мінімальна' : screen === 'vertical-design' ? 'Вертикальний родовід · новий дизайн' : screen === 'vertical' ? 'Вертикальний родовід' : screen === 'horizontal' ? 'Горизонтальний родовід' : screen === 'tree' ? 'Сімейний атлас' : 'Особиста кімната'}`
+    document.title = `${name} — ${screen === 'isi-relatives-minimal' ? 'Всі мін' : screen === 'isi-relatives-2' ? 'Всі' : screen === 'isi-relatives' ? 'Усі' : screen === 'relatives-2' ? 'Всі Родичі 2' : screen === 'relatives' ? 'Стара Всі родичі' : screen === 'vertical-minimal' ? 'Вертикальна мінімальна' : screen === 'vertical-design' ? 'Вертикальний родовід · новий дизайн' : screen === 'vertical' ? 'Вертикальний родовід' : screen === 'horizontal' ? 'Горизонтальний родовід' : screen === 'tree' ? 'Сімейний атлас' : 'Особиста кімната'}`
     if (previousView.current.key !== location.key) heading.current?.focus({ preventScroll: isMap && previousView.current.screen !== 'person' })
     previousView.current = { key: location.key, screen }
   }, [family, personId, screen, isMap, location.key])
@@ -110,6 +110,7 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
       <Link to={`/vertical-design/${personId}`} aria-current={screen === 'vertical-design' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний 2</Link>
       {import.meta.env.DEV && <Link to={`/isi-relatives/${personId}`} aria-current={screen === 'isi-relatives' ? 'page' : undefined}><Icon kind="vertical" />Усі</Link>}
       <Link to={`/isi-relatives-2/${personId}`} aria-current={screen === 'isi-relatives-2' ? 'page' : undefined}><Icon kind="vertical" />Всі</Link>
+      {import.meta.env.DEV && <Link to={`/isi-relatives-minimal/${personId}`} aria-current={screen === 'isi-relatives-minimal' ? 'page' : undefined}><Icon kind="vertical" />Всі мін</Link>}
       <Link to={`/vertical-minimal/${personId}`} aria-current={screen === 'vertical-minimal' ? 'page' : undefined}><Icon kind="vertical" />Вертикальна мін</Link>
       <span>{relationCount} рідних · {eventCount} подій</span>
     </div>
@@ -117,7 +118,8 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
       {isMap ? <>
         <div className={styles.mapIntro}><p className={styles.eyebrow}>Кожна людина — центр свого світу</p>
           {screen !== 'tree' && <span><i />Предки <i />Родина <i />Нащадки</span>}</div>
-        {screen === 'isi-relatives-2' ? <FamilyTreeLocal key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
+        {screen === 'isi-relatives-minimal' ? <FamilyTreeLocal key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives-minimal" />
+          : screen === 'isi-relatives-2' ? <FamilyTreeLocal key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
           : screen === 'isi-relatives' ? <FamilyTree key={personId} personId={personId} orientation="vertical" portraitCards portraitVariant="isi-relatives" />
           : screen === 'vertical-minimal' ? <VerticalMinimalTree key={personId} personId={personId} /> : screen === 'vertical' || screen === 'vertical-design' ? <VerticalTree key={`${screen}/${personId}`} personId={personId} portraitCards={screen === 'vertical-design'} />
           : screen === 'horizontal' ? <HorizontalTree key={personId} personId={personId} /> : <RadialMap personId={personId} />}
@@ -142,6 +144,7 @@ function Workspace() {
           <Route path="/vertical-design/:personId" element={<PersonView screen="vertical-design" />} />
           <Route path="/isi-relatives/:personId" element={<PersonView screen="isi-relatives" />} />
           <Route path="/isi-relatives-2/:personId" element={<PersonView screen="isi-relatives-2" />} />
+          <Route path="/isi-relatives-minimal/:personId" element={<PersonView screen="isi-relatives-minimal" />} />
           <Route path="/vertical-minimal/:personId" element={<PersonView screen="vertical-minimal" />} />
           <Route path="/person/:personId" element={<PersonView screen="person" />} />
           <Route path="/photo-album" element={<PhotoAlbumPage showAtlasNavigation />} />

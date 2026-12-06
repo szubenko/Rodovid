@@ -3,7 +3,7 @@ import { viewReducer, type ViewState } from './view-state'
 
 export const viewSessionKey = 'rodovid:view-session:v1'
 
-const mapScreen = z.enum(['tree', 'horizontal', 'vertical', 'vertical-design', 'isi-relatives', 'isi-relatives-2', 'vertical-minimal', 'relatives', 'relatives-2'])
+const mapScreen = z.enum(['tree', 'horizontal', 'vertical', 'vertical-design', 'isi-relatives', 'isi-relatives-2', 'isi-relatives-minimal', 'vertical-minimal', 'relatives', 'relatives-2'])
 const mapSettings = z.object({
   generations: z.number().int().positive(),
   zoom: z.number().positive(),

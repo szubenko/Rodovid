@@ -85,13 +85,13 @@ function activate(event: KeyboardEvent<SVGGElement>, action: () => void) {
 }
 
 export function FamilyTreeLocal({ personId, orientation, includeRelatives = false, fullFamily = false, portraitCards = false, portraitVariant = 'design' }: {
-  personId: string; orientation: TreeOrientation; includeRelatives?: boolean; fullFamily?: boolean; portraitCards?: boolean; portraitVariant?: 'design' | 'minimal' | 'isi-relatives'
+  personId: string; orientation: TreeOrientation; includeRelatives?: boolean; fullFamily?: boolean; portraitCards?: boolean; portraitVariant?: 'design' | 'minimal' | 'isi-relatives' | 'isi-relatives-minimal'
 }) {
-  const minimalCards = portraitCards && portraitVariant === 'minimal'
-  const isiRelatives = portraitVariant === 'isi-relatives'
-  const title = isiRelatives ? 'Всі' : includeRelatives ? fullFamily ? 'Всі Родичі 2' : 'Стара Всі родичі' : portraitCards ? portraitVariant === 'minimal' ? 'Вертикальна мінімальна' : 'Вертикальний родовід · новий дизайн' : orientation === 'vertical' ? 'Вертикальний родовід' : 'Горизонтальний родовід'
+  const minimalCards = portraitCards && (portraitVariant === 'minimal' || portraitVariant === 'isi-relatives-minimal')
+  const isiRelatives = portraitVariant === 'isi-relatives' || portraitVariant === 'isi-relatives-minimal'
+  const title = isiRelatives ? minimalCards ? 'Всі мін' : 'Всі' : includeRelatives ? fullFamily ? 'Всі Родичі 2' : 'Стара Всі родичі' : portraitCards ? portraitVariant === 'minimal' ? 'Вертикальна мінімальна' : 'Вертикальний родовід · новий дизайн' : orientation === 'vertical' ? 'Вертикальний родовід' : 'Горизонтальний родовід'
   const vertical = orientation === 'vertical'
-  const mapScreen = isiRelatives ? 'isi-relatives-2' : includeRelatives ? fullFamily ? 'relatives-2' : 'relatives' : portraitCards ? portraitVariant === 'minimal' ? 'vertical-minimal' : 'vertical-design' : orientation
+  const mapScreen = isiRelatives ? minimalCards ? 'isi-relatives-minimal' : 'isi-relatives-2' : includeRelatives ? fullFamily ? 'relatives-2' : 'relatives' : portraitCards ? portraitVariant === 'minimal' ? 'vertical-minimal' : 'vertical-design' : orientation
   const family = useFamily()
   const { state, dispatch, goTo, goBack } = useView()
   const container = useRef<HTMLDivElement>(null)

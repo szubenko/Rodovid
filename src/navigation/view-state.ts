@@ -1,4 +1,4 @@
-export type MapScreen = 'tree' | 'horizontal' | 'vertical' | 'isi-relatives' | 'isi-relatives-2' | 'vertical-design' | 'vertical-minimal' | 'relatives' | 'relatives-2'
+export type MapScreen = 'tree' | 'horizontal' | 'vertical' | 'isi-relatives' | 'isi-relatives-2' | 'isi-relatives-minimal' | 'vertical-design' | 'vertical-minimal' | 'relatives' | 'relatives-2'
 export const portraitMapBaseZoom = 0.3
 export type ViewRoute = { screen: MapScreen | 'person' | 'photos' | 'missing'; personId: string | null }
 export type MapSettings = {
@@ -42,11 +42,11 @@ function defaultMap(generations: number, zoom = 1): MapSettings {
 }
 
 function isMapScreen(screen: ViewRoute['screen']): screen is MapScreen {
-  return screen === 'tree' || screen === 'horizontal' || screen === 'vertical' || screen === 'isi-relatives' || screen === 'isi-relatives-2' || screen === 'vertical-design' || screen === 'vertical-minimal' || screen === 'relatives' || screen === 'relatives-2'
+  return screen === 'tree' || screen === 'horizontal' || screen === 'vertical' || screen === 'isi-relatives' || screen === 'isi-relatives-2' || screen === 'isi-relatives-minimal' || screen === 'vertical-design' || screen === 'vertical-minimal' || screen === 'relatives' || screen === 'relatives-2'
 }
 
 function defaultMapZoom(screen: MapScreen, initialMapZoom: number) {
-  return screen === 'isi-relatives' || screen === 'isi-relatives-2' || screen === 'vertical-design' || screen === 'vertical-minimal' || screen === 'relatives' || screen === 'relatives-2' ? portraitMapBaseZoom : initialMapZoom
+  return screen === 'isi-relatives' || screen === 'isi-relatives-2' || screen === 'isi-relatives-minimal' || screen === 'vertical-design' || screen === 'vertical-minimal' || screen === 'relatives' || screen === 'relatives-2' ? portraitMapBaseZoom : initialMapZoom
 }
 
 function diagramKey(screen: MapScreen, centerPersonId: string) {

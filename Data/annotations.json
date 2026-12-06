@@ -421,14 +421,19 @@
     {
       "id": "person-media-i337",
       "personId": "I337",
-      "photoIds": [],
+      "photoIds": [
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
+      ],
       "portraitId": "media-i337-artem-avatar"
     },
     {
       "id": "person-media-i221",
       "personId": "I221",
       "photoIds": [
-        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+        "media-unidentified-stara-sil-72df2b564f47bfbd8bb4",
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b"
       ],
       "portraitId": "media-i221-taras-avatar"
     },
@@ -436,7 +441,9 @@
       "id": "person-media-i222",
       "personId": "I222",
       "photoIds": [
-        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+        "media-unidentified-stara-sil-72df2b564f47bfbd8bb4",
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b"
       ],
       "portraitId": "media-i222-ivan-avatar"
     },
@@ -450,7 +457,9 @@
       "id": "person-media-i336",
       "personId": "I336",
       "photoIds": [
-        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i336-oleksandra-avatar"
     },
@@ -496,7 +505,9 @@
       "id": "person-media-photos-i229",
       "personId": "I229",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-6b2d702c04e7"
+        "media-unidentified-stara-ropa-teshcha-6b2d702c04e7",
+        "media-unidentified-stara-sil-55fd14e1846cfad13a82",
+        "media-unidentified-stara-sil-4165b15a8672beb49e41"
       ],
       "portraitId": "media-i229-valentyna-avatar"
     },
@@ -607,7 +618,9 @@
       "id": "person-media-photos-i232",
       "personId": "I232",
       "photoIds": [
-        "media-unidentified-stara-sil-75638e1a174ac8a5483b"
+        "media-unidentified-stara-sil-75638e1a174ac8a5483b",
+        "media-unidentified-stara-sil-19e064fdc6db3d0515f8",
+        "media-unidentified-stara-sil-a27d3c20a361a0b584bd"
       ],
       "portraitId": "media-i232-nataliia-avatar"
     },
@@ -615,7 +628,9 @@
       "id": "person-media-photos-i230",
       "personId": "I230",
       "photoIds": [
-        "media-unidentified-stara-sil-75638e1a174ac8a5483b"
+        "media-unidentified-stara-sil-75638e1a174ac8a5483b",
+        "media-unidentified-stara-sil-19e064fdc6db3d0515f8",
+        "media-unidentified-stara-sil-a27d3c20a361a0b584bd"
       ],
       "portraitId": "media-i230-taras-avatar"
     },
@@ -882,7 +897,8 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-d05e6638ad67",
         "zubenko-selected-20414efa0b1042943268",
-        "media-unidentified-stara-ropa-teshcha-71420e1227dc"
+        "media-unidentified-stara-ropa-teshcha-71420e1227dc",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i215-liubov-avatar"
     },
@@ -914,7 +930,10 @@
         "chapliivka-added-5b919b711b7fc79b41e5",
         "chapliivka-added-b44b408a33225048c505",
         "chapliivka-added-66a3141f324f3e225ff1",
-        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+        "media-unidentified-stara-sil-f2eadd4627deb5f6b4dc",
+        "media-unidentified-stara-sil-39e0c6efc96620b64172",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i216-nataliia-avatar"
     },
@@ -1021,6 +1040,7 @@
       "id": "person-media-i103",
       "personId": "I103",
       "photoIds": [
+        "media-unidentified-stara-sil-6200fd5c036069a1456b",
         "media-unidentified-stara-sil-618340158aa311c24e96",
         "media-unidentified-stara-ropa-teshcha-6b2d702c04e7",
         "media-unidentified-stara-ropa-teshcha-2008fead35b7",
@@ -1028,7 +1048,11 @@
         "media-unidentified-stara-sil-44319c65c9277453d83e",
         "media-unidentified-stara-sil-d4552b2920be69c3f1ca",
         "media-i103-history-photo",
-        "media-chaban-kopeysk-meeting-1954"
+        "media-chaban-kopeysk-meeting-1954",
+        "media-unidentified-stara-ropa-teshcha-6658f56a1701",
+        "media-unidentified-stara-sil-39e0c6efc96620b64172",
+        "media-unidentified-stara-sil-55fd14e1846cfad13a82",
+        "media-unidentified-stara-sil-4165b15a8672beb49e41"
       ],
       "portraitId": "media-i103-diagram-portrait"
     },
@@ -1036,12 +1060,14 @@
       "id": "person-media-i105",
       "personId": "I105",
       "photoIds": [
+        "media-unidentified-stara-ropa-2e7c3995",
         "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
         "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
         "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
         "media-wedding-zemlianska-kravchyk-1946",
         "media-i105-kateryna-photo-1",
-        "media-i105-kateryna-photo-2"
+        "media-i105-kateryna-photo-2",
+        "media-unidentified-stara-ropa-teshcha-f2825affd2f8"
       ],
       "portraitId": "media-i105-kateryna-photo-1"
     },
@@ -1049,6 +1075,7 @@
       "id": "person-media-i179",
       "personId": "I179",
       "photoIds": [
+        "media-unidentified-stara-ropa-2e7c3995",
         "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
         "media-unidentified-stara-ropa-teshcha-a467b6efab3f",
         "media-wedding-zemlianska-kravchyk-1946"
@@ -1109,6 +1136,7 @@
       "id": "person-media-i29",
       "personId": "I29",
       "photoIds": [
+        "media-unidentified-stara-sil-23afa552d32e4cc42646",
         "media-unidentified-stara-sil-618340158aa311c24e96",
         "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
         "media-unidentified-stara-ropa-teshcha-38f9a015c748",
@@ -1154,7 +1182,11 @@
         "media-chabany-havali-kopeysk-1958",
         "media-chaban-kopeysk-meeting-1954",
         "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
-        "i29-kyiv-2026-06-12-f395b5b6231d"
+        "i29-kyiv-2026-06-12-f395b5b6231d",
+        "media-unidentified-stara-ropa-teshcha-b46ffdc0d176",
+        "media-unidentified-stara-sil-daeedf242cef96dcd926",
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i29-avatar"
     },
@@ -1162,6 +1194,7 @@
       "id": "person-media-i52",
       "personId": "I52",
       "photoIds": [
+        "media-unidentified-stara-sil-6200fd5c036069a1456b",
         "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
         "media-unidentified-stara-ropa-teshcha-f739180c5c29",
         "media-unidentified-stara-ropa-teshcha-2008fead35b7",
@@ -1202,7 +1235,10 @@
         "media-unidentified-stara-ropa-teshcha-ce82f909d8de",
         "media-chabany-kopeysk-1961",
         "media-chabany-kopeysk-1965",
-        "media-chabany-havali-kopeysk-1958"
+        "media-chabany-havali-kopeysk-1958",
+        "media-unidentified-stara-ropa-teshcha-cfed7d3b64d0",
+        "media-unidentified-stara-sil-daeedf242cef96dcd926",
+        "media-unidentified-stara-ropa-teshcha-28a17b891910"
       ],
       "portraitId": "media-i34-kopeysk-1961-portrait"
     },
@@ -1243,7 +1279,8 @@
         "media-unidentified-stara-ropa-teshcha-ce82f909d8de",
         "media-chabany-kopeysk-1961",
         "media-chabany-kopeysk-1965",
-        "media-chabany-havali-kopeysk-1958"
+        "media-chabany-havali-kopeysk-1958",
+        "media-unidentified-stara-sil-daeedf242cef96dcd926"
       ],
       "portraitId": "media-i32-kopeysk-1961-portrait"
     },
@@ -1261,7 +1298,8 @@
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
         "media-chabany-kopeysk-1961",
         "media-chabany-kopeysk-1965",
-        "media-i58-daughter-henia-photo"
+        "media-i58-daughter-henia-photo",
+        "media-unidentified-stara-sil-daeedf242cef96dcd926"
       ],
       "portraitId": "media-i58-kopeysk-1961-portrait"
     },
@@ -1279,7 +1317,10 @@
         "media-chabany-kopeysk-1961",
         "media-chabany-havali-kopeysk-1958",
         "media-i104-i53-chabany-photo",
-        "media-chaban-kopeysk-meeting-1954"
+        "media-chaban-kopeysk-meeting-1954",
+        "media-unidentified-stara-ropa-teshcha-cfed7d3b64d0",
+        "media-unidentified-stara-ropa-teshcha-6658f56a1701",
+        "media-unidentified-stara-ropa-teshcha-28a17b891910"
       ],
       "portraitId": "media-i53-chabany-photo-avatar"
     },
@@ -1287,6 +1328,8 @@
       "id": "person-media-i104",
       "personId": "I104",
       "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-e8a5e9ed4b67",
+        "media-unidentified-stara-sil-6200fd5c036069a1456b",
         "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
         "media-unidentified-stara-ropa-teshcha-ec59996ccc27",
         "media-unidentified-stara-ropa-teshcha-81065ad1525f",
@@ -1300,7 +1343,9 @@
         "media-chabany-havali-kopeysk-1958",
         "media-i104-photo-portrait",
         "media-i104-i53-chabany-photo",
-        "media-chaban-kopeysk-meeting-1954"
+        "media-chaban-kopeysk-meeting-1954",
+        "media-unidentified-stara-ropa-teshcha-28a17b891910",
+        "media-unidentified-stara-ropa-teshcha-77c2b050b243"
       ],
       "portraitId": "media-i104-chabany-photo-avatar"
     },
@@ -1355,7 +1400,8 @@
       "id": "person-media-i176",
       "personId": "I176",
       "photoIds": [
-        "media-chabany-havali-kopeysk-1958"
+        "media-chabany-havali-kopeysk-1958",
+        "media-unidentified-stara-ropa-teshcha-b46ffdc0d176"
       ],
       "portraitId": "media-i176-kopeysk-1958-portrait"
     },
@@ -1365,7 +1411,8 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
         "media-unidentified-stara-sil-e7d9c76def309be21875",
-        "media-chabany-havali-kopeysk-1958"
+        "media-chabany-havali-kopeysk-1958",
+        "media-unidentified-stara-ropa-teshcha-f2825affd2f8"
       ],
       "portraitId": "media-i55-kopeysk-1958-portrait"
     },
@@ -1410,7 +1457,9 @@
         "zubenko-wedding-6695f5cee9be961fd06a",
         "zubenko-wedding-d07cea92bbec1fff4af0",
         "zubenko-wedding-fbac8515ceeebb16e18d",
-        "zubenko-wedding-b36edab49675f9b113f2"
+        "zubenko-wedding-b36edab49675f9b113f2",
+        "media-unidentified-stara-sil-f2eadd4627deb5f6b4dc",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -1430,7 +1479,8 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-f739180c5c29",
         "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b"
+        "media-unidentified-stara-ropa-teshcha-d36eb46ed93b",
+        "media-unidentified-stara-sil-13f733f8dcc8fc86b16f"
       ],
       "portraitId": "media-i214-oksana-avatar"
     },
@@ -1648,7 +1698,11 @@
         "chapliivka-added-dc79f4d54f18aa7da485",
         "chapliivka-added-27c832ef95247f712a36",
         "chapliivka-added-4cfabecc4507c5b02de4",
-        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823"
+        "chabany-grandmother-grandchildren-f432a1f74ad2794a9823",
+        "media-unidentified-stara-sil-f2eadd4627deb5f6b4dc",
+        "media-unidentified-stara-sil-39e0c6efc96620b64172",
+        "media-unidentified-stara-sil-72df2b564f47bfbd8bb4",
+        "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b"
       ],
       "portraitId": "media-i1-serhii-avatar"
     },
@@ -1672,6 +1726,20 @@
         "chapliivka-added-21431cd0e09c3fd3ac8c"
       ],
       "portraitId": "media-i4-olha-avatar-2"
+    },
+    {
+      "id": "person-media-i210",
+      "personId": "I210",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-6658f56a1701"
+      ]
+    },
+    {
+      "id": "person-media-i208",
+      "personId": "I208",
+      "photoIds": [
+        "media-unidentified-stara-ropa-teshcha-e99d15624199"
+      ]
     }
   ],
   "placeEnrichments": [
@@ -6979,7 +7047,7 @@
         "height": 735
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко — аватар",
+      "title": "Петро Зубенко — аватар",
       "description": "Фотографію надано власником 05.12.2026.",
       "provenance": [
         {
@@ -7359,7 +7427,7 @@
         "height": 536
       },
       "mimeType": "image/png",
-      "title": "Тадей Пацикевич — аватар",
+      "title": "Тадей Піцикевич — аватар",
       "description": "Фотографію надано власником 04.12.2026.",
       "provenance": [
         {
@@ -7473,7 +7541,7 @@
         "height": 183
       },
       "mimeType": "image/png",
-      "title": "Николай Зубенко — аватар",
+      "title": "Миколай Зубенко — аватар",
       "description": "Фотографію надано власником 04.12.2026.",
       "provenance": [
         {
@@ -8002,7 +8070,7 @@
       "sha256": "fe1636c3925ac5bb5ef37d59b8fa627ac8d93c9efb5b152da354b2f1fe8f6610",
       "mimeType": "image/jpeg",
       "title": "Родина Чабанів",
-      "description": "Чабани: Іван Чабан, Марія Чабан, Богдан Чабан, Наталія Іванівна Чабан, Славко, Михайло Чабан.",
+      "description": "Чабани: Іван Чабан, Марія Чабан, Богдан Чабан, Наталія Іванівна Чабан, Славко, Михайло Чабан.\n1951",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8020,7 +8088,7 @@
       "mimeType": "image/jpeg",
       "title": "Групова фотографія",
       "description": "Наталія Іванівна Чабан внизу, друга зліва.",
-      "photoPlace": "Стара Сіль",
+      "photoPlace": "Богачове",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -8055,7 +8123,7 @@
         "mimeType": "image/jpeg"
       },
       "title": "Весільна фотографія",
-      "description": "1952 рік\nМарія Михайлова Пацикевич і Михайло Ванівський",
+      "description": "1952 рік\nМарія Михайлова Піцикевич і Михайло Ванівський",
       "provenance": [
         {
           "kind": "supplement",
@@ -8144,8 +8212,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-d424de7df77a.jpg",
       "sha256": "800e329a16cbed646056c9ecd57173e67a4336dcbc162b76707829d80e916077",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Алла",
+      "description": "Алла",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8381,7 +8450,7 @@
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
-      "description": "Михайло Чабан\nОля Іванівна Керницька\nІрина Іванівна Керницька\nПетр Зубенко\nОксана Іванівна Керницька\nЛюбов Іванівна Керницька\nІван Керницький\nМарія Степанівна Чабан\nНаталія Іванівна\nНаталія Зубенко\nБогачево, приблизно 1987 рік",
+      "description": "Михайло Чабан\nОля Іванівна Керницька\nІрина Іванівна Керницька\nПетро Зубенко\nОксана Іванівна Керницька\nЛюбов Іванівна Керницька\nІван Керницький\nМарія Степанівна Чабан\nНаталія Іванівна\nНаталія Зубенко\nБогачево, приблизно 1987 рік",
       "photoPlace": "Богачево",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8431,8 +8500,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-28a17b891910.jpg",
       "sha256": "5faa0b7801e61a26ff2125f2b5bc842571973a49d827903e307ca7294c4fbdb4",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Чабан з Михайлом і Семеном Чабанами",
+      "description": "Іван Чабан з Михайлом і Семеном Чабанами",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8496,7 +8566,7 @@
       "sha256": "fe62506e9a04bdc0d3c5fe30a5b40da63a79817b630ac3015b65f42e902d0dae",
       "mimeType": "image/jpeg",
       "title": "Родина Чабанів",
-      "description": "Іван Чабан і Марія Чабан з дітьми.",
+      "description": "Іван Чабан і Марія Чабан з дітьми.\n1947",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8512,8 +8582,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-b46ffdc0d176.jpg",
       "sha256": "dc7b12386b7c2a73f15078b2b0d9639c5c5881fc2405214a2600e3e660d3e38c",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "т. Марія та Наталія Іванівна",
+      "description": "т. Марія та Наталія Іванівна",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8528,7 +8599,7 @@
       "sha256": "c235d71377e2294800afa95f668297f21b0f8375fba1275c7f0b35a20a01dbb1",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
-      "description": "Геня зліва, Антоніна Чабан, Михайло Іванович Пацикевич — чоловік Ганни Чабан, Марія Степ, Марія Чабан і Іван Чабан, Іван Землянський з донькою Марією Кравчик.\nПосередині: Ганна Іллівна Чабан, Ілля Степ Чабан з жінкою Марією Іванівною Чабан, Кася Земнянська, Михайло Чабан.",
+      "description": "Геня зліва, Антоніна Чабан, Михайло Іванович Піцикевич — чоловік Ганни Чабан, Марія Степ, Марія Чабан і Іван Чабан, Іван Землянський з донькою Марією Кравчик.\nПосередині: Ганна Іллівна Чабан, Ілля Степ Чабан з жінкою Марією Іванівною Чабан, Кася Земнянська, Михайло Чабан.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -8544,7 +8615,7 @@
       "sha256": "51167afbdb68d393e650224742507aeb665ed6eafa7d52c55cfb9f136df06953",
       "mimeType": "image/jpeg",
       "title": "Весілля Михайла і Стефанії",
-      "description": "Весілля: Михайло Ілліч Чабан і Стефанія Іванівна Кудли. Праворуч від молодих — Ілля Чабан, ліворуч — Броніслава. Зверху — Катерина Іллівна Чабан і Іван Землянський з дитиною; праворуч на фото — Марія Михайлова Пацикевич з чоловіком Михайлом Ванівським.",
+      "description": "Весілля: Михайло Ілліч Чабан і Стефанія Іванівна Кудли. Праворуч від молодих — Ілля Чабан, ліворуч — Броніслава. Зверху — Катерина Іллівна Чабан і Іван Землянський з дитиною; праворуч на фото — Марія Михайлова Піцикевич з чоловіком Михайлом Ванівським.\n1947",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8611,8 +8682,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-e8a5e9ed4b67.jpg",
       "sha256": "4d7b1c887ee9f9bc5900beed363071c7dfe05a64ae1ea2df453f63daea6ed509",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Михайло Чабан",
+      "description": "Михайло Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8626,8 +8698,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-cfed7d3b64d0.jpg",
       "sha256": "2b7a6f60cfa80fb76e5b1bf0012d6586459f692a73b7c2ec5def10a8805f56fa",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Фотографія від 20.07.1957",
+      "description": "20.07.1957",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8690,8 +8763,8 @@
       "path": "assets/photos/Стара-Сіль/Родина-Пацикевичів-і-Ванівських-14cd2646.jpg",
       "sha256": "c21f67b16cfb23bb5bc27844d1fd000490c2c5f368f8f6661320238626f90276",
       "mimeType": "image/jpeg",
-      "title": "Родина Пацикевичів і Ванівських",
-      "description": "Сидять: Ганна Іллівна Чабан і Михайло Іванович Пацикевич з онуком; онук — Іван Ванівський. Зверху Марія Михайлова Пацикевич і Михайло Ванівський.",
+      "title": "Родина Піцикевичів і Ванівських",
+      "description": "Сидять: Ганна Іллівна Чабан і Михайло Іванович Піцикевич з онуком; онук — Іван Ванівський. Зверху Марія Михайлова Піцикевич і Михайло Ванівський.",
       "photoPlace": "Гребінки",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8707,8 +8780,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-6658f56a1701.jpg",
       "sha256": "82762a2799bc60251f38ddd219a45558017882696cc2e966aaa3b429370002bd",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ярослав Чабан, Ольга Миколавна Гаваль та Семен Чабан",
+      "description": "Ярослав Чабан, Ольга Миколавна Гаваль та Семен Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8723,7 +8797,7 @@
       "sha256": "3219c367f2e20fa21f053b5b0571e4d5d18bcbf426767ef74b7029687e40a6c3",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
-      "description": "Посередині Марія Іванівна Чабан, над нею Наталія Іванівна Чабан, праворуч Михайло Чабан з Стефанією, Ганя Кудла, ліворуч хресна мама Семена Тоня Бачинська. Діти: ліворуч Роман Чабан, Лесин брат, Семен Чабан, праворуч Славко.",
+      "description": "Посередині Марія Іванівна Чабан, над нею Наталія Іванівна Чабан, праворуч Михайло Чабан з Стефанією, Ганя Кудла, ліворуч хресна мама Семена Тоня Бачинська. Діти: ліворуч Роман Чабан, Лесин брат, Семен Чабан, праворуч Славко.\n1957",
       "photoPlace": "Копейськ",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -8807,8 +8881,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-f2825affd2f8.jpg",
       "sha256": "90b9c73d563fafd7db9da39b178df293c3e025383a860f114a61b60d17e71df3",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Сестри Катерина та Стефанія Чабан",
+      "description": "Сестри Катерина Іллівна Чабан та Стефанія Іллівна Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8822,8 +8897,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-e99d15624199.jpg",
       "sha256": "0408a8fcb96f9be62efd4bbef442d3737fbff449c02c2681d06ec2c071df3859",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Піцикевичі",
+      "description": "Івась, Богданко та Леся Тадеївна Піцикевич",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8837,8 +8913,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-77c2b050b243.jpg",
       "sha256": "84ba7646e8b681ea21dbc2ba9c0dfc1a487c5d7562309e95e8a93b86e0afc24e",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Гавалі та Михайло Чабан",
+      "description": "Гавалі та Михайло Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8886,8 +8963,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-1762b7cdd2ae.jpg",
       "sha256": "94dd082e146beeca8a41fc1ead2307177f9db8823236bba3e83fbed79398e673",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Піцекевичі",
+      "description": "Піцекевичі",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -9303,8 +9381,8 @@
       "sha256": "aff2b10d7c6bf92a867794d288a5b3bca3fdd14962f84b149938ea5fe86dd7e6",
       "mimeType": "image/jpeg",
       "title": "Сімейний портрет",
-      "description": "1. Де зроблена фотографія\nНапис на клеймі, найімовірніше, такий:\n\nW. SELINGER\nFOTOGRAF\nBORYSŁAW\n\nТобто фотограф В. Зелінгер (Селінгер), місто Борислав, нинішня Львівська область.\n\nУ польському антикварному каталозі я знайшов іншу фотографію з таким самим підписом фотографа. Її орієнтовно датують 1920-ми роками.\nOneBid+1\n\n2. Коли зроблена фотографія\nЗа зачісками, фасоном жіночої сукні, чоловічим костюмом, комірцем та вусами я б датував знімок так:\nПеріод: 1910–1925 роки\nНайімовірніше: близько 1915–1920 року\nВік чоловіка: 25–35 років\nВік жінки: 20–28 років\nТип фотографії: постановочний сімейний портрет\nФотограф: W. Selinger\n\nПричому знайшлася згадка про фотографії W. Selinger у польському журналі нафтової промисловості ROPA ще за 1911 рік. Отже, фотограф працював у Бориславі вже за часів Австро-Угорщини.",
-      "photoPlace": "Борислав (імовірно)",
+      "description": "Іван Землянський і Катерина Іллівна Чабан.\n\n1. Де зроблена фотографія\nНапис на клеймі, найімовірніше, такий:\n\nW. SELINGER\nFOTOGRAF\nBORYSŁAW\n\nТобто фотограф В. Зелінгер (Селінгер), місто Борислав, нинішня Львівська область.\n\nУ польському антикварному каталозі я знайшов іншу фотографію з таким самим підписом фотографа. Її орієнтовно датують 1920-ми роками.\nOneBid+1\n\n2. Коли зроблена фотографія\nЗа зачісками, фасоном жіночої сукні, чоловічим костюмом, комірцем та вусами я б датував знімок так:\nПеріод: 1910–1925 роки\nНайімовірніше: близько 1915–1920 року\nВік чоловіка: 25–35 років\nВік жінки: 20–28 років\nТип фотографії: постановочний сімейний портрет\nФотограф: W. Selinger\n\nПричому знайшлася згадка про фотографії W. Selinger у польському журналі нафтової промисловості ROPA ще за 1911 рік. Отже, фотограф працював у Бориславі вже за часів Австро-Угорщини.",
+      "photoPlace": "Борислав",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -9454,8 +9532,8 @@
         "path": "assets/photos/Стара-Сіль/ванівські-пацикевичі-спільне-фото.png",
         "mimeType": "image/png"
       },
-      "title": "Ванівські та Пацикевичі — спільна фотографія",
-      "description": "Зверху: Ванівський Михайло Ванівкська (Пацикевич) Марія Михайлівна\nПацикевич Михайло Пацикевич і (Чабан) Ганна Іллівна\nдід Іван Піцикевич (помер в Томській області)",
+      "title": "Ванівські та Піцикевичі — спільна фотографія",
+      "description": "Зверху: Ванівський Михайло Ванівкська (Піцикевич) Марія Михайлівна\nПіцикевич Михайло Піцикевич і (Чабан) Ганна Іллівна\nдід Іван Піцикевич (помер в Томській області)",
       "provenance": [
         {
           "kind": "supplement",
@@ -9520,7 +9598,7 @@
         "path": "assets/photos/Аватарки/i178-михайло-пацикевич-аватар.png",
         "mimeType": "image/png"
       },
-      "title": "Михайло Іванович Пацикевич — аватарка",
+      "title": "Михайло Іванович Піцикевич — аватарка",
       "description": "Портрет для аватарки надано власником.",
       "provenance": [
         {
@@ -9566,8 +9644,8 @@
         "path": "assets/photos/Стара-Сіль/Чабани/ганна-чабан-михайло-пацикевич.png",
         "mimeType": "image/png"
       },
-      "title": "Ганна Іллівна Чабан та Михайло Іванович Пацикевич",
-      "description": "Ганна Іллівна Чабан та Михайло Іванович Пацикевич.",
+      "title": "Ганна Іллівна Чабан та Михайло Іванович Піцикевич",
+      "description": "Ганна Іллівна Чабан та Михайло Іванович Піцикевич.",
       "provenance": [
         {
           "kind": "supplement",
@@ -11432,7 +11510,7 @@
         "path": "assets/photos/Аватарки/пацикевич-марій-i205-аватар.png",
         "mimeType": "image/png"
       },
-      "title": "Марія Михайлова Пацикевич — аватар",
+      "title": "Марія Михайлова Піцикевич — аватар",
       "description": "Фотографію надано власником 20.11.2026.",
       "provenance": [
         {
@@ -14134,7 +14212,7 @@
       "sha256": "a8d5d955095478b523c2c695e8beeb1bac82e4bb476b7b8d211f7530f1ed7147",
       "mimeType": "image/jpeg",
       "title": "Подруга по пологовому будинку",
-      "description": "Подруга Наталії Іванівни Чабан по пологовому будинку. На шиї вісьорок з бісеру, який їй дала поносити Марія Михайлова Пацикевич перед виселенням, а після подарувала.",
+      "description": "Подруга Наталії Іванівни Чабан по пологовому будинку. На шиї вісьорок з бісеру, який їй дала поносити Марія Михайлова Піцикевич перед виселенням, а після подарувала.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -14538,7 +14616,7 @@
       "sha256": "5fc95603fb057d515f372eac28ec79fc3b3e005e4d41893d63c0c7481a79ce1a",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
-      "description": "Тадей Пацикевич і Ольга.",
+      "description": "Тадей Піцикевич і Ольга.",
       "photoPlace": "Гребінки",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -14924,8 +15002,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-55fd14e1846cfad13a82.jpg",
       "sha256": "55fd14e1846cfad13a8274aa6b7f7ef5d540a2c105c36987c37eb0c74f9f6d6f",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ярослав Чабан і Валентина",
+      "description": "Ярослав Чабан і Валентина. 1967 рік.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14939,8 +15018,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-4165b15a8672beb49e41.jpg",
       "sha256": "4165b15a8672beb49e41489f03cf23068c6201361edecfd06bfd2161fc680dfe",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ярослав Чабан і Валентина",
+      "description": "Ярослав Чабан і Валентина. 1967 рік.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -15245,8 +15325,10 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-daeedf242cef96dcd926.jpg",
       "sha256": "daeedf242cef96dcd926a718baafefbc0598d94640d337af166469b503bcebba",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Чабани, Челябінськ, 1958",
+      "description": "Наталія Іванівна, Іван Чабан, Марія Чабан, Марія Степанівна Чабан.\n1958",
+      "photoPlace": "Челябінськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -15529,7 +15611,7 @@
       "sha256": "6200fd5c036069a1456b19fa27019a532be5df0578aa9e19b0ff006af31d0d2d",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
-      "description": "Наталія Іванівна Чабан з братами.",
+      "description": "Наталія Іванівна Чабан з братами: Богдан Чабан, Михайло Чабан і Ярослав Чабан.",
       "photoPlace": "Копейськ",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -15620,7 +15702,7 @@
       },
       "mimeType": "image/png",
       "title": "Шкільний табель успішності, 1964–1965 навчальний рік",
-      "description": "Николай Зубенко.",
+      "description": "Миколай Зубенко.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15639,7 +15721,7 @@
       },
       "mimeType": "image/png",
       "title": "Шкільний табель успішності, 1963–1964 навчальний рік",
-      "description": "Николай Зубенко.",
+      "description": "Миколай Зубенко.",
       "provenance": [
         {
           "kind": "supplement",
@@ -15874,7 +15956,7 @@
       },
       "mimeType": "image/png",
       "title": "Родинна фотографія",
-      "description": "Хрещений Міша Грибань, його сестра Наташа Грибань, його дружина Катя, Оксана Грибань і Петр Зубенко.",
+      "description": "Хрещений Міша Грибань, його сестра Наташа Грибань, його дружина Катя, Оксана Грибань і Петро Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15894,7 +15976,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15914,7 +15996,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15934,7 +16016,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15954,7 +16036,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15974,7 +16056,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -15994,7 +16076,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16014,7 +16096,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16034,7 +16116,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16054,7 +16136,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16094,7 +16176,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16114,7 +16196,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16134,7 +16216,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16153,7 +16235,7 @@
         "height": 1479
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко",
+      "title": "Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16173,7 +16255,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Петр Зубенко.",
+      "description": "На фото: Петро Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16193,7 +16275,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Петр Зубенко.",
+      "description": "На фото: Петро Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16212,7 +16294,7 @@
         "height": 1469
       },
       "mimeType": "image/png",
-      "title": "Николай Зубенко",
+      "title": "Миколай Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16349,7 +16431,7 @@
         "height": 1452
       },
       "mimeType": "image/png",
-      "title": "Маглен Толік, Таня і Петр Зубенко",
+      "title": "Маглен Толік, Таня і Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16388,7 +16470,7 @@
         "height": 1073
       },
       "mimeType": "image/png",
-      "title": "Николай Зубенко",
+      "title": "Миколай Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16502,7 +16584,7 @@
         "height": 1036
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко і Вера Данченко",
+      "title": "Петро Зубенко і Вера Данченко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16616,7 +16698,7 @@
         "height": 1542
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко",
+      "title": "Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16694,7 +16776,7 @@
         "height": 1535
       },
       "mimeType": "image/png",
-      "title": "Ольга Дейкало, Яков Зубенко і Николай Зубенко",
+      "title": "Ольга Дейкало, Яков Зубенко і Миколай Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16733,7 +16815,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "На фото: Петр Зубенко, Ірина Іванівна Керницька.",
+      "description": "На фото: Петро Зубенко, Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -16776,7 +16858,7 @@
       },
       "mimeType": "image/png",
       "title": "1 клас",
-      "description": "У другому ряду крайній зліва — Петр Зубенко.",
+      "description": "У другому ряду крайній зліва — Петро Зубенко.",
       "photoPlace": "Чапліївка",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
@@ -16875,7 +16957,7 @@
         "height": 1538
       },
       "mimeType": "image/png",
-      "title": "Ольга Дейкало, Николай Зубенко і Яков Зубенко",
+      "title": "Ольга Дейкало, Миколай Зубенко і Яков Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -16914,7 +16996,7 @@
         "height": 1472
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко",
+      "title": "Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17121,7 +17203,7 @@
         "mimeType": "image/png"
       },
       "title": "Вчителі з дітьми",
-      "description": "Вчителька з Танею Пелипенко на руках. Іван Савович Пилипенко з Магленом на руках. Вчителька англійської мови — на руках Петр Зубенко. Іван Савович Пилипенко та вчителька англійської мови — чоловік і дружина.",
+      "description": "Вчителька з Танею Пелипенко на руках. Іван Савович Пилипенко з Магленом на руках. Вчителька англійської мови — на руках Петро Зубенко. Іван Савович Пилипенко та вчителька англійської мови — чоловік і дружина.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17145,7 +17227,7 @@
         "mimeType": "image/png"
       },
       "title": "Групова фотографія",
-      "description": "Перший ряд: 3-тя зліва — Саша Петрівна Декало, 4-та зліва — її дочка Вера; 1-й справа — Яков Зубенко, 2-й справа — Петр Зубенко.\nТретій ряд: 1-ша справа — Ольга Дейкало.",
+      "description": "Перший ряд: 3-тя зліва — Саша Петрівна Декало, 4-та зліва — її дочка Вера; 1-й справа — Яков Зубенко, 2-й справа — Петро Зубенко.\nТретій ряд: 1-ша справа — Ольга Дейкало.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17169,7 +17251,7 @@
         "mimeType": "image/png"
       },
       "title": "Родинна фотографія",
-      "description": "Петр Зубенко і його крестний Міша Грибань з дочкою Оксаною Грибань.",
+      "description": "Петро Зубенко і його крестний Міша Грибань з дочкою Оксаною Грибань.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17262,7 +17344,7 @@
         "path": "assets/photos/Чапліївка/chapliivka-added-5d45baee92c1d594502c.png",
         "mimeType": "image/png"
       },
-      "title": "Петр Зубенко",
+      "title": "Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17285,7 +17367,7 @@
         "path": "assets/photos/Чапліївка/chapliivka-added-1549a54c4806fbe130d1.png",
         "mimeType": "image/png"
       },
-      "title": "Петр Зубенко",
+      "title": "Петро Зубенко",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17309,7 +17391,7 @@
         "mimeType": "image/png"
       },
       "title": "Одруження Петра Зубенка й Ірини Іванівни Керницької",
-      "description": "Петр Зубенко, Ірина Іванівна Керницька, Галка Данченко, Наташа Дейкало (Сергієнко) і Саша Латюк з Смели (одногрупник).",
+      "description": "Петро Зубенко, Ірина Іванівна Керницька, Галка Данченко, Наташа Дейкало (Сергієнко) і Саша Латюк з Смели (одногрупник).",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17348,7 +17430,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Петр Зубенко.",
+      "description": "На фото: Петро Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17368,7 +17450,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Ірина Іванівна Керницька, Николай Зубенко.\n\nТома.",
+      "description": "На фото: Ірина Іванівна Керницька, Миколай Зубенко.\n\nТома.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17388,7 +17470,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17428,7 +17510,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.",
+      "description": "На фото: Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17467,7 +17549,7 @@
         "height": 1013
       },
       "mimeType": "image/png",
-      "title": "Тетя Вера, Петр Зубенко, Ірина Іванівна Керницька, Николай Зубенко, т. Тома",
+      "title": "Тетя Вера, Петро Зубенко, Ірина Іванівна Керницька, Миколай Зубенко, т. Тома",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17587,7 +17669,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Ірина Іванівна Керницька, Николай Зубенко.",
+      "description": "На фото: Ірина Іванівна Керницька, Миколай Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17645,7 +17727,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко, Яков Зубенко.\n\nТома.",
+      "description": "На фото: Миколай Зубенко, Яков Зубенко.\n\nТома.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17665,7 +17747,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.\n\nЗубенко Валера.",
+      "description": "На фото: Миколай Зубенко.\n\nЗубенко Валера.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17685,7 +17767,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко, Яков Зубенко.",
+      "description": "На фото: Миколай Зубенко, Яков Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -17745,7 +17827,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Петр Зубенко.",
+      "description": "На фото: Петро Зубенко.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -18125,7 +18207,7 @@
       },
       "mimeType": "image/png",
       "title": "",
-      "description": "На фото: Николай Зубенко.\n\nТома.",
+      "description": "На фото: Миколай Зубенко.\n\nТома.",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
@@ -18216,7 +18298,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18239,7 +18321,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18262,7 +18344,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18285,7 +18367,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18308,7 +18390,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18331,7 +18413,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18354,7 +18436,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька. Толік Лапада.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька. Толік Лапада.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18377,7 +18459,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.\nТолік Лапада і Петр Зубенко.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.\nТолік Лапада і Петро Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18400,7 +18482,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18423,7 +18505,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька. Ольга Дейкало і Наталія Іванівна Чабан.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька. Ольга Дейкало і Наталія Іванівна Чабан.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18446,7 +18528,7 @@
       },
       "mimeType": "image/png",
       "title": "Одруження",
-      "description": "Петр Зубенко і Ірина Іванівна Керницька.",
+      "description": "Петро Зубенко і Ірина Іванівна Керницька.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18563,7 +18645,7 @@
       },
       "mimeType": "image/png",
       "title": "Родинна фотографія",
-      "description": "Петр Зубенко, Наталія Зубенко, Ірина Іванівна Керницька і Сегрій Зубенко.",
+      "description": "Петро Зубенко, Наталія Зубенко, Ірина Іванівна Керницька і Сегрій Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18609,8 +18691,8 @@
         "height": 1493
       },
       "mimeType": "image/png",
-      "title": "Петр Зубенко",
-      "description": "Петр Зубенко.",
+      "title": "Петро Зубенко",
+      "description": "Петро Зубенко.",
       "photoPlace": "Крим",
       "photoCategories": [
         "zubenko-selected"
@@ -18634,7 +18716,7 @@
       },
       "mimeType": "image/png",
       "title": "Крим Родинна фотографія",
-      "description": "Петр Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
+      "description": "Петро Зубенко, Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
       "photoCategories": [
         "zubenko-selected"
       ],
@@ -18734,8 +18816,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-f2eadd4627deb5f6b4dc.jpg",
       "sha256": "f2eadd4627deb5f6b4dc780e668851f584722df3fc3fe5c6173c1bf2ec165328",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ірина Іванівна Керницька, Наталія Зубенко та Сегрій Зубенко",
+      "description": "Ірина Іванівна Керницька, Наталія Зубенко та Сегрій Зубенко",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -18749,8 +18832,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-39e0c6efc96620b64172.jpg",
       "sha256": "39e0c6efc96620b641727493e39eea4689500e955755826339a6913b97b4335a",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Ярослав Чабан, Наталія Зубенко та Сегрій Зубенко",
+      "description": "Ярослав Чабан, Наталія Зубенко та Сегрій Зубенко",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -18764,8 +18848,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-23afa552d32e4cc42646.jpg",
       "sha256": "23afa552d32e4cc42646d0befecdf327c6f8b4a82bdcd1922d161e3e678232fa",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Наталія Іванівна Чабан",
+      "description": "Наталія Іванівна Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -18865,42 +18950,13 @@
       ]
     },
     {
-      "id": "media-unidentified-stara-sil-3de3fe1639b41cb87d93",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-3de3fe1639b41cb87d93.jpg",
-      "sha256": "3de3fe1639b41cb87d93050eb0ff1630becf333877ba52562a25963af1d1909a",
-      "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "C:/Users/kievo/AppData/Local/Temp/codex-clipboard-cee3d924-fdb8-4258-8e94-68fdf20ea2c5.jpg",
-          "entryId": "media-unidentified-stara-sil-3de3fe1639b41cb87d93"
-        }
-      ]
-    },
-    {
-      "id": "media-unidentified-stara-sil-46a7af2488a603b2725c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-46a7af2488a603b2725c.jpg",
-      "sha256": "46a7af2488a603b2725cd7dd6e4831b7ab85e973215fc83feda2e04193fdf7a9",
-      "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "C:/Users/kievo/AppData/Local/Temp/codex-clipboard-76fde7f5-35a6-4117-93b1-e6abc780ada7.jpg",
-          "entryId": "media-unidentified-stara-sil-46a7af2488a603b2725c"
-        }
-      ]
-    },
-    {
       "id": "media-unidentified-stara-sil-19e064fdc6db3d0515f8",
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-19e064fdc6db3d0515f8.jpg",
       "sha256": "19e064fdc6db3d0515f8c97f9938856b07603877cb6fb96d72b16811429d3b93",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля Тараса Чабана і Наталії",
+      "description": "Весілля: Тарас Чабан і Наталія.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -18929,8 +18985,9 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-a27d3c20a361a0b584bd.jpg",
       "sha256": "a27d3c20a361a0b584bdc3ce8ab89b2cd53c2e677f2b003c60ed89284e4c0ed9",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Весілля Тараса Чабана і Наталії",
+      "description": "Весілля: Тарас Чабан і Наталія.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -19184,8 +19241,10 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-72df2b564f47bfbd8bb4.jpg",
       "sha256": "72df2b564f47bfbd8bb4616e4f0aac4c3ad79cf15da386debbfb80373e51c2c8",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Іван Корой, Тарас Корой та Сегрій Зубенко",
+      "description": "Іван Корой, Тарас Корой та Сегрій Зубенко.",
+      "photoPlace": "Ватутіне",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -19199,8 +19258,8 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-13f733f8dcc8fc86b16f.jpg",
       "sha256": "13f733f8dcc8fc86b16fa893048c80a91d9baa7aa36a05d627a3d07a7d854c6d",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Сімейна фотографія",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -19214,8 +19273,10 @@
       "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-14bf4a5c39e6d9fce39b.jpg",
       "sha256": "14bf4a5c39e6d9fce39bfa645256e707bd34db8b4983a692abc5dd652516f9bb",
       "mimeType": "image/jpeg",
-      "title": "Фотографія без опису",
-      "unidentifiedPhotoBranch": "kernytski",
+      "title": "Бабуся з онуками",
+      "description": "Бабуся з онуками. Січень 2007 року.",
+      "photoPlace": "Київ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",

@@ -34,10 +34,14 @@ it('handles empty collections', () => {
 
 it('uses the people linked to a photo to distinguish identical names', () => {
   const family = familyDataSchema.parse(familyData)
+  const name = family.claims.find(claim => claim.field === 'name' && claim.target.id === 'I2' && claim.isPrimary)!
+  const otherName = family.claims.find(claim => claim.field === 'name' && claim.target.id === 'I45' && claim.isPrimary)!
+  if (name.field !== 'name' || otherName.field !== 'name') throw new Error('Expected names')
+  otherName.value = structuredClone(name.value)
   const photo = collectFamilyPhotos(family).find(item => item.media.id === 'media-unidentified-stara-ropa-teshcha-71420e1227dc')!
   const match = photoPersonMentionMatcher(family)
-  expect(match('Петр Зубенко', photo.personIds)).toEqual([{ text: 'Петр Зубенко', personId: 'I2' }])
-  expect(match('Петр Зубенко')).toEqual([{ text: 'Петр Зубенко' }])
+  expect(match('Петро Зубенко', photo.personIds)).toEqual([{ text: 'Петро Зубенко', personId: 'I2' }])
+  expect(match('Петро Зубенко')).toEqual([{ text: 'Петро Зубенко' }])
   const caption = photoCollectionCaption(photo)
   expect(caption.dates).toEqual(['Богачево, приблизно 1987 рік'])
   expect(caption.descriptions[0]).not.toContain('1987')
@@ -49,10 +53,13 @@ it('links each identified person in the Vanivski and Patsykevychi photo caption'
   const links = photoPersonMentionMatcher(family)(description).filter(part => part.personId)
   expect(links).toEqual([
     { text: 'Ванівський Михайло', personId: 'I206' },
-    { text: 'Ванівкська (Пацикевич) Марія Михайлівна', personId: 'I205' },
-    { text: 'Пацикевич Михайло Пацикевич', personId: 'I178' },
+    { text: 'Ванівкська (Піцикевич) Марія Михайлівна', personId: 'I205' },
+    { text: 'Піцикевич Михайло Піцикевич', personId: 'I178' },
     { text: '(Чабан) Ганна Іллівна', personId: 'I106' },
   ])
+  const match = photoPersonMentionMatcher(family)
+  expect(match('Ванівкська (Пацикевич) Марія Михайлівна')).toEqual([{ text: 'Ванівкська (Пацикевич) Марія Михайлівна', personId: 'I205' }])
+  expect(match('Пацикевич Михайло Пацикевич')).toEqual([{ text: 'Пацикевич Михайло Пацикевич', personId: 'I178' }])
 })
 
 it('omits repeated titles while preserving additional description, with or without a year', () => {
@@ -104,7 +111,7 @@ it('links corrected names in photo captions to their profiles', () => {
   const family = familyDataSchema.parse(familyData)
   const match = photoPersonMentionMatcher(family)
   const expected = [
-    ['Марія Михайлова Пацикевич', 'I205'],
+    ['Марія Михайлова Піцикевич', 'I205'],
     ['Антоніною Землянською', 'I265'],
     ['Марія Землянська', 'I287'],
     ['Ольга Землянська', 'I285'],
@@ -115,6 +122,18 @@ it('links corrected names in photo captions to their profiles', () => {
     expect(match(name, [id])).toContainEqual({ text: name, personId: id })
   }
   expect(match('Тетяна', ['I237'])).toEqual([{ text: 'Тетяна', personId: 'I237' }])
+})
+
+it('links the updated names of Petro and Mykolai in their photo captions', () => {
+  const family = familyDataSchema.parse(familyData)
+  const match = photoPersonMentionMatcher(family)
+  const expected = [['Петро Зубенко', 'I2'], ['Миколай Зубенко', 'I27']] as const
+  for (const [name, id] of expected) {
+    const captions = collectFamilyPhotos(family).filter(photo => photo.personIds.includes(id))
+      .flatMap(photo => [photo.media.title, ...photo.descriptions].filter(text => text.includes(name)).map(text => ({ text, personIds: photo.personIds })))
+    expect(captions.length).toBeGreaterThan(0)
+    for (const caption of captions) expect(match(caption.text, caption.personIds)).toContainEqual({ text: name, personId: id })
+  }
 })
 
 it('only includes explicitly marked unlinked photos for the selected family, without duplicates', () => {
@@ -147,7 +166,7 @@ it('honors an explicit gallery branch for a photo linked across families', () =>
 it('keeps the selected photos of Petro and Iryna out of Stara Sil', () => {
   const family = familyDataSchema.parse(familyData)
   const photos = family.media.filter(media => media.photoCategories?.includes('zubenko-selected')
-    && media.description?.includes('Петр Зубенко') && media.description.includes('Ірина Іванівна Керницька'))
+    && media.description?.includes('Петро Зубенко') && media.description.includes('Ірина Іванівна Керницька'))
   expect(photos.length).toBeGreaterThan(0)
   const staraSil = new Set(collectFamilyPhotos(family, 'kernytski').map(photo => photo.media.id))
   const selected = new Set(collectFamilyPhotos(family, 'zubenko-selected').map(photo => photo.media.id))

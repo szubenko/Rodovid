@@ -7788,7 +7788,7 @@
         "height": 316
       },
       "mimeType": "image/png",
-      "title": "Николай Заприса — аватар",
+      "title": "Миколай Заприса — аватар",
       "description": "Фотографію надано власником 03.12.2026.",
       "provenance": [
         {
@@ -15740,7 +15740,7 @@
       },
       "mimeType": "image/png",
       "title": "Родинна фотографія",
-      "description": "Верхній ряд: дві дочки та дружина сина.\nСередній ряд: Николай Заприса, його дружина і син.\nТретій ряд: внуки.\nОдеса, приблизно 1969 рік",
+      "description": "Верхній ряд: дві дочки та дружина сина.\nСередній ряд: Миколай Заприса, його дружина і син.\nТретій ряд: внуки.\nОдеса, приблизно 1969 рік",
       "photoPlace": "Одеса",
       "identifiedPhotoBranch": "zubenko",
       "provenance": [
@@ -20096,22 +20096,6 @@
   "memories": [],
   "memoryFiles": [
     {
-      "id": "memory-i51-kernytskyi-roman",
-      "personIds": [
-        "I51"
-      ],
-      "title": "Біографія: Роман Керницький",
-      "mediaIds": [],
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "Data/memories/stara-sil/kernytskyi-roman-i51.md",
-          "entryId": "memory-i51-kernytskyi-roman"
-        }
-      ],
-      "markdownFile": "memories/stara-sil/kernytskyi-roman-i51.md"
-    },
-    {
       "id": "memory-i71-deikalo-war",
       "personIds": [
         "I71"
@@ -20212,22 +20196,6 @@
         }
       ],
       "markdownFile": "memories/chapliivka/chapliivka-zubenko-family.md"
-    },
-    {
-      "id": "biography-i50-kernytskyi-mykhailo",
-      "personIds": [
-        "I50"
-      ],
-      "title": "Біографія: Михайло Керницький",
-      "mediaIds": [],
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "Data/memories/stara-sil/kernytskyi-mykhailo-i50-biography.md",
-          "entryId": "biography-i50-kernytskyi-mykhailo"
-        }
-      ],
-      "markdownFile": "memories/stara-sil/kernytskyi-mykhailo-i50-biography.md"
     },
     {
       "id": "biography-i29-chaban-nataliia",

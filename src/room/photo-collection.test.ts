@@ -136,6 +136,14 @@ it('links the updated names of Petro and Mykolai in their photo captions', () =>
   }
 })
 
+it('links the corrected and former caption names of Mykolai Zaprysa', () => {
+  const family = familyDataSchema.parse(familyData)
+  const match = photoPersonMentionMatcher(family)
+  for (const name of ['Миколай Заприса', 'Николай Заприса']) {
+    expect(match(name, ['I80'])).toContainEqual({ text: name, personId: 'I80' })
+  }
+})
+
 it('only includes explicitly marked unlinked photos for the selected family, without duplicates', () => {
   const family = familyDataSchema.parse(fixture)
   const original = family.media.find(item => item.id === 'media-photo')!

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-06-7-reviewed-merged",
+  "dataVersion": "2026-12-06-8-reviewed-merged",
   "title": "Родовід Зубенків і Дейкалів",
   "homePersonId": "I1",
   "personHeadingNames": {
@@ -137,6 +137,9 @@
       "Наталія Іванівна Чабан",
       "Чабан Наталія Іванівна",
       "Наталі Іванівни Чабан"
+    ],
+    "I80": [
+      "Николай Заприса"
     ]
   },
   "initialGenerations": 11,

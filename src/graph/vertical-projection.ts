@@ -11,6 +11,7 @@ export type VerticalProjectionOptions = ProjectionOptions & {
   expandedChildPersonIds?: readonly string[]
   expandedHalfSiblingParentIds?: readonly string[]
   expandedSiblingPersonIds?: readonly string[]; collapsedAncestorPersonIds?: readonly string[]
+  collapsedPersonIds?: readonly string[]
 }
 const token = (id: string) => `${id.length}:${id}`
 
@@ -106,6 +107,7 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
   if (!Number.isInteger(budget) || budget < 1 || budget > 10000) throw new RangeError('Invalid appearance budget')
   const collapsed = new Set(options.collapsedAppearanceIds)
   const collapsedPeople = new Set(options.collapsedAncestorPersonIds)
+  const collapsedPersonIds = new Set(options.collapsedPersonIds)
   const blockedParents = new Set<string>()
   const root: RelativeAppearance = {
     appearanceId: `appearance-${token(center)}`, personId: center, generation: 0, lane: 'center', ring: 0,
@@ -122,7 +124,7 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
     }
     if (child.ring + 1 >= generations) continue
     for (const [slotIndex, parent] of parents.entries()) {
-      if (people.has(parent.personId)) continue
+      if (people.has(parent.personId) || collapsedPersonIds.has(parent.personId)) continue
       if (people.size >= budget) { truncated = true; continue }
       const node: RelativeAppearance = {
         appearanceId: `${child.appearanceId}-parents-${token(parent.relationshipId)}`,
@@ -164,7 +166,7 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
       ? (graph.neighbors.get(owner.personId) ?? []).filter(link => link.direction === 'children' && !coveredChildren.has(link.personId)).map(link => link.personId) : []
     if (!showSpouses && groups.every(group => !group.children.length) && !directChildren.length) continue
     const add = (id: string, generation: number, lane: RelativeAppearance['lane'], spouseOf?: string) => {
-      if (people.has(id)) return
+      if (people.has(id) || collapsedPersonIds.has(id)) return
       if (people.size >= budget) { truncated = true; return }
       const node: RelativeAppearance = {
         appearanceId: `appearance-sibling-${token(id)}`, personId: id, generation, lane, ring: Math.abs(generation),

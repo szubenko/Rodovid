@@ -15,6 +15,7 @@ const mapSettings = z.object({
   expandedSiblingIds: z.array(z.string()).optional(),
   collapsedSiblingIds: z.array(z.string()).optional(),
   collapsedAncestorIds: z.array(z.string()).optional(),
+  expandedPersonIds: z.array(z.string()).optional(),
 })
 const view = z.object({
   screen: z.enum([...mapScreen.options, 'person', 'photos', 'missing']),

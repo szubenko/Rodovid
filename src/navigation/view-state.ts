@@ -13,6 +13,7 @@ export type MapSettings = {
   expandedSiblingIds?: string[]
   collapsedSiblingIds?: string[]
   collapsedAncestorIds?: string[]
+  expandedPersonIds?: string[]
 }
 export type View = ViewRoute & {
   mapScreen: MapScreen

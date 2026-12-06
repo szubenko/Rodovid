@@ -122,6 +122,8 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   const measureRole = useMemo(() => (text: string) => measure(text, 22) * 13 / 22, [measure])
   const settings = state.current.map
   const allIds = useMemo(() => [...graph.personIds], [graph])
+  const serhiiExpanded = settings.expandedPersonIds?.includes('I338') === true
+  const collapsedPersonIds = useMemo(() => portraitCards && !serhiiExpanded ? ['I338'] : [], [portraitCards, serhiiExpanded])
   const expandedChildren = useMemo(() => settings.expandedChildPersonIds ?? (isiRelatives ? ['I213', 'I214', 'I215', 'I216'] : []), [settings.expandedChildPersonIds, isiRelatives])
   const expandedHalfParents = useMemo(() => settings.expandedHalfSiblingParentIds ?? [], [settings.expandedHalfSiblingParentIds])
   const expandedSiblingIds = useMemo(() => includeRelatives
@@ -160,9 +162,10 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
     expandedHalfSiblingParentIds: separateHalfSiblings ? expandedHalfParents : undefined,
     expandedSiblingPersonIds: separateHalfSiblings || portraitCards ? expandedSiblingIds : undefined,
     collapsedAncestorPersonIds: portraitCards ? settings.collapsedAncestorIds : undefined,
+    collapsedPersonIds,
   }) : projectFamily(graph, personId, { generations: Math.min(12, generations + 1),
     collapsedAppearanceIds: settings.collapsedAppearanceIds }), [graph, personId, generations, includeRelatives, vertical,
-    settings.collapsedAppearanceIds, expandedSiblingIds, separateHalfSiblings, expandChildren, expandedChildren, expandedHalfParents, settings.collapsedSiblingIds, settings.collapsedAncestorIds, portraitCards, fullFamily, isiRelatives])
+    settings.collapsedAppearanceIds, expandedSiblingIds, separateHalfSiblings, expandChildren, expandedChildren, expandedHalfParents, settings.collapsedSiblingIds, settings.collapsedAncestorIds, portraitCards, fullFamily, isiRelatives, collapsedPersonIds])
   const directLine = useMemo(() => vertical
     ? portraitMainLine ?? new Set(projection.appearances.map(node => node.personId)) : homeLine,
   [projection, vertical, homeLine, portraitMainLine])
@@ -190,6 +193,9 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
   const siblingBranchOwners = useMemo(() => new Set('siblingGroups' in projection
     ? projection.siblingGroups.map(group => group.personId) : []), [projection])
   const center = layout.nodes.find(node => node.lane === 'center') ?? { x: 0, y: 0 }
+  const serhiiControlNode = portraitCards && personId !== 'I338'
+    ? layout.nodes.find(node => node.personId === 'I214' && graph.neighbors.get(node.personId)?.some(link => link.personId === 'I338'))
+    : undefined
   const offset = { x: width / 2 - center.x, y: height / 2 - center.y }
   const zoomReference = portraitCards ? portraitMapBaseZoom : state.initialMapZoom
   useMapCamera(container, width, settings, dispatch, height, zoomReference)
@@ -214,6 +220,7 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
       expandedHalfSiblingParentIds: separateHalfSiblings
         ? changes.expandedHalfSiblingParentIds ?? expandedHalfParents : undefined,
       collapsedAncestorPersonIds: collapsedAncestors,
+      collapsedPersonIds,
     })
     const openingChildren = changes.expandedChildPersonIds?.includes(id) && !expandedChildren.includes(id)
     const nextLayout = relativeLayout(nextProjection, directLine, portraitLayout,
@@ -341,6 +348,20 @@ export function FamilyTreeLocal({ personId, orientation, includeRelatives = fals
                 <path d={right !== siblingsExpanded ? 'M-4-8 4 0-4 8' : 'M4-8-4 0 4 8'} />
               </g>
             })}</g>}
+            {serhiiControlNode && <g className={styles.siblingToggle}
+              transform={`translate(${serhiiControlNode.x + serhiiControlNode.width / 2 + 3} ${serhiiControlNode.y + serhiiControlNode.height * .25}) scale(${Math.min(3, 1 / settings.zoom)})`}
+              data-camera-control data-serhii-toggle role="button" tabIndex={0} aria-expanded={serhiiExpanded}
+              aria-label={`${serhiiExpanded ? 'Сховати' : 'Показати'} Сергія Колошу`}
+              onClick={event => { event.stopPropagation(); dispatch({ type: 'map', settings: { expandedPersonIds: serhiiExpanded
+                ? (settings.expandedPersonIds ?? []).filter(id => id !== 'I338')
+                : [...(settings.expandedPersonIds ?? []), 'I338'] } }) }}
+              onKeyDown={event => activate(event, () => dispatch({ type: 'map', settings: { expandedPersonIds: serhiiExpanded
+                ? (settings.expandedPersonIds ?? []).filter(id => id !== 'I338')
+                : [...(settings.expandedPersonIds ?? []), 'I338'] } }))}>
+              <title>{serhiiExpanded ? 'Сховати Сергія Колошу' : 'Показати Сергія Колошу'}</title>
+              <rect data-hit="true" className={styles.siblingHit} x="-22" y="-22" width="44" height="44" />
+              <path d={serhiiExpanded ? 'M4-8-4 0 4 8' : 'M-4-8 4 0-4 8'} />
+            </g>}
             {expandChildren && <g data-layer="children-controls">{layout.nodes.map(node => {
               const open = childControls?.children.get(node.personId)
               if (open === undefined) return null

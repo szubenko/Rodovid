@@ -334,6 +334,13 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i107-shop",
+      "personId": "I107",
+      "photoIds": [
+        "media-unidentified-stara-sil-a5471b1230b5ff5b8b03"
+      ]
+    },
+    {
       "id": "person-media-i333",
       "personId": "I333",
       "portraitId": "media-i333-vadim-avatar"
@@ -1430,7 +1437,6 @@
       "id": "person-media-i108",
       "personId": "I108",
       "photoIds": [
-        "media-unidentified-stara-sil-a5471b1230b5ff5b8b03",
         "media-unidentified-stara-sil-e942c7e308b623153f38",
         "media-i108-vasyl-photo"
       ],
@@ -8068,6 +8074,7 @@
       },
       "title": "Сімейна фотографія",
       "description": "Василь Керницький і Марія Керницька",
+      "photoPlace": "Стара Ропа",
       "provenance": [
         {
           "kind": "supplement",
@@ -9424,6 +9431,7 @@
         "mimeType": "image/jpeg"
       },
       "title": "Іван Керницький",
+      "photoPlace": "Богачеве",
       "provenance": [
         {
           "kind": "supplement",
@@ -9446,7 +9454,7 @@
         "mimeType": "image/png"
       },
       "title": "Ванівські та Пацикевичі — спільна фотографія",
-      "description": "Зверху: Ванівський Михайло Ванівкська (Пацикевич) Марія Михайлівна\nПацикевич Михайло Пацикевич і (Чабан) Ганна Іллівна\n? дід Іван (помер в Томській області)",
+      "description": "Зверху: Ванівський Михайло Ванівкська (Пацикевич) Марія Михайлівна\nПацикевич Михайло Пацикевич і (Чабан) Ганна Іллівна\nдід Іван Піцикевич (помер в Томській області)",
       "provenance": [
         {
           "kind": "supplement",
@@ -12868,6 +12876,7 @@
         "mimeType": "image/png"
       },
       "title": "Чабан Василь Антонович",
+      "photoPlace": "Стара Сіль",
       "provenance": [
         {
           "kind": "supplement",
@@ -13611,7 +13620,7 @@
       "sha256": "a5471b1230b5ff5b8b03cee6706c8bf6c7218ac924ba08c93eac3837bb89215c",
       "mimeType": "image/jpeg",
       "title": "У крамниці",
-      "description": "Василь Антонович Чабан в крамниці.",
+      "description": "Степан Антонович Чабан в крамниці.",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -13645,7 +13654,7 @@
       "sha256": "6194fbd4166fd8904e62c6da5760127fc3177e1106531615e1af60fa731a9dda",
       "mimeType": "image/jpeg",
       "title": "Перший клас",
-      "description": "Наталія Іванівна Чабан з квіткою, перший ряд, з права.",
+      "description": "Наталія Іванівна Чабан з квіткою, перший ряд, праворуч.",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -14123,8 +14132,8 @@
       "path": "assets/photos/Стара-Сіль/Подруга-по-роддому-a8d5d955.jpg",
       "sha256": "a8d5d955095478b523c2c695e8beeb1bac82e4bb476b7b8d211f7530f1ed7147",
       "mimeType": "image/jpeg",
-      "title": "Подруга по роддому",
-      "description": "Подруга Наталії Іванівни Чабан по роддому. На шиї вісьорок з бісеру, який їй дала поносити Марій Михайлова Пацикевич перед виселенням, а після подарувала.",
+      "title": "Подруга по пологовому будинку",
+      "description": "Подруга Наталії Іванівни Чабан по пологовому будинку. На шиї вісьорок з бісеру, який їй дала поносити Марій Михайлова Пацикевич перед виселенням, а після подарувала.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -14179,6 +14188,7 @@
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан і Богдан Чабан",
+      "photoPlace": "Копейськ",
       "provenance": [
         {
           "kind": "supplement",
@@ -14277,7 +14287,7 @@
       "mimeType": "image/jpeg",
       "title": "Наталія Іванівна Чабан",
       "description": "Наталія Іванівна Чабан.",
-      "photoPlace": "Копейськ",
+      "photoPlace": "Казахстан, Кустанай педінститут",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15202,6 +15212,7 @@
       "mimeType": "image/jpeg",
       "title": "Весілля",
       "description": "Весілля: Тарас Чабан і Наталія.",
+      "photoPlace": "Копейськ",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15465,8 +15476,8 @@
       "path": "assets/photos/Стара-Сіль/Чабани/Василь-Антонович-Чабан-e942c7e3.jpg",
       "sha256": "e942c7e308b623153f386daabe6fcf0ad521a775ef7120cdc35faf90240bb450",
       "mimeType": "image/jpeg",
-      "title": "Василь Антонович Чабан",
-      "description": "Василь Антонович Чабан.",
+      "title": "Василь Антонович Чабан з Омська",
+      "description": "Василь Антонович Чабан з Омська.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15500,6 +15511,7 @@
       "mimeType": "image/jpeg",
       "title": "Іван Керницький",
       "description": "Іван Керницький.",
+      "photoPlace": "Копейськ",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15533,7 +15545,7 @@
       "mimeType": "image/jpeg",
       "title": "Іван Керницький",
       "description": "Іван Керницький (праворуч).",
-      "photoPlace": "Стара Ропа",
+      "photoPlace": "Копейськ",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -18456,9 +18468,11 @@
       "mimeType": "image/png",
       "title": "Родинна фотографія",
       "description": "Ірина Іванівна Керницька, Сегрій Зубенко і Наталія Зубенко.",
+      "photoPlace": "Байконур",
       "photoCategories": [
         "zubenko-selected"
       ],
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",

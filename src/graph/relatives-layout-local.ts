@@ -785,6 +785,17 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
     return { slots, span, offset }
   }
   const partnerOffsets = new Map<string, number>()
+  if (options?.separateAncestorColumns) for (const partner of nodes) {
+    if (!partner.spouseOf || childrenByOwner.has(partner.spouseOf)
+      || !insertedPeople.has(partner.spouseOf)) continue
+    const owner = byPersonId.get(partner.spouseOf)!
+    const side = expandedPartnerSide(graph, owner.personId)
+    const outer = owner.width / 2 + spouseGap + partner.width
+      + husbandSiblingPadding(graph, partner.personId, familyGap)
+    footprints.set(owner.personId, { left: side < 0 ? outer : owner.width / 2,
+      right: side > 0 ? outer : owner.width / 2 })
+    pendingCards.add(partner.personId)
+  }
   for (const group of [...childGroups].reverse()) {
     if (!group.insertRow) continue
     const parent = byPersonId.get(group.personId)!
@@ -929,7 +940,15 @@ export function layoutMeasuredRelatives(input: LayoutProjection, graph: FamilyGr
       child.x = left + slot.left
       left += slot.left + slot.right + familyGap
     }
+    if (options?.separateAncestorColumns) for (const child of children) {
+      for (const partner of nodes.filter(node => node.spouseOf === child.personId && pendingCards.has(node.personId))) {
+        const side = expandedPartnerSide(graph, child.personId)
+        partner.x = child.x + side * ((child.width + partner.width) / 2 + spouseGap)
+        pendingCards.delete(partner.personId)
+      }
+    }
     const row = nodes.filter(node => node.generation === children[0]!.generation && !children.includes(node)
+      && !children.some(child => node.spouseOf === child.personId)
       && !pendingCards.has(node.personId))
       .sort((a, b) => a.x - b.x)
     for (const direction of [-1, 1]) {

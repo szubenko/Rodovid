@@ -7,9 +7,9 @@
 4 CONT South Jordan, UT 84095
 4 CONT USA
 1 DEST PAF
-1 DATE 6 DEC 2026
-2 TIME 22:29:48
-1 FILE ZubenkoNewFormat.reviewed.12.06.26 8.ged
+1 DATE 7 DEC 2026
+2 TIME 19:44:28
+1 FILE ZubenkoNewFormat.reviewed.12.07.26 2.ged
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -4906,7 +4906,7 @@
 2 DATE 1956
 1 FAMS @F96@
 0 @I209@ INDI
-1 NAME Надії Тадеївна /Піцикевич/
+1 NAME Надія Тадеївна /Піцикевич/
 1 SEX F
 1 _UID FA48C4A3F06663488BD1DC2DCDB7FEE1722D
 1 FAMC @F82@
@@ -5095,6 +5095,7 @@
 1 _UID 7FC385C9DDE22848A175606C8D76270BD688
 1 FAMS @F88@
 1 FAMC @F87@
+1 NOTE Імігрувала в Німетчину
 0 @I227@ INDI
 1 NAME Максим /Андрюхов/
 1 SEX M
@@ -5126,7 +5127,7 @@
 1 FAMC @F89@
 0 @I231@ INDI
 1 NAME Андрій /Чабан/
-1 SEX F
+1 SEX M
 1 BIRT
 2 DATE 1972
 2 PLAC Копейск, Челябинская область, Росія
@@ -5156,7 +5157,7 @@
 1 FAMC @F90@
 0 @I235@ INDI
 1 NAME Наталія //
-1 SEX M
+1 SEX F
 1 BIRT
 2 PLAC Копейську, Челябинская область
 1 _UID 66A3B384B3A402458ED617383CA46BB18DAB
@@ -5283,7 +5284,7 @@
 1 FAMC @F96@
 1 NOTE Емігрував в Лондон
 0 @I251@ INDI
-1 NAME Андрій //
+1 NAME Андрій /Мосякін/
 1 SEX M
 1 BIRT
 2 DATE 1985
@@ -5325,7 +5326,7 @@
 1 _UID AF94C54635FD9A4CB879584EB1B05C938DBF
 1 FAMS @F99@
 0 @I256@ INDI
-1 NAME Олег //
+1 NAME Олег /Ванівський/
 1 SEX M
 1 BIRT
 2 PLAC Гребінки, Васильківський район, Київська область, Україна
@@ -5458,7 +5459,7 @@
 1 FAMS @F104@
 1 FAMC @F76@
 0 @I272@ INDI
-1 NAME Тадей Степанович /Пиріжок/
+1 NAME Тадей Степанович /Пірожик/
 1 SEX M
 1 BIRT
 2 DATE 25 MAY 1924
@@ -5470,7 +5471,7 @@
 1 FAMS @F104@
 1 NOTE Помер від інфаркту на курорті Трусковець
 0 @I273@ INDI
-1 NAME Богдан /Пиріжок/
+1 NAME Богдан /Пірожик/
 1 SEX M
 1 BIRT
 2 DATE 7 SEP 1961
@@ -5483,7 +5484,7 @@
 1 FAMC @F104@
 1 NOTE Помер від повторного інфаркту, похований в старій солі біля батьків
 0 @I274@ INDI
-1 NAME Ярослава /Пиріжок/
+1 NAME Ярослава /Пірожик/
 1 SEX F
 1 BIRT
 2 DATE 1957
@@ -5512,7 +5513,7 @@
 1 FAMS @F106@
 1 NOTE північ Венеції, Mestre Venice, Metropolitan City of Venice, Italy
 0 @I278@ INDI
-1 NAME Степан /Пиріжок/
+1 NAME Степан /Пірожик/
 1 SEX M
 1 BIRT
 2 DATE 1960
@@ -5525,12 +5526,6 @@
 1 SEX F
 1 _UID 4916177E9AB350408758A46A76C0DE986AC1
 1 FAMS @F107@
-0 @I280@ INDI
-1 NAME Дарія /Пиріжок/
-1 SEX F
-1 _UID D61D3FDB0B87A84A8A877DF11971B2BD099B
-1 FAMC @F107@
-1 NOTE Живе в Самборі
 0 @I281@ INDI
 1 NAME Іванна /Землянська/
 1 SEX F
@@ -5718,8 +5713,8 @@
 1 CHIL @I234@
 0 @F91@ FAM
 1 MARR
-1 HUSB @I235@
-1 WIFE @I231@
+1 HUSB @I231@
+1 WIFE @I235@
 1 _UID 84733FBBCFF91741B9F4285234CA3EAE22DA
 1 CHIL @I236@
 0 @F92@ FAM
@@ -5759,6 +5754,7 @@
 1 WIFE @I209@
 1 _UID 126702DA4D3B2A419CBB0B58D52366F454DD
 1 CHIL @I251@
+1 HUSB @I357@
 0 @F98@ FAM
 1 MARR
 1 HUSB @I252@
@@ -5770,6 +5766,7 @@
 1 WIFE @I253@
 1 _UID 7E05F9DAF2D3054885244625471F86A810AC
 1 CHIL @I256@
+1 CHIL @I358@
 0 @F100@ FAM
 1 MARR
 1 HUSB @I262@
@@ -5818,7 +5815,6 @@
 1 HUSB @I278@
 1 WIFE @I279@
 1 _UID CA41C9FCF976F94387712E45B15BF5816808
-1 CHIL @I280@
 0 @F108@ FAM
 1 MARR
 1 HUSB @I282@
@@ -6365,4 +6361,14 @@
 1 HUSB @I352@
 1 _UID 7B1D9C8EE8EB6248B5143646836FBFD005F3
 1 CHIL @I356@
+0 @I357@ INDI
+1 NAME Сергій /Мосякін/
+1 SEX M
+1 _UID 111E35C5759F064DA2277B1C41BCC91AD06E
+1 FAMS @F97@
+0 @I358@ INDI
+1 NAME Павло /Ванівський/
+1 SEX M
+1 _UID F385EAE59DC606409D2326761703D0A2D878
+1 FAMC @F99@
 0 TRLR

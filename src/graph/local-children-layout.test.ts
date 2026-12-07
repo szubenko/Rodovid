@@ -7,6 +7,30 @@ import { portraitCardMetrics, portraitLayoutOptions } from './portrait-card-layo
 import { layoutRelatives } from './relatives-layout-local'
 import { tryLocalChildren } from './local-children-layout'
 
+it('shows Marichka and her husband together when her mother’s branch opens', () => {
+  const graph = buildFamilyGraph(familyDataSchema.parse(data))
+  const project = (children: string[]) => projectVerticalFamily(graph, 'I1', {
+    generations: 12, expandedSiblingPersonIds: [...graph.personIds], includeChildOtherParent: true,
+    includeCenterSpouses: true, expandedHalfSiblingParentIds: [], expandedChildPersonIds: children,
+  })
+  const before = project(['I213', 'I214', 'I215', 'I216', 'I105', 'I271'])
+  const opened = project(['I213', 'I214', 'I215', 'I216', 'I105', 'I271', 'I274'])
+  expect(before.appearances.some(node => node.personId === 'I276' || node.personId === 'I277')).toBe(false)
+  expect(opened.appearances.find(node => node.personId === 'I277')?.spouseOf).toBe('I276')
+  const measure = (s: string) => s.length * 12
+  for (const compact of [false, true]) {
+    const options = { ...portraitLayoutOptions(portraitCardMetrics([], [], compact, measure, measure), compact),
+      separateAncestorColumns: true }
+    const layout = layoutRelatives(opened, graph, new Map(), new Map(), measure, ancestorPersonIds(graph, 'I1'), options)
+    const marichka = layout.nodes.find(node => node.personId === 'I276')!
+    const husband = layout.nodes.find(node => node.personId === 'I277')!
+    expect(husband.generation).toBe(marichka.generation)
+    expect(husband.x - marichka.x - (husband.width + marichka.width) / 2).toBeCloseTo(options.spouseGap)
+    expect(layout.edges.some(edge => graph.relationships.get(edge.relationshipId)?.kind === 'spouse'
+      && [edge.fromAppearanceId, edge.toAppearanceId].includes(husband.appearanceId))).toBe(true)
+  }
+}, 120_000)
+
 it('opens Anyuta’s family in Ivan’s branch without moving existing cards or connections', () => {
   const graph = buildFamilyGraph(familyDataSchema.parse(data))
   const branches = ['I213', 'I214', 'I215', 'I216', 'I16']

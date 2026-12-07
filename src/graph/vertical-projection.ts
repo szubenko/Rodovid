@@ -145,7 +145,8 @@ export function projectVerticalFamily(graph: FamilyGraph, center: string, option
   const childGroups: SiblingGroup[] = []
   for (let cursor = 0; cursor < queue.length; cursor++) {
     const owner = queue[cursor]!
-    const showSpouses = options.includeCenterSpouses && owner === root
+    const showSpouses = options.includeCenterSpouses && (owner === root
+      || childGroups.some(group => group.insertRow && group.addedPersonIds.includes(owner.personId)))
     // The upper control folds parents; the lateral control owns siblings.
     // Folded parents remain blocked even when this person's siblings open.
     if (collapsed.has(owner.appearanceId)) continue

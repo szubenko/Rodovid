@@ -144,6 +144,17 @@ it('links the corrected and former caption names of Mykolai Zaprysa', () => {
   }
 })
 
+it('links the corrected and former Pirozhyk names to the same people', () => {
+  const family = familyDataSchema.parse(familyData)
+  const match = photoPersonMentionMatcher(family)
+  for (const [given, id] of [['Богдан', 'I273'], ['Ярослава', 'I274'], ['Степан', 'I278']] as const) {
+    for (const surname of ['Пірожик', 'Пиріжок']) {
+      const name = `${given} ${surname}`
+      expect(match(name, [id])).toContainEqual({ text: name, personId: id })
+    }
+  }
+})
+
 it('only includes explicitly marked unlinked photos for the selected family, without duplicates', () => {
   const family = familyDataSchema.parse(fixture)
   const original = family.media.find(item => item.id === 'media-photo')!

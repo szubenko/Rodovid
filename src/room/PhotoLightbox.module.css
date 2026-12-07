@@ -82,3 +82,25 @@
 .albumToolbar .unidentified { white-space: normal; }
 .albumPage .openImage { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .albumPage .openImage:focus-visible { outline: 3px solid #526f43; outline-offset: -3px; }
+.mobileBack, .mobileImageActions, .unidentifiedShort { display: none; }
+@media (max-width: 760px) {
+  .dialog:not(.albumPage) .toolbar { flex-wrap: nowrap; justify-content: flex-start; gap: 6px; min-height: 48px; padding: 4px 8px; background: #062719; font-size: 12px; }
+  .dialog:not(.albumPage) .info { flex: 0 1 auto; flex-wrap: nowrap; gap: 6px; min-width: 0; }
+  .dialog:not(.albumPage) .mobileBack { display: inline-flex; align-items: center; gap: 5px; flex: none; padding: 0; border: 0; background: transparent; color: white; font: 26px/1 system-ui, sans-serif; cursor: pointer; }
+  .mobileBack span { font-size: 12px; }
+  .dialog:not(.albumPage) .counter { min-width: 0; white-space: nowrap; }
+  .dialog:not(.albumPage) .counterLabel, .dialog:not(.albumPage) .branch > span, .dialog:not(.albumPage) .unidentifiedLong, .dialog:not(.albumPage) .actions { display: none; }
+  .dialog:not(.albumPage) .counter input { width: 2.5em; min-height: 32px; }
+  .dialog:not(.albumPage) .branch select { width: 96px; min-height: 32px; padding: 4px; font-size: 12px; }
+  .dialog:not(.albumPage) .unidentified { gap: 4px; white-space: normal; font-size: 11px; line-height: 1.15; }
+  .dialog:not(.albumPage) .unidentified input { flex: none; width: 16px; height: 16px; margin: 0; }
+  .dialog:not(.albumPage) .unidentifiedShort { display: inline; }
+  .dialog:not(.albumPage) .mobileImageActions { position: absolute; z-index: 1; top: 10px; right: 10px; display: flex; gap: 6px; }
+  .mobileImageActions button { display: grid; place-items: center; width: 38px; height: 38px; padding: 8px; border: 1px solid #a2b09b; border-radius: 12px; background: #062719e8; color: white; cursor: pointer; }
+  .mobileImageActions button:disabled { opacity: .5; }
+  .mobileImageActions svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .dialog:not(.albumPage) .imageArea { padding: 0; }
+  .dialog:not(.albumPage) .arrow { width: 40px; height: 40px; padding: 8px; background: #062719e8; }
+  .dialog:not(.albumPage) .previous { left: 4px; }
+  .dialog:not(.albumPage) .next { right: 4px; }
+}

@@ -69,7 +69,7 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
     return () => { if (element.open && !albumPage) element.close(); if (trigger?.isConnected) trigger.focus({ preventScroll: true }) }
   }, [albumPage])
   const toolbar = <div className={`${styles.toolbar} ${albumPage ? styles.albumToolbar : ""}`}>
-      <div className={styles.info}><div className={styles.counter}>{!albumPage && "Фото "}{photo ? <input
+      <div className={styles.info}>{!albumPage && <button type="button" className={styles.mobileBack} onClick={onClose} aria-label="Закрити перегляд">‹ <span>Фото</span></button>}<div className={styles.counter}>{!albumPage && <span className={styles.counterLabel}>Фото </span>}{photo ? <input
         key={`${current}-${visiblePhotos.length}-${branch}-${showUnidentified}`}
         aria-label="Номер фотографії"
         type="text" inputMode="numeric" pattern="[0-9]*" defaultValue={current + 1}
@@ -86,9 +86,9 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
           if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); event.currentTarget.value = String(current + 1); event.currentTarget.blur() }
         }}
       /> : '0'} / <span>{visiblePhotos.length}</span></div>
-        {showFilters && !albumPage && <label className={styles.branch}>Родина <select value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = collectFamilyPhotos(family, nextBranch); const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option><option value="four-sisters">Чотири сестри</option></select></label>}
+        {showFilters && !albumPage && <label className={styles.branch}><span>Родина </span><select aria-label="Родина" value={branch} onChange={event => { const nextBranch = event.target.value as Branch; const regular = collectFamilyPhotos(family, nextBranch); const list = showUnidentified ? collectUnidentifiedPhotos(family, nextBranch, regular) : regular; setBranch(nextBranch); setBranchChanged(true); select(0, list, nextBranch) }}><option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option><option value="four-sisters">Чотири сестри</option></select></label>}
       </div>
-      {showFilters && <label className={styles.unidentified}><input type="checkbox" checked={showUnidentified} onChange={event => { const checked = event.target.checked; setShowUnidentified(checked); select(0, checked ? unidentifiedPhotos : regularPhotos, branch, checked) }} />Не ідентиковані фотографії</label>}
+      {showFilters && <label className={styles.unidentified}><input type="checkbox" checked={showUnidentified} onChange={event => { const checked = event.target.checked; setShowUnidentified(checked); select(0, checked ? unidentifiedPhotos : regularPhotos, branch, checked) }} /><span className={styles.unidentifiedLong}>Не ідентифіковані фотографії</span><span className={styles.unidentifiedShort}>Не ідентифіковані</span></label>}
       {!albumPage && <div className={styles.actions}>
         <button type="button" disabled={!photo} onClick={() => { if (zoomed) setScale(1); else { const width = measureFitWidth(); if (width) { setFitWidth(width); setScale(2) } } }}>{zoomed ? 'За розміром екрана' : 'Збільшити'}</button>
         <button type="button" aria-expanded={showDescription} onClick={() => setShowDescription(value => !value)}>{showDescription ? 'Сховати опис' : 'Показати опис'}</button>
@@ -102,6 +102,10 @@ export function PhotoLightbox({ photos, index, onClose, initialBranch = 'kernyts
     {albumPage ? toolbarTarget && createPortal(toolbar, toolbarTarget) : toolbar}
     <div className={styles.content}>
       <div className={styles.stage}>
+        {!albumPage && <div className={styles.mobileImageActions}>
+          <button type="button" disabled={!photo} onClick={() => { if (zoomed) setScale(1); else { const width = measureFitWidth(); if (width) { setFitWidth(width); setScale(2) } } }} aria-label={zoomed ? 'За розміром екрана' : 'Збільшити'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg></button>
+          <button type="button" aria-expanded={showDescription} aria-label={showDescription ? 'Сховати опис' : 'Показати опис'} onClick={() => setShowDescription(value => !value)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 10h18M3 15h12M3 20h12" /></svg></button>
+        </div>}
         {photo ? <div ref={imageArea} className={`${styles.imageArea} ${zoomed ? styles.zoomed : ''} ${dragging ? styles.dragging : ''}`} onPointerDown={event => {
           if (!zoomed || event.pointerType !== 'mouse' || event.button !== 0 || event.target !== event.currentTarget.querySelector('img')) return
           const area = event.currentTarget

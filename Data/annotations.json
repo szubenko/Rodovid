@@ -334,6 +334,11 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i209",
+      "personId": "I209",
+      "portraitId": "media-i209-nadiia-avatar"
+    },
+    {
       "id": "person-media-i251-68cd",
       "personId": "I251",
       "photoIds": [
@@ -6744,6 +6749,25 @@
     }
   ],
   "media": [
+    {
+      "id": "media-i209-nadiia-avatar",
+      "path": "assets/photos/Аватарки/nadiia-i209-avatar.png",
+      "sha256": "37d404e9c91d99d335cdf856198fedd27b2af15ce6bfa2eb6ed36999c4fa6978",
+      "dimensions": {
+        "width": 432,
+        "height": 407
+      },
+      "mimeType": "image/png",
+      "title": "Надія Тадеївна Піцикевич — аватар",
+      "description": "Фотографію надано власником 07.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/nadiia-i209/аватар-наданий-власником-2026-12-07.png",
+          "entryId": "owner-i209-avatar-2026-12-07"
+        }
+      ]
+    },
     {
       "id": "media-i274-yaroslava-avatar-20261207",
       "path": "assets/photos/Аватарки/yaroslava-i274-avatar-20261207.png",

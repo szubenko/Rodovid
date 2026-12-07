@@ -18,11 +18,11 @@ if not exist "node_modules\.bin\vite.cmd" (
   call npm.cmd ci
   if errorlevel 1 goto failed
 )
-echo Starting the React SVG atlas at http://127.0.0.1:5175
+echo Starting the React SVG atlas at http://localhost:5175 (LAN: http://<computer-ip>:5175)
 echo Keep this window open. Press Ctrl+C to stop.
 set "RODOVID_ATLAS_OPEN=--open"
 if /i "%~1"=="--no-open" set "RODOVID_ATLAS_OPEN="
-call npm.cmd run dev:react-svg -- %RODOVID_ATLAS_OPEN%
+call npm.cmd run dev:react-svg -- --host 0.0.0.0 %RODOVID_ATLAS_OPEN%
 if errorlevel 1 goto failed
 exit /b 0
 :failed

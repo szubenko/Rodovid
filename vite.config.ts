@@ -11,13 +11,13 @@ export default defineConfig({
     assetsDir: 'app-assets',
   },
   server: {
-    host: '127.0.0.1',
+    host: '0.0.0.0',
     port: 5173,
     strictPort: true,
     watch: { ignored: ['**/tmp/**', '**/test-results/**', '**/playwright-report/**'] },
   },
   preview: {
-    host: '127.0.0.1',
+    host: '0.0.0.0',
     port: 4173,
     strictPort: true,
   },

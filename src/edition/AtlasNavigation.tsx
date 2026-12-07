@@ -19,8 +19,7 @@ export function NavigationIcon({ kind }: { kind: 'book' | 'photos' | 'album' | '
 export function AtlasNavigation({ personId }: { personId?: string }) {
   const family = useFamily()
   const location = useLocation()
-  const { musicAvailable, musicActive, status, toggleMusic } = useAudio()
-  const soundLabel = !musicAvailable ? 'Музика ще не підготовлена' : musicActive ? 'Вимкнути звук' : 'Увімкнути звук'
+  const { libraryOpen, toggleLibrary } = useAudio()
   const currentPath = location.pathname + location.search
   const origin: unknown = (location.state as { returnTo?: unknown } | null)?.returnTo
   const memoryOrigin = location.pathname === '/photos' && typeof origin === 'string' && /^\/memories(?:\?[^#]*)?$/.test(origin) ? origin : null
@@ -30,8 +29,6 @@ export function AtlasNavigation({ personId }: { personId?: string }) {
     <ViewLink to={`/tree/${family.config.homePersonId}`} resetMap aria-label="До мене" title="До мене"><NavigationIcon kind="home" /></ViewLink>
     <RouteLink to="/photo-album" state={{ returnTo: currentPath, returnState: location.state }} aria-label="Фотоальбом" title="Фотоальбом" aria-current={location.pathname === "/photo-album" ? "page" : undefined}><NavigationIcon kind="album" /></RouteLink>
     <RouteLink to={memoryPath} state={location.pathname === '/memories' ? location.state : memoryOrigin ? (location.state as { returnState?: unknown } | null)?.returnState : { returnTo: currentPath }} aria-label="Спогади" title="Спогади"><NavigationIcon kind="book" /></RouteLink>
-    <button type="button" onClick={toggleMusic} disabled={!musicAvailable} aria-label={soundLabel} title={soundLabel} aria-pressed={musicActive}><NavigationIcon kind="music" /></button>
-    {status === 'starting' && <span role="status" className={styles.srOnly}>Музика завантажується…</span>}
-    {status === 'error' && <p role="status" className={styles.audioStatus}>Музика недоступна або браузер заблокував відтворення. Натисніть ноту, щоб спробувати ще раз.</p>}
+    <button type="button" onClick={toggleLibrary} aria-label="Родинна фонотека" title="Родинна фонотека" aria-expanded={libraryOpen} aria-controls="audio-library"><NavigationIcon kind="music" /></button>
   </nav>
 }

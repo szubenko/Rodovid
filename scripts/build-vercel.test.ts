@@ -24,7 +24,7 @@ it('builds the atlas from source data without generated JSON and still rejects p
   delete env.RODOVID_DEPLOY_MODE
   const run = () => exec(process.execPath, [npmCli, 'run', 'build:vercel'], { cwd: root, env, timeout: 90_000 })
   try {
-    for (const name of ['src', 'scripts', 'package.json', 'vercel.json', 'index.html']) {
+    for (const name of ['src', 'scripts', 'cloudflare', 'package.json', 'vercel.json', 'index.html']) {
       await cp(join(repo, name), join(root, name), { recursive: true })
     }
     for (const name of await readdir(repo)) if (/^tsconfig.*\.json$|\.config\.ts$/.test(name)) {

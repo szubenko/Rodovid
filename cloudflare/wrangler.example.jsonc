@@ -1,0 +1,14 @@
+{
+  // Приклад для Cloudflare Pages: перед застосуванням звірте всі наявні
+  // налаштування проєкту, оскільки Wrangler-файл стає джерелом конфігурації.
+  "name": "rodovid",
+  "pages_build_output_dir": "../dist",
+  "compatibility_date": "2026-12-07",
+  "r2_buckets": [
+    { "binding": "AUDIO_BUCKET", "bucket_name": "rodovid-private-audio" }
+  ],
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "YOUR-TEAM.cloudflareaccess.com",
+    "ACCESS_AUDIENCE": "YOUR-APPLICATION-AUDIENCE"
+  }
+}

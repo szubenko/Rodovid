@@ -6,6 +6,7 @@ import { promisify } from 'node:util'
 import type { Plugin, ResolvedConfig } from 'vite'
 import { familyDataSchema } from '../src/data/schema.ts'
 import { mediaFiles, readAsset } from './assets.ts'
+import { parseByteRange } from '../cloudflare/byte-range.mjs'
 
 const exec = promisify(execFile)
 const converter = fileURLToPath(new URL('./convert-data.ts', import.meta.url))
@@ -100,6 +101,22 @@ export function staticDataPlugin(): Plugin {
         if (!file || !['GET', 'HEAD'].includes(request.method ?? '')) return next()
         response.setHeader('Content-Type', file.mimeType)
         response.setHeader('Cache-Control', 'no-store')
+        if (file.mimeType.startsWith('audio/')) {
+          response.setHeader('Accept-Ranges', 'bytes')
+          const range = request.method === 'GET' && !request.headers['if-range'] ? parseByteRange(request.headers.range, file.bytes.length) : null
+          if (range === false) {
+            response.statusCode = 416
+            response.setHeader('Content-Range', `bytes */${file.bytes.length}`)
+            response.setHeader('Content-Length', 0)
+            return response.end()
+          }
+          if (range) {
+            response.statusCode = 206
+            response.setHeader('Content-Range', `bytes ${range.start}-${range.end}/${file.bytes.length}`)
+            response.setHeader('Content-Length', range.end - range.start + 1)
+            return response.end(file.bytes.subarray(range.start, range.end + 1))
+          }
+        }
         response.setHeader('Content-Length', file.bytes.length)
         response.end(request.method === 'HEAD' ? undefined : file.bytes)
       })

@@ -5,6 +5,8 @@ export const AudioContext = createContext<{
   musicActive: boolean
   status: 'off' | 'starting' | 'playing' | 'error'
   toggleMusic: () => void
+  libraryOpen: boolean
+  toggleLibrary: () => void
 } | null>(null)
 
 export function useAudio() {

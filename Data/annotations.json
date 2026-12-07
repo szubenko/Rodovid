@@ -10195,6 +10195,45 @@
       ]
     },
     {
+      "id": "family-audio-haval-2008-01",
+      "path": "assets/audio/family/2008-01-07-haval-si-01.mp3",
+      "mimeType": "audio/mpeg",
+      "title": "2008 01 07 Гаваль С.І. 01",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/!!!Kernicki/Audio history/2008 01 07 Гаваль С.І. 01.mp3",
+          "entryId": "family-audio-haval-2008-01"
+        }
+      ]
+    },
+    {
+      "id": "family-audio-haval-2008-02",
+      "path": "assets/audio/family/2008-01-07-haval-si-02.mp3",
+      "mimeType": "audio/mpeg",
+      "title": "2008 01 07 Гаваль С.І. 02",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/!!!Kernicki/Audio history/2008 01 07 Гаваль С.І. 02.mp3",
+          "entryId": "family-audio-haval-2008-02"
+        }
+      ]
+    },
+    {
+      "id": "family-audio-mama-2009",
+      "path": "assets/audio/family/2009-01-06-mama.mp3",
+      "mimeType": "audio/mpeg",
+      "title": "2009 01 06 Мама (колядки)",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/!!!Kernicki/Audio history/2009 01 06 Мама.mp3",
+          "entryId": "family-audio-mama-2009"
+        }
+      ]
+    },
+    {
       "id": "music-bandura-seamless-loop",
       "path": "assets/audio/music/Rodovid_Bandura_Seamless_Loop.ogg",
       "mimeType": "audio/ogg",

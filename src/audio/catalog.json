@@ -1,0 +1,50 @@
+[
+  {
+    "id": "family-theme",
+    "title": "Родовід — бандура",
+    "category": "background",
+    "type": "instrumental",
+    "source": "ai",
+    "mediaId": "music-bandura-seamless-loop",
+    "objectKey": "audio/background/family-theme.mp3",
+    "duration": 70,
+    "description": "Інструментальна мелодія",
+    "sortOrder": 1
+  },
+  {
+    "id": "haval-2008-01",
+    "title": "2008 01 07 Гаваль С.І. 01",
+    "category": "family",
+    "type": "other",
+    "source": "original",
+    "mediaId": "family-audio-haval-2008-01",
+    "objectKey": null,
+    "duration": 178,
+    "description": "",
+    "sortOrder": 1
+  },
+  {
+    "id": "haval-2008-02",
+    "title": "2008 01 07 Гаваль С.І. 02",
+    "category": "family",
+    "type": "other",
+    "source": "original",
+    "mediaId": "family-audio-haval-2008-02",
+    "objectKey": null,
+    "duration": 171,
+    "description": "",
+    "sortOrder": 2
+  },
+  {
+    "id": "mama-2009",
+    "title": "2009 01 06 Мама (колядки)",
+    "category": "family",
+    "type": "other",
+    "source": "original",
+    "mediaId": "family-audio-mama-2009",
+    "objectKey": null,
+    "duration": 149,
+    "description": "",
+    "sortOrder": 3
+  }
+]

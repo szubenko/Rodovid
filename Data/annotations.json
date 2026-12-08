@@ -606,9 +606,11 @@
       "id": "person-media-photos-i212",
       "personId": "I212",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-400a1488d5b4"
+        "media-unidentified-stara-ropa-teshcha-400a1488d5b4",
+        "media-i212-granddaughter-9130b697c6367802",
+        "media-i55-i212-2239b835022d0660"
       ],
-      "portraitId": "media-i212-halyna-avatar"
+      "portraitId": "media-i212-avatar-4330efc473d23fc0"
     },
     {
       "id": "person-media-photos-i262",
@@ -880,7 +882,9 @@
     {
       "id": "person-media-i275",
       "personId": "I275",
-      "photoIds": [],
+      "photoIds": [
+        "media-i275-photo-88c2c8e93370b5e8"
+      ],
       "portraitId": "media-i275-yevhen-avatar"
     },
     {
@@ -1497,9 +1501,12 @@
         "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
         "media-unidentified-stara-sil-e7d9c76def309be21875",
         "media-chabany-havali-kopeysk-1958",
-        "media-unidentified-stara-ropa-teshcha-f2825affd2f8"
+        "media-unidentified-stara-ropa-teshcha-f2825affd2f8",
+        "media-i211-i55-i210-4623f41933d03bbb",
+        "media-i55-i210-20de297fccc3bfea",
+        "media-i55-i212-2239b835022d0660"
       ],
-      "portraitId": "media-i55-kopeysk-1958-portrait"
+      "portraitId": "media-i55-avatar-372a71a705681574"
     },
     {
       "id": "person-media-i3",
@@ -1818,8 +1825,12 @@
       "id": "person-media-i210",
       "personId": "I210",
       "photoIds": [
-        "media-unidentified-stara-ropa-teshcha-6658f56a1701"
-      ]
+        "media-unidentified-stara-ropa-teshcha-6658f56a1701",
+        "media-i210-photo-ad2fbfe35727c10f",
+        "media-i211-i55-i210-4623f41933d03bbb",
+        "media-i55-i210-20de297fccc3bfea"
+      ],
+      "portraitId": "media-i210-avatar-2a21b295aff5c7b9"
     },
     {
       "id": "person-media-i208",
@@ -1827,6 +1838,16 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-e99d15624199"
       ]
+    },
+    {
+      "id": "person-media-i211",
+      "personId": "I211",
+      "photoIds": [
+        "media-i211-rybalka-4f07314c3e326cb8",
+        "media-i211-i55-i210-4623f41933d03bbb",
+        "media-i211-photo-3abb98472449d665"
+      ],
+      "portraitId": "media-i211-avatar-3303eb2d311080c3"
     }
   ],
   "placeEnrichments": [
@@ -8198,7 +8219,7 @@
         "height": 302
       },
       "mimeType": "image/png",
-      "title": "Євген — аватар",
+      "title": "Євген Демцьо — аватар",
       "description": "Фотографію надано власником 29.11.2026.",
       "provenance": [
         {
@@ -19506,6 +19527,184 @@
           "kind": "supplement",
           "file": "C:/Users/kievo/AppData/Local/Temp/codex-clipboard-290078f4-d267-46b4-a68c-968047afd8e3.png",
           "entryId": "media-henia-zhenykh-fd0f298501fc68d7"
+        }
+      ]
+    },
+    {
+      "id": "media-i211-rybalka-4f07314c3e326cb8",
+      "path": "assets/photos/Стара-Сіль/Чабани/volodymyr-kurhak-4f07314c3e326cb8.png",
+      "sha256": "4f07314c3e326cb81fbaf55a853eac6174710a97fa055098b48e2f6f2e7cf7bc",
+      "mimeType": "image/png",
+      "title": "Володимир Кургак на риболовлі",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/AppData/Local/Temp/codex-clipboard-c5b64b9e-a236-4808-9d63-bea03c684627.png",
+          "entryId": "media-i211-rybalka-4f07314c3e326cb8"
+        }
+      ]
+    },
+    {
+      "id": "media-i211-avatar-3303eb2d311080c3",
+      "path": "assets/photos/Аватарки/i211-avatar-3303eb2d311080c3.png",
+      "sha256": "3303eb2d311080c381c3691b1e82b3d462f33d1c3eb65bdbc76571600fabaa88",
+      "mimeType": "image/png",
+      "title": "Володимир Кургак — аватар",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/volodymyr-i211/avatar-3303eb2d311080c3.png",
+          "entryId": "media-i211-avatar-3303eb2d311080c3"
+        }
+      ]
+    },
+    {
+      "id": "media-i210-photo-ad2fbfe35727c10f",
+      "path": "assets/photos/Стара-Сіль/Чабани/olha-i210-ad2fbfe35727c10f.png",
+      "sha256": "ad2fbfe35727c10fd5f705e3e49da93c6e4aa99ff163367f1f4a96e335dd14b0",
+      "mimeType": "image/png",
+      "title": "Ольга Миколавна Гаваль",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/olha-i210/photo-ad2fbfe35727c10f.png",
+          "entryId": "media-i210-photo-ad2fbfe35727c10f"
+        }
+      ]
+    },
+    {
+      "id": "media-i210-avatar-2a21b295aff5c7b9",
+      "path": "assets/photos/Аватарки/i210-avatar-2a21b295aff5c7b9.png",
+      "sha256": "2a21b295aff5c7b9ce93e7b7446c8bd445605b249d3bff751372294cedeea15a",
+      "mimeType": "image/png",
+      "title": "Ольга Миколавна Гаваль — аватар",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/olha-i210/avatar-2a21b295aff5c7b9.png",
+          "entryId": "media-i210-avatar-2a21b295aff5c7b9"
+        }
+      ]
+    },
+    {
+      "id": "media-i212-granddaughter-9130b697c6367802",
+      "path": "assets/photos/Стара-Сіль/Чабани/halyna-i212-onuchka-9130b697c6367802.png",
+      "sha256": "9130b697c6367802adfd9c726e3d8744ba61f93397b496e9d50ce5f8ba7065a0",
+      "mimeType": "image/png",
+      "title": "Галина Миколаївна Гаваль з онучкою",
+      "description": "Галина Миколаївна Гаваль з онучкою.",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/halyna-i212/photo-9130b697c6367802.png",
+          "entryId": "media-i212-granddaughter-9130b697c6367802"
+        }
+      ]
+    },
+    {
+      "id": "media-i212-avatar-4330efc473d23fc0",
+      "path": "assets/photos/Аватарки/i212-avatar-4330efc473d23fc0.png",
+      "sha256": "4330efc473d23fc0cda78ab2f4d8503f2ec674634f1b05fbac37f55d764dcf60",
+      "mimeType": "image/png",
+      "title": "Галина Миколаївна Гаваль — аватар",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/halyna-i212/avatar-4330efc473d23fc0.png",
+          "entryId": "media-i212-avatar-4330efc473d23fc0"
+        }
+      ]
+    },
+    {
+      "id": "media-i211-i55-i210-4623f41933d03bbb",
+      "path": "assets/photos/Стара-Сіль/Чабани/simeine-foto-4623f41933d03bbb.png",
+      "sha256": "4623f41933d03bbb3ac1a833cb8d3fe17058e8e8c89fb1ce107ae64827bbe4a8",
+      "mimeType": "image/png",
+      "title": "Володимир Кургак, Стефанія Чабан та Ольга Гаваль",
+      "description": "Володимир Кургак, Стефанія Іллівна Чабан та Ольга Миколавна Гаваль.",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-4623f41933d03bbb.png",
+          "entryId": "media-i211-i55-i210-4623f41933d03bbb"
+        }
+      ]
+    },
+    {
+      "id": "media-i211-photo-3abb98472449d665",
+      "path": "assets/photos/Стара-Сіль/Чабани/volodymyr-kurhak-3abb98472449d665.png",
+      "sha256": "3abb98472449d665bf6d56adcc5c86128e26cc79f4b831261485a80c47ad95bb",
+      "mimeType": "image/png",
+      "title": "Володимир Кургак",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/volodymyr-i211/photo-3abb98472449d665.png",
+          "entryId": "media-i211-photo-3abb98472449d665"
+        }
+      ]
+    },
+    {
+      "id": "media-i55-i210-20de297fccc3bfea",
+      "path": "assets/photos/Стара-Сіль/Чабани/stefaniia-olha-20de297fccc3bfea.png",
+      "sha256": "20de297fccc3bfea464066b046e66cd8bd6e6665ce075214d0e48e841dd8021a",
+      "mimeType": "image/png",
+      "title": "Стефанія Іллівна Чабан та Ольга Миколавна Гаваль",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-20de297fccc3bfea.png",
+          "entryId": "media-i55-i210-20de297fccc3bfea"
+        }
+      ]
+    },
+    {
+      "id": "media-i55-i212-2239b835022d0660",
+      "path": "assets/photos/Стара-Сіль/Чабани/stefaniia-halyna-2239b835022d0660.png",
+      "sha256": "2239b835022d0660d8328286096aa5495668dccc84170fcf42ea615513684254",
+      "mimeType": "image/png",
+      "title": "Стефанія Іллівна Чабан та Галина Миколаївна Гаваль",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-2239b835022d0660.png",
+          "entryId": "media-i55-i212-2239b835022d0660"
+        }
+      ]
+    },
+    {
+      "id": "media-i55-avatar-372a71a705681574",
+      "path": "assets/photos/Аватарки/i55-avatar-372a71a705681574.png",
+      "sha256": "372a71a70568157408a965d2c3c787b0157e549a125148d030caaaf22ea92d13",
+      "mimeType": "image/png",
+      "title": "Стефанія Іллівна Чабан — аватар",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/stefaniia-i55/avatar-372a71a705681574.png",
+          "entryId": "media-i55-avatar-372a71a705681574"
+        }
+      ]
+    },
+    {
+      "id": "media-i275-photo-88c2c8e93370b5e8",
+      "path": "assets/photos/Стара-Сіль/Чабани/yevhen-demtsio-88c2c8e93370b5e8.png",
+      "sha256": "88c2c8e93370b5e843cf5145137375c103bd63c1b5bad5fba3f7a7fa24cb4d36",
+      "mimeType": "image/png",
+      "title": "Євген Демцьо",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/yevhen-i275/photo-88c2c8e93370b5e8.png",
+          "entryId": "media-i275-photo-88c2c8e93370b5e8"
         }
       ]
     }

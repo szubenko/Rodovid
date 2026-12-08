@@ -105,13 +105,15 @@ function PersonView({ screen }: { screen: MapScreen | 'person' }) {
     <div className={styles.viewTabs} aria-label="Перегляд людини">
       <Link to={`/tree/${personId}`} aria-current={screen === 'tree' ? 'page' : undefined}><Icon kind="tree" />Родинне коло</Link>
       <Link to={`/person/${personId}`} aria-current={screen === 'person' ? 'page' : undefined}><Icon kind="book" />Історія життя</Link>
+      <Link to={`/isi-relatives-2/${personId}`} aria-current={screen === 'isi-relatives-2' ? 'page' : undefined}><Icon kind="vertical" />Всі</Link>
       <Link to={`/horizontal/${personId}`} aria-current={screen === 'horizontal' ? 'page' : undefined}><Icon kind="horizontal" />Горизонтальний</Link>
       <Link to={`/vertical/${personId}`} aria-current={screen === 'vertical' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний</Link>
-      <Link to={`/vertical-design/${personId}`} aria-current={screen === 'vertical-design' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний 2</Link>
-      {import.meta.env.DEV && <Link to={`/isi-relatives/${personId}`} aria-current={screen === 'isi-relatives' ? 'page' : undefined}><Icon kind="vertical" />Усі</Link>}
-      <Link to={`/isi-relatives-2/${personId}`} aria-current={screen === 'isi-relatives-2' ? 'page' : undefined}><Icon kind="vertical" />Всі</Link>
-      {import.meta.env.DEV && <Link to={`/isi-relatives-minimal/${personId}`} aria-current={screen === 'isi-relatives-minimal' ? 'page' : undefined}><Icon kind="vertical" />Всі мін</Link>}
       <Link to={`/vertical-minimal/${personId}`} aria-current={screen === 'vertical-minimal' ? 'page' : undefined}><Icon kind="vertical" />Вертикальна мін</Link>
+      {import.meta.env.DEV && <>
+        <Link className={styles.developmentTab} to={`/vertical-design/${personId}`} aria-current={screen === 'vertical-design' ? 'page' : undefined}><Icon kind="vertical" />Вертикальний 2</Link>
+        <Link className={styles.developmentTab} to={`/isi-relatives/${personId}`} aria-current={screen === 'isi-relatives' ? 'page' : undefined}><Icon kind="vertical" />Усі</Link>
+        <Link className={styles.developmentTab} to={`/isi-relatives-minimal/${personId}`} aria-current={screen === 'isi-relatives-minimal' ? 'page' : undefined}><Icon kind="vertical" />Всі мін</Link>
+      </>}
       <span>{relationCount} рідних · {eventCount} подій</span>
     </div>
     <div className={isMap ? styles.mapSurface : styles.roomSurface}>

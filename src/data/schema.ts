@@ -114,8 +114,8 @@ export const mediaSchema = z.strictObject({
     path: assetPath, mimeType: z.enum(['image/jpeg', 'image/png']),
   }).optional(),
   title: z.string(), description: text.optional(), photoPlace: text.optional(),
-  photoCategories: z.array(z.enum(['zubenko-selected', 'four-sisters'])).optional(),
-  unidentifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters']).optional(), identifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters']).optional(), provenance,
+  photoCategories: z.array(z.enum(['zubenko-selected', 'four-sisters', 'contemporary'])).optional(),
+  unidentifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters', 'contemporary']).optional(), identifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters', 'contemporary']).optional(), provenance,
 }).refine((media) => !media.unidentifiedPhotoBranch || media.mimeType.startsWith('image/'), {
   message: 'Unidentified photos must be images', path: ['unidentifiedPhotoBranch'],
 }).refine((media) => !media.thumbnail || !media.mimeType.startsWith('audio/'), {

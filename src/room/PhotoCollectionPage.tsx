@@ -18,7 +18,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
   const family = useFamily()
   const location = useLocation()
   const [params, setParams] = useSearchParams()
-  const branch = params.get('branch') === 'four-sisters' ? 'four-sisters' : params.get('branch') === 'zubenko-selected' ? 'zubenko-selected' : params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
+  const branch = params.get('branch') === 'contemporary' ? 'contemporary' : params.get('branch') === 'four-sisters' ? 'four-sisters' : params.get('branch') === 'zubenko-selected' ? 'zubenko-selected' : params.get('branch') === 'zubenko' ? 'zubenko' : 'kernytski'
   const heading = useRef<HTMLHeadingElement>(null)
   const photos = collectFamilyPhotos(family, branch)
   const unidentified = params.get('unidentified') === '1'
@@ -53,7 +53,7 @@ export function PhotoCollectionPage({ showAtlasNavigation = false }: { showAtlas
         <label className={styles.branch}><span>Родина</span><select value={branch} onChange={event => {
           setParams({ branch: event.target.value }, { state: location.state })
         }}>
-          <option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option><option value="four-sisters">Чотири сестри</option>
+          <option value="kernytski">Стара Сіль</option><option value="zubenko">Чапліївка</option><option value="zubenko-selected">Зубенко</option><option value="four-sisters">Чотири сестри</option><option value="contemporary">Сучастність</option>
         </select></label>
       </div>
       {showAtlasNavigation ? <AtlasNavigation /> : <Link className={styles.back} to={hasReturn ? returnTo : `/tree/${family.config.homePersonId}`} state={fromMemories ? (location.state as { returnState?: unknown } | null)?.returnState : undefined}>{hasReturn ? fromMemories ? '← Повернутися до спогадів' : returnTo.startsWith('/person/') ? '← Повернутися до людини' : '← Повернутися до родоводу' : '← До родоводу'}</Link>}

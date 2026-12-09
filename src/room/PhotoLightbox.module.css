@@ -62,7 +62,8 @@
 .albumPage .imageArea { padding: 12px; }
 .albumPage .imageArea img { border: 8px solid white; }
 .albumPage .arrow { color: white; }
-.albumPage .description { position: relative; flex: 1; padding: 30px 0; background: url('./album-cottage.png') no-repeat right 20px bottom 20px / min(55%, 400px) auto; }
+.albumPage .description { position: relative; isolation: isolate; flex: 1; padding: 30px 0; background: transparent; }
+.albumPage .description::before { content: ''; position: absolute; inset: 0; background: url('./album-cottage.png') no-repeat right 20px bottom 20px / min(55%, 400px) auto; filter: grayscale(1) sepia(1) hue-rotate(55deg) saturate(0.75); opacity: 0.28; pointer-events: none; z-index: -1; }
 .albumPage .description h2, .albumPage .date { position: relative; padding-left: 48px; color: #35512b; }
 .albumPage .description h2 svg, .albumPage .date svg { position: absolute; left: 0; top: 0; width: 28px; height: 28px; color: #526f43; }
 .albumPage .description h2 { margin-top: 16px; }

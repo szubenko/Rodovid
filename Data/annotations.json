@@ -21404,6 +21404,21 @@
       "markdownFile": "memories/stara-sil/kernytski-chabany-stara-sil-stara-ropa.md"
     },
     {
+      "id": "memory-nataliia-childhood-stara-sil",
+      "personIds": [],
+      "branch": "kernytski",
+      "title": "Спогади бабусі Наталі про дитинство (Стара Сіль)",
+      "mediaIds": [],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/memories/stara-sil/nataliia-childhood-stara-sil.md",
+          "entryId": "memory-nataliia-childhood-stara-sil"
+        }
+      ],
+      "markdownFile": "memories/stara-sil/nataliia-childhood-stara-sil.md"
+    },
+    {
       "id": "family-story-kernytski-deportation-1947",
       "personIds": [],
       "branch": "kernytski",

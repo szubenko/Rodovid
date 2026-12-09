@@ -69,7 +69,9 @@ export function collectFamilyPhotos(family: FamilyData, branch?: PhotoBranch): C
   if (branch === 'zubenko-selected' || branch === 'four-sisters' || branch === 'contemporary') {
     const all = collectFamilyPhotos(family)
     const byId = new Map(all.map(photo => [photo.media.id, photo]))
-    return family.media.filter(media => media.photoCategories?.includes(branch) && !media.unidentifiedPhotoBranch && media.mimeType.startsWith('image/') && isGalleryPhoto(media)).map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
+    const categorized = family.media.filter(media => media.photoCategories?.includes(branch) && !media.unidentifiedPhotoBranch && media.mimeType.startsWith('image/') && isGalleryPhoto(media))
+    const ordered = branch === 'four-sisters' ? sortPhotosChronologically(categorized) : categorized
+    return ordered.map(media => byId.get(media.id) ?? { media, descriptions: media.description ? [photoDisplayDescription(media.description)] : [], personIds: [] })
   }
   const mediaById = new Map(family.media.map(item => [item.id, item]))
   const photos = new Map<string, CollectedPhoto>()

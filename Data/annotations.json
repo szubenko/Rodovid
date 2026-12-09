@@ -884,10 +884,8 @@
     {
       "id": "person-media-i275",
       "personId": "I275",
-      "photoIds": [
-        "media-i275-photo-88c2c8e93370b5e8"
-      ],
-      "portraitId": "media-i275-yevhen-avatar"
+      "photoIds": [],
+      "portraitId": "media-i275-photo-88c2c8e93370b5e8"
     },
     {
       "id": "person-media-i278",
@@ -1117,8 +1115,7 @@
       "photoIds": [
         "media-unidentified-stara-ropa-teshcha-96d0dd817e1d",
         "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
-        "media-unidentified-stara-sil-f6aca89acaaad51e4e68",
-        "media-i43-mariia-photo"
+        "media-unidentified-stara-sil-f6aca89acaaad51e4e68"
       ],
       "portraitId": "media-i43-mariia-photo"
     },
@@ -1587,7 +1584,8 @@
         "media-four-kernytski-1a86db331c68ad4b",
         "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
         "media-four-kernytski-584f5197e0fc095c",
-        "media-four-kernytski-a5f51817cae10ab6"
+        "media-four-kernytski-a5f51817cae10ab6",
+        "media-i3-i213-1984-odesa-857fd297677ebafa"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -1610,7 +1608,8 @@
         "media-four-kernytski-1a86db331c68ad4b",
         "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
         "media-four-kernytski-584f5197e0fc095c",
-        "media-four-kernytski-a5f51817cae10ab6"
+        "media-four-kernytski-a5f51817cae10ab6",
+        "media-i3-i213-1984-odesa-857fd297677ebafa"
       ],
       "portraitId": "media-i213-olia-avatar"
     },
@@ -7156,7 +7155,8 @@
         "height": 1944
       },
       "mimeType": "image/jpeg",
-      "title": "2007 рік",
+      "title": "Родинне фото",
+      "description": "2007",
       "photoCategories": [
         "four-sisters"
       ],
@@ -8368,7 +8368,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-33af8842c4c6",
-      "path": "assets/photos/Стара-Сіль/Чабани/Родина-Чабанів-33af8842.jpg",
+      "path": "assets/photos/Стара-Сіль/Родина-Чабанів-33af8842.jpg",
       "sha256": "fe1636c3925ac5bb5ef37d59b8fa627ac8d93c9efb5b152da354b2f1fe8f6610",
       "mimeType": "image/jpeg",
       "title": "Родина Чабанів",
@@ -8385,7 +8385,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-38f9a015c748",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-внизу-друга-зліва-38f9a015.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-внизу-друга-зліва-38f9a015.jpg",
       "sha256": "28ec9abc977f364f6fd182731867216a242b9ec4789e7dfac0661e0906706dcb",
       "mimeType": "image/jpeg",
       "title": "Групова фотографія",
@@ -8402,7 +8402,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-e869199d0e1d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-e869199d0e1d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-teshcha-e869199d0e1d.jpg",
       "sha256": "76318f9a1f508b61966a67e41ce2d5d5256594950ef13f4bb706b83d9d64b4e4",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -8511,7 +8511,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-d424de7df77a",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-d424de7df77a.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-d424de7df77a.jpg",
       "sha256": "800e329a16cbed646056c9ecd57173e67a4336dcbc162b76707829d80e916077",
       "mimeType": "image/jpeg",
       "title": "Алла",
@@ -8527,15 +8527,16 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-ce82f909d8de",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-Іван-Чабан-Микола-Керницький-і-Катерина-Сидір-ce82f909.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-Іван-Чабан-Микола-Керницький-і-Катерина-Сидір-ce82f909.jpg",
       "sha256": "748b27d740466cbdb7e8d423bf5574b981a637301a0ca8f624dc89d09e85216b",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-Іван-Чабан-Микола-Керницький-і-Катерина-Сидір-ce82f909.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-Іван-Чабан-Микола-Керницький-і-Катерина-Сидір-ce82f909.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан, Іван Чабан, Микола Керницький і Катерина Сидір",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -8546,7 +8547,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-5f9b0080957c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-5f9b0080957c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-teshcha-5f9b0080957c.jpg",
       "sha256": "954b9feb386a1492142b84e612c16c1796f42efd4bd8a4ed7c4dfdea2f5f3e7d",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -8578,7 +8579,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-f638588e5ecb",
-      "path": "assets/photos/НеІдентикованіЧабани/nevidoma-fotohrafiia-test.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/nevidoma-fotohrafiia-test.jpg",
       "sha256": "b32bb3041695169ea04fc6dacc1e361bfc8efbe9c1fda9eda093d7433d48fb13",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -8642,7 +8643,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-dfc768e336c6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-dfc768e336c6.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-teshcha-dfc768e336c6.jpg",
       "sha256": "72ab6daed172e2932431e3322c221f50f84c660cd0ca139a2efa0d69685d9b6a",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -8657,7 +8658,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-f739180c5c29",
-      "path": "assets/photos/Стара-Сіль/Чабани/Богдан-Чабан-з-Оксаною-Іванівною-Керницькою-f739180c.jpg",
+      "path": "assets/photos/Стара-Сіль/Богдан-Чабан-з-Оксаною-Іванівною-Керницькою-f739180c.jpg",
       "sha256": "b674bc0948587f9f7ac040340159ef48bf872a635231e3ae373360986036cc20",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -8674,7 +8675,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-69f2ad93dd8d",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-Чабан-з-родичами-69f2ad93.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-Чабан-з-родичами-69f2ad93.jpg",
       "sha256": "18082cc44dcb7cd869b2f54ef807e6434f764a718ccb564011276c0ce5ad2ada",
       "mimeType": "image/jpeg",
       "title": "Іван Чабан з родичами",
@@ -8727,7 +8728,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-ec59996ccc27",
-      "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Чабан-ec59996c.jpg",
+      "path": "assets/photos/Стара-Сіль/Михайло-Чабан-ec59996c.jpg",
       "sha256": "f23c5750d24ead0b557354e487192919f9e9984ec3714286afaa1fb3225867c7",
       "mimeType": "image/jpeg",
       "title": "Михайло Чабан",
@@ -8744,11 +8745,11 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-71420e1227dc",
-      "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Чабан-71420e12.jpg",
+      "path": "assets/photos/Стара-Сіль/Михайло-Чабан-71420e12.jpg",
       "sha256": "a9ecd9ef849958b901e70ad5525d7a6d8a59892bdf3eb498e3d50ab102cdc5b7",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Чабан-71420e12.jpg",
+        "path": "assets/photos/Стара-Сіль/Михайло-Чабан-71420e12.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
@@ -8782,7 +8783,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-c5f16708e555",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-c5f16708.jpg",
+      "path": "assets/photos/Стара-Сіль/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-c5f16708.jpg",
       "sha256": "c7d0eb7e3e59b458f2e710c24c2b866f89eacc256c38be9b271fe5cf431a5fa9",
       "mimeType": "image/jpeg",
       "title": "Весілля",
@@ -8799,7 +8800,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-28a17b891910",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-28a17b891910.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-28a17b891910.jpg",
       "sha256": "5faa0b7801e61a26ff2125f2b5bc842571973a49d827903e307ca7294c4fbdb4",
       "mimeType": "image/jpeg",
       "title": "Іван Чабан з Михайлом і Семеном Чабанами",
@@ -8815,7 +8816,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-28760264a44f",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-і-Марія-Чабани-з-онуками-28760264.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-і-Марія-Чабани-з-онуками-28760264.jpg",
       "sha256": "8f043577dd9ca32489b9d4cc7992b7d21dcc545cbc3db77a2d365582e7ce7a5b",
       "mimeType": "image/jpeg",
       "title": "Іван і Марія Чабани з онуками",
@@ -8832,7 +8833,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-8559cc4a4841",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-8559cc4a4841.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-teshcha-8559cc4a4841.jpg",
       "sha256": "2f780f48929b5bc6734b677e492927b03a437dbb142ab0656a81ab040f94b6a5",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -8847,7 +8848,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-6b2d702c04e7",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Ярослав-Чабан-і-Валентина-6b2d702c.jpg",
+      "path": "assets/photos/Стара-Сіль/Весілля-Ярослав-Чабан-і-Валентина-6b2d702c.jpg",
       "sha256": "4ace9a57daec4bbd5676a4eaaaa33732034fa2609b944b74cd700d5534d9b8e7",
       "mimeType": "image/jpeg",
       "title": "Весілля",
@@ -8864,7 +8865,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-4060f59a50ca",
-      "path": "assets/photos/Стара-Сіль/Чабани/Родина-Чабанів-4060f59a.jpg",
+      "path": "assets/photos/Стара-Сіль/Родина-Чабанів-4060f59a.jpg",
       "sha256": "fe62506e9a04bdc0d3c5fe30a5b40da63a79817b630ac3015b65f42e902d0dae",
       "mimeType": "image/jpeg",
       "title": "Родина Чабанів",
@@ -8881,7 +8882,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-b46ffdc0d176",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-b46ffdc0d176.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-b46ffdc0d176.jpg",
       "sha256": "dc7b12386b7c2a73f15078b2b0d9639c5c5881fc2405214a2600e3e660d3e38c",
       "mimeType": "image/jpeg",
       "title": "т. Марія та Наталія Іванівна",
@@ -8930,7 +8931,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-a02dbfeb3883",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-Чабан-з-родичами-a02dbfeb.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-Чабан-з-родичами-a02dbfeb.jpg",
       "sha256": "c3a1a755ac0f8c16a59e5aba1e85a6736fb3fb9f7007210648cd14612c4a7f09",
       "mimeType": "image/jpeg",
       "title": "Іван Чабан з родичами",
@@ -8947,7 +8948,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-81065ad1525f",
-      "path": "assets/photos/Стара-Сіль/Чабани/Михаїл-Чабан-81065ad1.jpg",
+      "path": "assets/photos/Стара-Сіль/Михаїл-Чабан-81065ad1.jpg",
       "sha256": "5935c453dd196f8197e791376a5dcf6ff83ab2c604e1db20c90169ce8facd67a",
       "mimeType": "image/jpeg",
       "title": "Михаїл Чабан",
@@ -8981,7 +8982,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-e8a5e9ed4b67",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-e8a5e9ed4b67.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-e8a5e9ed4b67.jpg",
       "sha256": "4d7b1c887ee9f9bc5900beed363071c7dfe05a64ae1ea2df453f63daea6ed509",
       "mimeType": "image/jpeg",
       "title": "Михайло Чабан",
@@ -8997,11 +8998,10 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-cfed7d3b64d0",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-cfed7d3b64d0.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-cfed7d3b64d0.jpg",
       "sha256": "2b7a6f60cfa80fb76e5b1bf0012d6586459f692a73b7c2ec5def10a8805f56fa",
       "mimeType": "image/jpeg",
       "title": "Фотографія від 20.07.1957",
-      "description": "20.07.1957",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -9013,7 +9013,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-d74d5137df3c",
-      "path": "assets/photos/Стара-Сіль/Чабани/Посередині-свати-Марія-Чабан-і-Іван-Чабан-та-інші-d74d5137.jpg",
+      "path": "assets/photos/Стара-Сіль/Посередині-свати-Марія-Чабан-і-Іван-Чабан-та-інші-d74d5137.jpg",
       "sha256": "1d2f9a18eaf6faf59e412417cf20d4517e6a5b6bf3b91701a015c35b0712ee9a",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -9030,7 +9030,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-6a877aca0d06",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-Іван-Чабан-і-Марія-Степанівна-Чабан-6a877aca.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-Іван-Чабан-і-Марія-Степанівна-Чабан-6a877aca.jpg",
       "sha256": "27d3bbc4bd53373efb2f076d53bfdea5b12fedc861d0e13392249116fb6bfb86",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -9047,7 +9047,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-15df8fc91d4c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-15df8fc91d4c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-teshcha-15df8fc91d4c.jpg",
       "sha256": "8f0240f6589a4b14eba51b27b242f802a3916e6f2a44376c975b23225a547e2c",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9079,7 +9079,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-6658f56a1701",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-6658f56a1701.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-6658f56a1701.jpg",
       "sha256": "82762a2799bc60251f38ddd219a45558017882696cc2e966aaa3b429370002bd",
       "mimeType": "image/jpeg",
       "title": "Ярослав Чабан, Ольга Миколавна Гаваль та Семен Чабан",
@@ -9095,7 +9095,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-36fddff10aa2",
-      "path": "assets/photos/Стара-Сіль/Чабани/Посередині-Марія-Іванівна-Чабан-та-інші-36fddff1.jpg",
+      "path": "assets/photos/Стара-Сіль/Посередині-Марія-Іванівна-Чабан-та-інші-36fddff1.jpg",
       "sha256": "3219c367f2e20fa21f053b5b0571e4d5d18bcbf426767ef74b7029687e40a6c3",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -9112,7 +9112,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-33a9dbe8d0ab",
-      "path": "assets/photos/Стара-Сіль/Чабани/Родина-Івана-Чабана-і-Казимир-Землянський-33a9dbe8.jpg",
+      "path": "assets/photos/Стара-Сіль/Родина-Івана-Чабана-і-Казимир-Землянський-33a9dbe8.jpg",
       "sha256": "18cba6571be36dacd9b6a0ad2acc4dedce8fb07b6f37ae910d75f65217ef57d0",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -9129,7 +9129,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-a3f4f0c73a48",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-Чабан-із-сестрами-a3f4f0c7.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-Чабан-із-сестрами-a3f4f0c7.jpg",
       "sha256": "d6347d439ca84b25df7da142aad82cc906ab19facc8ecc97a68f982d1177ec4b",
       "mimeType": "image/jpeg",
       "title": "Іван Чабан із сестрами",
@@ -9146,7 +9146,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-2008fead35b7",
-      "path": "assets/photos/Стара-Сіль/Чабани/Родина-Чабанів-2008fead.jpg",
+      "path": "assets/photos/Стара-Сіль/Родина-Чабанів-2008fead.jpg",
       "sha256": "bec3440036bb2b3b50e71378674c8ceff99674f63ab22f389490abf6c31517a8",
       "mimeType": "image/jpeg",
       "title": "Родина Чабанів",
@@ -9180,7 +9180,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-f2825affd2f8",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-f2825affd2f8.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-f2825affd2f8.jpg",
       "sha256": "90b9c73d563fafd7db9da39b178df293c3e025383a860f114a61b60d17e71df3",
       "mimeType": "image/jpeg",
       "title": "Сестри Катерина та Стефанія Чабан",
@@ -9196,7 +9196,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-e99d15624199",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-e99d15624199.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-e99d15624199.jpg",
       "sha256": "0408a8fcb96f9be62efd4bbef442d3737fbff449c02c2681d06ec2c071df3859",
       "mimeType": "image/jpeg",
       "title": "Піцикевичі",
@@ -9212,7 +9212,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-77c2b050b243",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-77c2b050b243.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-77c2b050b243.jpg",
       "sha256": "84ba7646e8b681ea21dbc2ba9c0dfc1a487c5d7562309e95e8a93b86e0afc24e",
       "mimeType": "image/jpeg",
       "title": "Гавалі та Михайло Чабан",
@@ -9262,7 +9262,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-teshcha-1762b7cdd2ae",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-teshcha-1762b7cdd2ae.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-ropa-unidentified-teshcha-1762b7cdd2ae.jpg",
       "sha256": "94dd082e146beeca8a41fc1ead2307177f9db8823236bba3e83fbed79398e673",
       "mimeType": "image/jpeg",
       "title": "Піцекевичі",
@@ -9278,7 +9278,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-scan-43",
-      "path": "assets/photos/НеІдентикованіЧабани/1950-scan-43.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/1950-scan-43.jpg",
       "sha256": "09ba9044f85023d41b106ec71279b804118574b2f75fd416509c17360a9bcbe8",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9295,7 +9295,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-scan-44",
-      "path": "assets/photos/НеІдентикованіЧабани/1953-рік-scan-44.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/1953-рік-scan-44.jpg",
       "sha256": "26d0b4470329502cd2fdfa96da85c23213daeccb4a467f90eb60ba0615674256",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9311,7 +9311,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-scan-38",
-      "path": "assets/photos/НеІдентикованіЧабани/25-6-1956-scan-38.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/25-6-1956-scan-38.jpg",
       "sha256": "d7c4e8ab1b53d3ec75b65f1e201f2ac72b2399da118f17743b6d983f0aeb43ae",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9327,7 +9327,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-scan-42",
-      "path": "assets/photos/НеІдентикованіЧабани/1953-рік-scan-42.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/1953-рік-scan-42.jpg",
       "sha256": "024488d947250bcbb59cb9af50cbd9193fe04c2243c9207658e246acdc53a6f3",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9343,7 +9343,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-2bff66c7",
-      "path": "assets/photos/НеІдентикованіЧабани/Після-закінчення-першого-класу-Дем-янко-був-у-2bff66c7.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/Після-закінчення-першого-класу-Дем-янко-був-у-2bff66c7.jpg",
       "sha256": "ba003e15117b214a4ede8490da41827e3d75c537d00134aa0ec8cc326612670f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9359,7 +9359,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-9917e3f8",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-9917e3f8.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-9917e3f8.jpg",
       "sha256": "0b880d0a9c13f8570fe48f8dddb3505e2286aef7f1126eadd72c76d7e6659cf7",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9374,7 +9374,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-fe3fdd07",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-fe3fdd07.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-fe3fdd07.jpg",
       "sha256": "b30e74e8a83c2775ac6f8f6b46e7e5fb7d34dddb2209bf6ab74aa2fdd3c3656f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9389,7 +9389,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-d39c4c02",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-d39c4c02.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-d39c4c02.jpg",
       "sha256": "389ce29d9bb7b7b35fa75a7087fd710e13f6c2e2e6b7fe2b42f439d7a3712511",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9404,7 +9404,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-a8de26c5",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-a8de26c5.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-a8de26c5.jpg",
       "sha256": "525615121d2d82178fe6e5bcde4b298a102905aaa776b29d869432a33c5f4aae",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9419,7 +9419,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-60d3b8ce",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-60d3b8ce.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-60d3b8ce.jpg",
       "sha256": "1c6cc06d61fd198bcef57c0b2d7b9f81b04a47a2b7d95cdabde24ce99cf29b36",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9434,7 +9434,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-6879bb8e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-6879bb8e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-6879bb8e.jpg",
       "sha256": "418b9a36b029181f8c3745c3d0507546e3e61bd43200580a2a3076a5333d5eb4",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9449,7 +9449,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-072cb18b",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-072cb18b.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-072cb18b.jpg",
       "sha256": "c4ae43dc1a388f7f874599ae300a380aee99d0295156994f157d4460d82a8625",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9464,7 +9464,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-63eccf8a",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-63eccf8a.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-63eccf8a.jpg",
       "sha256": "0d0b921cffcfc4bdd151868c417eaf650cc761ac86fffdbf085cea8459d26a69",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9479,7 +9479,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-5604c68c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-5604c68c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-5604c68c.jpg",
       "sha256": "b8b1d7d37b4afe3bb7fd7561184e3395cc3d3de308859b7638076eaf96395641",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9494,7 +9494,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-20a42ad7",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-20a42ad7.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-20a42ad7.jpg",
       "sha256": "bfc08fbca0c4d878953eaccf6a20a7173dc1dd43fe8a32fd5117b4b89ba890dc",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9509,7 +9509,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-ce090131",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-ce090131.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-ce090131.jpg",
       "sha256": "520e428fbd942efcc8b60e7abf32ec0d904467c75ec40b62c19715ad02439d94",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9524,7 +9524,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-f922851c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-f922851c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-f922851c.jpg",
       "sha256": "08203c99e9f9b889bd5283b75adb121c6840e25cc3769682561e1532d4281471",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9539,7 +9539,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-feae680d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-feae680d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-feae680d.jpg",
       "sha256": "0c85a7a6501107989bf0a7b74e130033ef06b135cebff87442bc8206c1c37da0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9571,7 +9571,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-1954-13",
-      "path": "assets/photos/НеІдентикованіЧабани/Фотографія-1954-року-1954-13.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/Фотографія-1954-року-1954-13.jpg",
       "sha256": "dee51e9f4e26e13cf4b8843b11c175bdb51abd446d4af955ead0c06e952feb4c",
       "mimeType": "image/jpeg",
       "title": "Фотографія 1954 року",
@@ -9587,7 +9587,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-4179c40c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-4179c40c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-4179c40c.jpg",
       "sha256": "199b08cd3f2ff59ca234fbc0d1585bfcc1aac7bc095ee529e0ab4b36bcf46ea0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9602,7 +9602,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-0c8280e5",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-0c8280e5.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-0c8280e5.jpg",
       "sha256": "264535ad2a67d19534adb5068603f9b92779de60ef66b045117f85b6e1134010",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9617,7 +9617,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-3a0b3e3d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-3a0b3e3d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-3a0b3e3d.jpg",
       "sha256": "5d4248a68c7cf11846b0bc1000f6ef769f8e55f00ab3a7abec7ca3015839882a",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9632,7 +9632,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-bb04dbf9",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-bb04dbf9.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-bb04dbf9.jpg",
       "sha256": "c49a5c732ef8ec89ad99ce12d055f8e91848bfc2272dc2c4dd21e0e665dddcd7",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9651,7 +9651,7 @@
       "sha256": "003f578bb13f8ce79ed61b344450fa26eed77960efc64e54f710c8c757e86c5f",
       "mimeType": "image/jpeg",
       "title": "Фотографія 6.05.1950",
-      "description": "село Стара Сіль\nКазимир Землянський і Марія посередині зверху.\n6.05.1950",
+      "description": "Казимир Землянський і Марія посередині зверху.",
       "photoPlace": "Стара Сіль",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -9664,7 +9664,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-d3d2a8ea",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-d3d2a8ea.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-d3d2a8ea.jpg",
       "sha256": "aa8a44991a7ac2e402da893be58614f130d5d3e1292a8f96c6f09e911a1176f6",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9696,7 +9696,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-ff5cd8e6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-ff5cd8e6.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-ff5cd8e6.jpg",
       "sha256": "3cfb97298dda345b3bca059e252597641733284ffa3e5c0d02800616ece12355",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9711,7 +9711,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-68c2cbf1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-68c2cbf1.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-68c2cbf1.jpg",
       "sha256": "2933bee412dd6a7bc284ddbd8d11d3b7f6a57a4cb5f1be8be005dbf4ee7b5528",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9726,7 +9726,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-36b04e3c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-36b04e3c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-36b04e3c.jpg",
       "sha256": "0276ebb34147afbb19e63d694e46790752faf1501708535a8a88a4dfa66e89e6",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9741,7 +9741,7 @@
     },
     {
       "id": "media-unidentified-stara-ropa-7097c944",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-ropa-unidentified-7097c944.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-ropa-unidentified-7097c944.jpg",
       "sha256": "a8b5ebfc8f923b74d6c2fe76f468f011409e7e57d48b7db2db54b76ab68a952e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -9772,7 +9772,7 @@
     },
     {
       "id": "media-unidentified-brata-volodymyra-1954",
-      "path": "assets/photos/НеІдентикованіЧабани/nevidomyi-brat-volodymyra-1954.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/nevidomyi-brat-volodymyra-1954.jpg",
       "sha256": "6e3fa915e8710055f41763a103b68b9338a08f22f96d3c50208fe862616b5ece",
       "mimeType": "image/jpeg",
       "title": "Фотографія 1954 року",
@@ -9788,7 +9788,7 @@
     },
     {
       "id": "media-unidentified-spomyn-iz-sybira-1954-01-14",
-      "path": "assets/photos/НеІдентикованіЧабани/spomyn-iz-sybira-1954-01-14.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/spomyn-iz-sybira-1954-01-14.jpg",
       "sha256": "bef468d621389ac5ca0ce167b95beb662712dfddbc21d879bff6730cf9a84404",
       "mimeType": "image/jpeg",
       "title": "Спомин із Сибіра",
@@ -9804,11 +9804,11 @@
     },
     {
       "id": "media-unidentified-test-photo",
-      "path": "assets/photos/НеІдентикованіЧабани/nevidoma-fotohrafiia-test.jpg",
+      "path": "assets/photos/Стара-Сіль/nevidoma-fotohrafiia-test.jpg",
       "sha256": "b32bb3041695169ea04fc6dacc1e361bfc8efbe9c1fda9eda093d7433d48fb13",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/НеІдентикованіЧабани/nevidoma-fotohrafiia-test.jpg",
+        "path": "assets/photos/Стара-Сіль/nevidoma-fotohrafiia-test.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Іван Керницький",
@@ -9816,7 +9816,7 @@
       "provenance": [
         {
           "kind": "supplement",
-          "file": "Data/assets/photos/НеІдентикованіЧабани/nevidoma-fotohrafiia-test.jpg",
+          "file": "Data/assets/photos/Стара-Сіль/nevidoma-fotohrafiia-test.jpg",
           "entryId": "media-unidentified-test-photo"
         }
       ]
@@ -9846,7 +9846,7 @@
     },
     {
       "id": "kernytski-deportation-image",
-      "path": "assets/photos/Стара-Сіль/Чабани/kernytski-deportation-image.png",
+      "path": "assets/photos/Стара-Сіль/kernytski-deportation-image.png",
       "sha256": "1cd86ec4fe12bdbcfc3f1ec58c80bb35ca1a934c9a7fbaf73063bcf6c7a0b5f8",
       "mimeType": "image/png",
       "title": "Залізничні вагони та вантажівки — ілюстрація до родинної розповіді",
@@ -9935,7 +9935,7 @@
     },
     {
       "id": "media-i106-i178-chaban-patsykevych-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/ганна-чабан-михайло-пацикевич.png",
+      "path": "assets/photos/Стара-Сіль/ганна-чабан-михайло-пацикевич.png",
       "sha256": "1acd9fc61c089adaad471aff4549b2fef02cacdb6da2030e0857627c234caef3",
       "dimensions": {
         "width": 1448,
@@ -9943,11 +9943,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/ганна-чабан-михайло-пацикевич.png",
+        "path": "assets/photos/Стара-Сіль/ганна-чабан-михайло-пацикевич.png",
         "mimeType": "image/png"
       },
       "title": "Ганна Іллівна Чабан та Михайло Іванович Піцикевич",
       "description": "Ганна Іллівна Чабан та Михайло Іванович Піцикевич.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -10210,7 +10211,7 @@
     },
     {
       "id": "media-i105-kateryna-photo-2",
-      "path": "assets/photos/Стара-Сіль/Чабани/i105-чабан-катерина-фото-2.png",
+      "path": "assets/photos/Стара-Сіль/i105-чабан-катерина-фото-2.png",
       "sha256": "a712dedb74bfb19ec9948a0ad5bf3cf237f3534c0ed8ea1cfc03823dcd346a0c",
       "dimensions": {
         "width": 1091,
@@ -10218,10 +10219,11 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/i105-чабан-катерина-фото-2.png",
+        "path": "assets/photos/Стара-Сіль/i105-чабан-катерина-фото-2.png",
         "mimeType": "image/png"
       },
       "title": "Чабан Катерина Іллівна",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -10232,7 +10234,7 @@
     },
     {
       "id": "media-i54-mykhailo-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/i54-чабан-михайло-ілліч-фото.png",
+      "path": "assets/photos/Стара-Сіль/i54-чабан-михайло-ілліч-фото.png",
       "sha256": "267feb6b819e640f765d627315a121c72b3b618174c3bd2f9ca76c35419fc4b6",
       "dimensions": {
         "width": 1448,
@@ -10240,11 +10242,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/i54-чабан-михайло-ілліч-фото.png",
+        "path": "assets/photos/Стара-Сіль/i54-чабан-михайло-ілліч-фото.png",
         "mimeType": "image/png"
       },
       "title": "Михайло Ілліч Чабан — фотографія",
       "description": "Михайло Ілліч Чабан. Фотографію надано власником.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -11664,7 +11667,7 @@
     },
     {
       "id": "media-i103-history-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабан-ярослав-іванович-історія.png",
+      "path": "assets/photos/Сучасність/чабан-ярослав-іванович-історія.png",
       "sha256": "7d3aeaa7797f76035f7e6c751d16625e30b9ae1b303573d6bab9d61d8da5c3b1",
       "dimensions": {
         "width": 322,
@@ -11672,12 +11675,16 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабан-ярослав-іванович-історія.png",
+        "path": "assets/photos/Сучасність/чабан-ярослав-іванович-історія.png",
         "mimeType": "image/png"
       },
       "title": "Ярослав Іванович Чабан",
       "description": "Ярослав Іванович Чабан\nНадано власником 30.10.2026.",
       "photoPlace": "Копейськ",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -12107,7 +12114,7 @@
     },
     {
       "id": "media-i29-kustanay-1958",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабан-наталія-іванівна-кустанай-1958.png",
+      "path": "assets/photos/Стара-Сіль/чабан-наталія-іванівна-кустанай-1958.png",
       "sha256": "fc5952e4851f1b20ab5da44c446a3ecd9856db4a95f70e9102a03c6b3e24f62a",
       "dimensions": {
         "width": 1086,
@@ -12115,11 +12122,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабан-наталія-іванівна-кустанай-1958.png",
+        "path": "assets/photos/Стара-Сіль/чабан-наталія-іванівна-кустанай-1958.png",
         "mimeType": "image/png"
       },
       "title": "Наталія Іванівна Чабан — Кустанай, 1958 рік",
       "description": "Наталія Іванівна Чабан\nКустанай 1958 рік",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12734,7 +12742,7 @@
     },
     {
       "id": "media-chabany-kopeysk-1961",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабани-копейськ-1961.png",
+      "path": "assets/photos/Стара-Сіль/чабани-копейськ-1961.png",
       "sha256": "e07a4be8732c69ea32922624c29f1f3375eec7f7e38352c3fad38345fb73d38a",
       "dimensions": {
         "width": 1086,
@@ -12742,12 +12750,13 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабани-копейськ-1961.png",
+        "path": "assets/photos/Стара-Сіль/чабани-копейськ-1961.png",
         "mimeType": "image/png"
       },
       "title": "Чабани — Копейськ 1961",
       "description": "1961 Копейськ\n\nЧабан Богдан Іванович  (19 роки)\nЧабан Іван Ількович (52 роки)\nЧабан Михайло Ількович (40 роки)\nЧабан Марія Антонівна (52 роки)\nЧабан Марія Степанівна (58 роки)\n\nЧабан Семен Іванович (дитина 7 років)",
       "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12937,7 +12946,7 @@
     },
     {
       "id": "media-chabany-kopeysk-1965",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабани-копейськ-1965.png",
+      "path": "assets/photos/Стара-Сіль/чабани-копейськ-1965.png",
       "sha256": "7dfa22c3c18cdb7d57efa1d32fce7bee3b2003b4d9f58416c4fb1c397862f186",
       "dimensions": {
         "width": 1404,
@@ -12945,12 +12954,13 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабани-копейськ-1965.png",
+        "path": "assets/photos/Стара-Сіль/чабани-копейськ-1965.png",
         "mimeType": "image/png"
       },
       "title": "Чабани — Копейськ 1965",
       "description": "1965 Копейськ\nБіля бараку зі сторони квартири Чабанів, вікно кухні\n\nЧабан Михайло Іванович\nЧабан Іван Ількович\n\nЧабан Марія Антонівна\nЧабан Марія Степанівна\nБачинська Антоніна (хрестна мама Семена Івановича Чабана)",
       "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -12995,7 +13005,7 @@
     },
     {
       "id": "media-chabany-havali-kopeysk-1958",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабани-гавалі-копейськ-1958.png",
+      "path": "assets/photos/Стара-Сіль/чабани-гавалі-копейськ-1958.png",
       "sha256": "14ef9fc9b23dba6b1dc2d5440378e30bae43fba24d744b56bd0db88a6714d247",
       "dimensions": {
         "width": 1470,
@@ -13003,12 +13013,13 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабани-гавалі-копейськ-1958.png",
+        "path": "assets/photos/Стара-Сіль/чабани-гавалі-копейськ-1958.png",
         "mimeType": "image/png"
       },
       "title": "Чабани та Гавалі — Копейськ 1958",
       "description": "1958 Копейськ\nВ гості до Чабанів завіталі Гавалі\n\nГаваль Микола\nЧабан Богдан Іванович\nГаваль Стефанія Ільківна\nКерницький Іван Миколайович\nЧабан Наталія Іванівна\nЧабан Михайло Іванович\nЧабан Іван Ількович та Марія Антонівна\nКерницькі Катерина Федірівна та Микола Йосопович\nЧабан Михайло Іванович\nГаваль Ольга Миколаївна\nЧабан Семен Іванович",
       "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13169,7 +13180,7 @@
     },
     {
       "id": "media-i104-photo-portrait",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабан-михайло-іванович-портрет.png",
+      "path": "assets/photos/Стара-Сіль/чабан-михайло-іванович-портрет.png",
       "sha256": "efcf2524b04a7441f35e7cb8d026e93c883a616cd82f24f98154c3ef5204267a",
       "dimensions": {
         "width": 1024,
@@ -13177,11 +13188,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабан-михайло-іванович-портрет.png",
+        "path": "assets/photos/Стара-Сіль/чабан-михайло-іванович-портрет.png",
         "mimeType": "image/png"
       },
       "title": "Чабан Михайло Іванович — портрет",
       "description": "Михайло Іванович Чабан.",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13192,7 +13204,7 @@
     },
     {
       "id": "media-i104-i53-chabany-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/чабан-михайло-семен-івановичі.png",
+      "path": "assets/photos/Стара-Сіль/чабан-михайло-семен-івановичі.png",
       "sha256": "d151ccaca159fccb3e943370d485eff4e1893c37a4203fd5b1d9a934b4517dcf",
       "dimensions": {
         "width": 1448,
@@ -13200,11 +13212,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/чабан-михайло-семен-івановичі.png",
+        "path": "assets/photos/Стара-Сіль/чабан-михайло-семен-івановичі.png",
         "mimeType": "image/png"
       },
       "title": "Михайло та Семен Івановичі Чабани",
       "description": "Михайло Іванович Чабан\nСемен Іванович Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13284,7 +13297,7 @@
     },
     {
       "id": "media-i108-vasyl-photo",
-      "path": "assets/photos/Стара-Сіль/Чабани/i108-чабан-василь-фото.png",
+      "path": "assets/photos/Стара-Сіль/i108-чабан-василь-фото.png",
       "sha256": "0444749717dc5cd2fc502af0b46c9b0e58dc03e6a8037badaa9cfcbe0d646530",
       "dimensions": {
         "width": 1087,
@@ -13292,11 +13305,12 @@
       },
       "mimeType": "image/png",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/i108-чабан-василь-фото.png",
+        "path": "assets/photos/Стара-Сіль/i108-чабан-василь-фото.png",
         "mimeType": "image/png"
       },
       "title": "Чабан Василь Антонович",
       "photoPlace": "Стара Сіль",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -13486,7 +13500,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-28ac06de9075bfaca012",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-28ac06de9075bfaca012.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-28ac06de9075bfaca012.jpg",
       "sha256": "28ac06de9075bfaca012561463adb2535acca05cf070b9d96520e45c6a94910e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13501,7 +13515,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1c2e19c05f4a143bda8d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-1c2e19c05f4a143bda8d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-1c2e19c05f4a143bda8d.jpg",
       "sha256": "1c2e19c05f4a143bda8de1f32ac7d9382519147140969c00027ccfec8e4129f7",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13516,7 +13530,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-956829a61295b6b2ff8e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-956829a61295b6b2ff8e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-956829a61295b6b2ff8e.jpg",
       "sha256": "956829a61295b6b2ff8e01e514109993302ca8e2f66d967ba435d6e603d805ac",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13531,7 +13545,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b274026ef52c87151d38",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b274026ef52c87151d38.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-b274026ef52c87151d38.jpg",
       "sha256": "b274026ef52c87151d38922dc8e59f75e5421d5ee66faefd173feed40427b223",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13546,7 +13560,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-12b3066b737f28402c78",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-12b3066b737f28402c78.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-12b3066b737f28402c78.jpg",
       "sha256": "12b3066b737f28402c780ea5fc0a8154253b46af1fbd23e6bd10870ba3cef9f1",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13561,7 +13575,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-6235872e9443877e6de5",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-6235872e9443877e6de5.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-6235872e9443877e6de5.jpg",
       "sha256": "6235872e9443877e6de5e357ad0bc0e510eabefcb19eaf851cd0539c18deccff",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13576,7 +13590,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-bb7e7a412dd7c2fae23d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-bb7e7a412dd7c2fae23d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-bb7e7a412dd7c2fae23d.jpg",
       "sha256": "bb7e7a412dd7c2fae23d91779d6dae8f039aa1c4771c56587a8732a5e2531f16",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13591,7 +13605,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-67034331067cb3973380",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-67034331067cb3973380.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-67034331067cb3973380.jpg",
       "sha256": "67034331067cb3973380e429745747a4cbbc4f9648466ee6e149433ed3123fd0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13606,7 +13620,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-68739c19437cfd1932e1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-68739c19437cfd1932e1.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-68739c19437cfd1932e1.jpg",
       "sha256": "68739c19437cfd1932e1c685eb6ca27bbc30badffe5c27242c3e0bce02acf63a",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13621,7 +13635,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0c9d7290b5c53e245b4d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0c9d7290b5c53e245b4d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0c9d7290b5c53e245b4d.jpg",
       "sha256": "0c9d7290b5c53e245b4d2386cc0389d7ac482faef3bf5b0676d52074f3151eee",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13636,7 +13650,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-728a9de01404fa878551",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-728a9de01404fa878551.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-728a9de01404fa878551.jpg",
       "sha256": "728a9de01404fa878551bda418eb3cb59f5d551a77657095bb1314194ff29430",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13651,7 +13665,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ebfc335f6a69005811a1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ebfc335f6a69005811a1.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ebfc335f6a69005811a1.jpg",
       "sha256": "ebfc335f6a69005811a147ca13e6043bbaa8cfce57a9534085914010cc501b9e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13666,7 +13680,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-96edd9c649d8322b8d4b",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-96edd9c649d8322b8d4b.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-96edd9c649d8322b8d4b.jpg",
       "sha256": "96edd9c649d8322b8d4b64106f713847ea1601a7e2ba6aa9c77d243390aeaa2f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13681,7 +13695,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-022382e05fa605c716e5",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-022382e05fa605c716e5.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-022382e05fa605c716e5.jpg",
       "sha256": "022382e05fa605c716e5dbfe3aec403a5827ea2aac6c123e503dd48dcd112df3",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13696,7 +13710,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-2e6a434242bc9f1b061f",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-2e6a434242bc9f1b061f.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-2e6a434242bc9f1b061f.jpg",
       "sha256": "2e6a434242bc9f1b061f244db36aa6f4ebfbbbdf19d86e3e4e402adf03757b8b",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13711,7 +13725,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-637a0194a3eb8c84685c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-637a0194a3eb8c84685c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-637a0194a3eb8c84685c.jpg",
       "sha256": "637a0194a3eb8c84685cce9e365a08d3111f8fd63b749121ef493385c6916d9d",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13726,7 +13740,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b7d8405d49dcbf8aa5ba",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b7d8405d49dcbf8aa5ba.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-b7d8405d49dcbf8aa5ba.jpg",
       "sha256": "b7d8405d49dcbf8aa5baa0fda590f9c0f99f5414e335adea64d4a60246459f69",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13741,7 +13755,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-67b5cc865b8d001eb206",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-67b5cc865b8d001eb206.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-67b5cc865b8d001eb206.jpg",
       "sha256": "67b5cc865b8d001eb206b9e99907f8867f081397b638529ecbb90e9175c46b6e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13756,7 +13770,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-8531319dd1e3149e9589",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-8531319dd1e3149e9589.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-8531319dd1e3149e9589.jpg",
       "sha256": "8531319dd1e3149e9589b192a4b03cd2bfe06c07222d91cf2aa7d5dbdf5fb4fe",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13771,7 +13785,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-11c4471d05d1b8437aae",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-11c4471d05d1b8437aae.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-11c4471d05d1b8437aae.jpg",
       "sha256": "11c4471d05d1b8437aaec03cd813d7882e2508ba07f76af4f9245fd503abb9cb",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13786,7 +13800,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-608650634d848f5baee1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-608650634d848f5baee1.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-608650634d848f5baee1.jpg",
       "sha256": "608650634d848f5baee1cada725fffb4f523e80ddb77f7c7c43032749f2562b2",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13818,7 +13832,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-9f6f3cc395d155bdd6cc",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-9f6f3cc395d155bdd6cc.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-9f6f3cc395d155bdd6cc.jpg",
       "sha256": "9f6f3cc395d155bdd6ccde9f76d04c5b2e8f1817c6090fa96cbccccf1e207fb2",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13833,7 +13847,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ad43d67f0dd4018401dc",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ad43d67f0dd4018401dc.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ad43d67f0dd4018401dc.jpg",
       "sha256": "ad43d67f0dd4018401dce2b0722557a1d26b931244d8925f9a4af2867ff14b2e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13848,7 +13862,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-680dff8130d1d555ac7d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-680dff8130d1d555ac7d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-680dff8130d1d555ac7d.jpg",
       "sha256": "680dff8130d1d555ac7d9de73ebd31b34b5f646ff21f79b5711dbebfd075f4f9",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13863,7 +13877,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-f25abefc71a0697226ac",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-f25abefc71a0697226ac.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-f25abefc71a0697226ac.jpg",
       "sha256": "f25abefc71a0697226aca5241e8ad54e4a18316a068f3042616fb9af00bdb9bc",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13878,7 +13892,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-fcf240893b785fd2d374",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-fcf240893b785fd2d374.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-fcf240893b785fd2d374.jpg",
       "sha256": "fcf240893b785fd2d374d91df35aa22c4d85e4f0567468b91a61efa7ceb11c5b",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13893,7 +13907,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-4706ba7aedd21cf2fe1c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-4706ba7aedd21cf2fe1c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-4706ba7aedd21cf2fe1c.jpg",
       "sha256": "4706ba7aedd21cf2fe1c7e9d516f3f6ca605fb8624c1ad846e429d42b7f1ea38",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13908,7 +13922,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-91c50589a6e5da6645df",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-91c50589a6e5da6645df.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-91c50589a6e5da6645df.jpg",
       "sha256": "91c50589a6e5da6645dfe3cca7454c44b845503d6c5662891aa2d4959b4621c2",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13923,7 +13937,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-e3b466ec1fef6ebbeb01",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-e3b466ec1fef6ebbeb01.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-e3b466ec1fef6ebbeb01.jpg",
       "sha256": "e3b466ec1fef6ebbeb0155701cf49a9cc0443af8c72962c14a03b5ca7ca6c492",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13939,7 +13953,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ec934f6694652398db9f",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ec934f6694652398db9f.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ec934f6694652398db9f.jpg",
       "sha256": "ec934f6694652398db9fe3e43b6c5fccd589e7816070abae54fc9e5dffadd1b3",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13955,7 +13969,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-321b27f7eeae3cc9ceff",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-321b27f7eeae3cc9ceff.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-321b27f7eeae3cc9ceff.jpg",
       "sha256": "321b27f7eeae3cc9ceffbdd40c91ac4946bb8e21ad38c4628376418802f3649e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13971,7 +13985,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-628df8d4365b8324da78",
-      "path": "assets/photos/НеІдентикованіЧабани/Прадід-і-правнучки-628df8d4.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/Прадід-і-правнучки-628df8d4.jpg",
       "sha256": "628df8d4365b8324da785ceff95cc4acbe775d29c76c39d55eb10c0d1b89ba07",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -13987,7 +14001,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-501272d96218c1dabdf7",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-501272d96218c1dabdf7.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-501272d96218c1dabdf7.jpg",
       "sha256": "501272d96218c1dabdf77d7155315d694872743a92dc73d2da6d8872946dddb7",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14004,7 +14018,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-142560b37ec54fc9207d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-142560b37ec54fc9207d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-142560b37ec54fc9207d.jpg",
       "sha256": "142560b37ec54fc9207da71ba365a5e844d8174793431cfa553859c8555c9b26",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14019,7 +14033,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-62f876ac549f0fbc1c45",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Степанівна-Чабан-62f876ac.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Степанівна-Чабан-62f876ac.jpg",
       "sha256": "62f876ac549f0fbc1c4543e91ebd0afe32ae123cdaf1016abab4c9bbf4598c5c",
       "mimeType": "image/jpeg",
       "title": "Марія Степанівна Чабан",
@@ -14104,7 +14118,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-a1c795774026946c5997",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-a1c795774026946c5997.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-a1c795774026946c5997.jpg",
       "sha256": "a1c795774026946c599788cd4a85254bbc63a603da9ea3d6e1c47d703eae977c",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14119,7 +14133,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-dff57d1d60158bcd3830",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-з-братами-dff57d1d.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-з-братами-dff57d1d.jpg",
       "sha256": "dff57d1d60158bcd3830a83afabe24530a10b2669994d30243467d89fdd8934d",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -14153,7 +14167,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-679c640837a6c5f84506",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-679c640837a6c5f84506.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-679c640837a6c5f84506.jpg",
       "sha256": "679c640837a6c5f84506ad3164da93a85a63c068decf3cd20e50ccd76c67b36f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14168,7 +14182,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-96abc04b126c232f2db9",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-96abc04b126c232f2db9.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-96abc04b126c232f2db9.jpg",
       "sha256": "96abc04b126c232f2db950c4b1cd4e9c3e321ce604b81ff7b8a0ecc960bec254",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14183,7 +14197,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-3fd391c11b274d2c4e54",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-3fd391c11b274d2c4e54.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-3fd391c11b274d2c4e54.jpg",
       "sha256": "3fd391c11b274d2c4e54e0a8d8c08898b38f5b6c9258326b17b2c089a37d10be",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14198,7 +14212,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-a1d6163192e30dd91423",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-a1d6163192e30dd91423.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-a1d6163192e30dd91423.jpg",
       "sha256": "a1d6163192e30dd914237ecfb03908daec445611ed42f59b272a8fd240952ea0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14213,7 +14227,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b75682cddf6137306742",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b75682cddf6137306742.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-b75682cddf6137306742.jpg",
       "sha256": "b75682cddf613730674294a10a472a8ccbd084a810ef46414ef3ee381188c1cc",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14228,7 +14242,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b409d45b49001281d0b7",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b409d45b49001281d0b7.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-b409d45b49001281d0b7.jpg",
       "sha256": "b409d45b49001281d0b7fcdcf2cb10e6095bf5e47acf84909855fa66ecf4c2bf",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14243,7 +14257,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-08bdb45813cef06eb7f0",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-08bdb45813cef06eb7f0.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-08bdb45813cef06eb7f0.jpg",
       "sha256": "08bdb45813cef06eb7f07d1d3a2b5d4eee02f590ff8c7470d39cd73260fd7a25",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14258,7 +14272,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-56b0ff271bdcd9949383",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-56b0ff271bdcd9949383.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-56b0ff271bdcd9949383.jpg",
       "sha256": "56b0ff271bdcd9949383cb244efc9cff0bc50d73d1e1f20be18710a9cc8d4f1f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14292,7 +14306,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-aabdabf8100a95a36092",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-aabdabf8100a95a36092.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-aabdabf8100a95a36092.jpg",
       "sha256": "aabdabf8100a95a3609231ceca84178cf5e937a425a8bd15554b84f2168af233",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14307,7 +14321,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-5f0806b1167eff75d8b6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-5f0806b1167eff75d8b6.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-5f0806b1167eff75d8b6.jpg",
       "sha256": "5f0806b1167eff75d8b6bcdb4aa22b01062d59fe6334b6e488efb101e9c1077e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14322,7 +14336,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-10c8375696a8f74356de",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-10c8375696a8f74356de.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-10c8375696a8f74356de.jpg",
       "sha256": "10c8375696a8f74356dec9b2f4e2fb183a5558fcee532fca1d0ee2cdff954d06",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14356,15 +14370,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-aedc65a7f1317b08031c",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Семен-Чабан-aedc65a7.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Семен-Чабан-aedc65a7.jpg",
       "sha256": "aedc65a7f1317b08031ceee63dc6b96681ac35b8c3c94fc640e5bd3be9bb16e2",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Семен-Чабан-aedc65a7.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Семен-Чабан-aedc65a7.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан і Семен Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14375,7 +14390,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ba25f02690ce3bb08107",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ba25f02690ce3bb08107.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ba25f02690ce3bb08107.jpg",
       "sha256": "ba25f02690ce3bb08107d96acd9223a043530c767f4f629a91c64ce958041daa",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14390,15 +14405,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-8f67318ee199863f41e3",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Наталія-Іванівна-8f67318e.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Наталія-Іванівна-8f67318e.jpg",
       "sha256": "8f67318ee199863f41e373124d85156d6ff73e99294db45f966de900bb289d62",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Наталія-Іванівна-8f67318e.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Наталія-Іванівна-8f67318e.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан і Наталія Іванівна",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14409,7 +14425,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-759dd38cb4bf974fab1c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-759dd38cb4bf974fab1c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-759dd38cb4bf974fab1c.jpg",
       "sha256": "759dd38cb4bf974fab1ca51918184c99aa98fc72c89349138117a545f254484c",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14443,15 +14459,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-059c7007887670275b04",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Наталія-Іванівна-059c7007.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Наталія-Іванівна-059c7007.jpg",
       "sha256": "059c7007887670275b049a98b25a8352efdc3a057a05d64ee6d7744760c45fe6",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Наталія-Іванівна-059c7007.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Наталія-Іванівна-059c7007.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан і Наталія Іванівна",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14462,7 +14479,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-966dc5a3b87b4e789811",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-966dc5a3b87b4e789811.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-966dc5a3b87b4e789811.jpg",
       "sha256": "966dc5a3b87b4e7898119e05d5673d616e3d3eb2bbde389af93b66aa3663826b",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14477,15 +14494,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-36ca470835202fedac96",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-та-Іван-Чабан-36ca4708.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-та-Іван-Чабан-36ca4708.jpg",
       "sha256": "36ca470835202fedac96c227a89be17a7a8da4d6812ba88b163ca776323b20e2",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-та-Іван-Чабан-36ca4708.jpg",
+        "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-та-Іван-Чабан-36ca4708.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Наталія Іванівна та Іван Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14496,15 +14514,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-167f16b7916b4df2289e",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Іван-Чабан-і-Марія-Чабан-167f16b7.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Іван-Чабан-і-Марія-Чабан-167f16b7.jpg",
       "sha256": "167f16b7916b4df2289e2495cb1471cc88288a5df4a8bfb26ed5095858785cc7",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Іван-Чабан-і-Марія-Чабан-167f16b7.jpg",
+        "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Іван-Чабан-і-Марія-Чабан-167f16b7.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Наталія Іванівна, Іван Чабан і Марія Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14565,15 +14584,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-423604869e25bcbe9ad6",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-Іван-Чабан-і-Наталія-Іванівна-42360486.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-Іван-Чабан-і-Наталія-Іванівна-42360486.jpg",
       "sha256": "423604869e25bcbe9ad699917e16ea2e1fc4810616470e5090345322b90c11f1",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-Іван-Чабан-і-Наталія-Іванівна-42360486.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-Іван-Чабан-і-Наталія-Іванівна-42360486.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан, Іван Чабан і Наталія Іванівна",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14584,7 +14604,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-8304ac34fdcb17e33296",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-8304ac34fdcb17e33296.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-8304ac34fdcb17e33296.jpg",
       "sha256": "8304ac34fdcb17e332967680def32b102dd92f6301c3fe95f6593130617ea23a",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14599,16 +14619,17 @@
     },
     {
       "id": "media-unidentified-stara-sil-c73163813ee0272bc601",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Богдан-Чабан-c7316381.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Богдан-Чабан-c7316381.jpg",
       "sha256": "c73163813ee0272bc601492ce95727d9e183ac0da332b8998aaeb51568b2b6ab",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-і-Богдан-Чабан-c7316381.jpg",
+        "path": "assets/photos/Стара-Сіль/Марія-Чабан-і-Богдан-Чабан-c7316381.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Марія Чабан і Богдан Чабан",
       "photoPlace": "Копейськ",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14638,7 +14659,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0a52b3f83c478cfd30f6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0a52b3f83c478cfd30f6.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0a52b3f83c478cfd30f6.jpg",
       "sha256": "0a52b3f83c478cfd30f6001027647adbb1a82f558bd98a94a21ac8205b2f07e0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14653,7 +14674,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-782abcba4fd3ec22c85e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-782abcba4fd3ec22c85e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-782abcba4fd3ec22c85e.jpg",
       "sha256": "782abcba4fd3ec22c85e94c553a7d66f05f4b68209238d432f07aada95c8db3e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14687,7 +14708,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-bec56b39fbf6dad18d8c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-bec56b39fbf6dad18d8c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-bec56b39fbf6dad18d8c.jpg",
       "sha256": "bec56b39fbf6dad18d8c70336541495785bf146dc73dbaa55fb1252fc44c1600",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14702,7 +14723,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b106a67ed59e51d8ce3b",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-b106a67e.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-b106a67e.jpg",
       "sha256": "b106a67ed59e51d8ce3bcca1127dadb4a1d72c74c0229d9734e7529e9019e452",
       "mimeType": "image/jpeg",
       "title": "Наталія Іванівна Чабан",
@@ -14719,7 +14740,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-549b1c2ca3497af88c62",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-549b1c2ca3497af88c62.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-549b1c2ca3497af88c62.jpg",
       "sha256": "549b1c2ca3497af88c62ccec5a475204dbc273710751ed436d887b97894b4bf7",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14791,7 +14812,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-e0e96ebe9381d0395e86",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-e0e96ebe9381d0395e86.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-e0e96ebe9381d0395e86.jpg",
       "sha256": "e0e96ebe9381d0395e86956eca1705263ed4831308e12a3a22317e01795b1e45",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14806,7 +14827,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-d6cdf4e4cfa9f799721c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-d6cdf4e4cfa9f799721c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-d6cdf4e4cfa9f799721c.jpg",
       "sha256": "d6cdf4e4cfa9f799721c104a2eab8f25b5b4ed277f45d48d2b770bc08bb16c64",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14821,15 +14842,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-77075fc276c24be839b6",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-і-Марія-Чабан-77075fc2.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-і-Марія-Чабан-77075fc2.jpg",
       "sha256": "77075fc276c24be839b6cd0eb5ec5ff6a222d268979c022f3d6d259307941a58",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-і-Марія-Чабан-77075fc2.jpg",
+        "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-і-Марія-Чабан-77075fc2.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Сімейна фотографія",
       "description": "Наталія Іванівна і Марія Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -14840,7 +14862,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-9a4b1555a63d7fd43b72",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-9a4b1555a63d7fd43b72.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-9a4b1555a63d7fd43b72.jpg",
       "sha256": "9a4b1555a63d7fd43b7220561014c4e1f74bc30a484a564c25a639c23d18efab",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14855,7 +14877,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1cdd86b82ea5bb208a47",
-      "path": "assets/photos/Стара-Сіль/Чабани/Ярослав-Чабан-1cdd86b8.jpg",
+      "path": "assets/photos/Стара-Сіль/Ярослав-Чабан-1cdd86b8.jpg",
       "sha256": "1cdd86b82ea5bb208a47c5db936fdf9edab59c904464fcb49126e97957fef660",
       "mimeType": "image/jpeg",
       "title": "Ярослав Чабан",
@@ -14908,7 +14930,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0364d12b1c33b2c42593",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0364d12b1c33b2c42593.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0364d12b1c33b2c42593.jpg",
       "sha256": "0364d12b1c33b2c425930cac6c5cc412dc55a684ee065b0842604806cf5f8614",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14923,7 +14945,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1f1e0cc153c8f88a893b",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-1f1e0cc153c8f88a893b.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-1f1e0cc153c8f88a893b.jpg",
       "sha256": "1f1e0cc153c8f88a893b494693dcc49e165db9737e2953abf126083c1d8f0fca",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14938,7 +14960,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ba0c6e90e88a9364b794",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ba0c6e90e88a9364b794.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ba0c6e90e88a9364b794.jpg",
       "sha256": "ba0c6e90e88a9364b79480f46acc80478b8079fdf35f3415d3cd84ece63e8ace",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -14970,7 +14992,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-e3b9bff5fd0d8012a3d6",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-Керницький-Наталія-Іванівна-Чабан-і-Петро-Керницький-e3b9bff5.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-Керницький-Наталія-Іванівна-Чабан-і-Петро-Керницький-e3b9bff5.jpg",
       "sha256": "e3b9bff5fd0d8012a3d6fe2dc2659edaedaf33326711a66c30a77c2f7727ae9f",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -14987,7 +15009,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-916659877ce78284ad5c",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-91665987.jpg",
+      "path": "assets/photos/Стара-Сіль/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-91665987.jpg",
       "sha256": "916659877ce78284ad5c9d52d5107c363df2fd183f6060267daa446e32618ccc",
       "mimeType": "image/jpeg",
       "title": "Весілля",
@@ -15004,7 +15026,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-58e77796b3ac8e5274d7",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-58e77796.jpg",
+      "path": "assets/photos/Стара-Сіль/Весілля-Іван-Керницький-і-Наталія-Іванівна-Чабан-58e77796.jpg",
       "sha256": "58e77796b3ac8e5274d7e6cc3ceb479aed541d088046d36a4cfea6f43c27a95d",
       "mimeType": "image/jpeg",
       "title": "Весілля",
@@ -15060,7 +15082,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-111c131b5984c80ff325",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-111c131b5984c80ff325.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-111c131b5984c80ff325.jpg",
       "sha256": "111c131b5984c80ff325c050c3e26cb50c362fbda4e53afd885c28974eb44d27",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15075,15 +15097,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-5215f4004a2bf1b7e9d8",
-      "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Чабан-5215f400.jpg",
+      "path": "assets/photos/Стара-Сіль/Михайло-Чабан-5215f400.jpg",
       "sha256": "5215f4004a2bf1b7e9d814fec83d74e8e5c13f77228bd6e9368db2762cab222b",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Чабан-5215f400.jpg",
+        "path": "assets/photos/Стара-Сіль/Михайло-Чабан-5215f400.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Фотографія",
       "description": "Михайло Чабан",
+      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -15110,7 +15133,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-3a15bc81af669af3c647",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-3a15bc81af669af3c647.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-3a15bc81af669af3c647.jpg",
       "sha256": "3a15bc81af669af3c647454a73793c6e79ac1447505e56e8cd126733cd11dcec",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15125,7 +15148,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0ff92c77b168b9a93226",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0ff92c77b168b9a93226.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0ff92c77b168b9a93226.jpg",
       "sha256": "0ff92c77b168b9a93226a4bb6ee1d570c9ac7dac74918aa1c0497e0bfd3bf987",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15140,7 +15163,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-fd83db146f5aed6bdcfc",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-fd83db146f5aed6bdcfc.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-fd83db146f5aed6bdcfc.jpg",
       "sha256": "fd83db146f5aed6bdcfc6a9158e974c084df0d12f95f6ce27fb358479e577527",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15155,7 +15178,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-618340158aa311c24e96",
-      "path": "assets/photos/Стара-Сіль/Чабани/Казимир-Васильович-Чабан-і-Наталія-Іванівна-Чабан-61834015.jpg",
+      "path": "assets/photos/Стара-Сіль/Казимир-Васильович-Чабан-і-Наталія-Іванівна-Чабан-61834015.jpg",
       "sha256": "618340158aa311c24e96318b3dc4e333a9b43affd6aaf1f964d21c26fd904d36",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -15171,7 +15194,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-9d588837dfbc7276c53e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-9d588837dfbc7276c53e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-9d588837dfbc7276c53e.jpg",
       "sha256": "9d588837dfbc7276c53e11ec394962f0a21f25560310bae1a7c032256fc535cf",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15186,7 +15209,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-619d4fd12ca17dc641c4",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-619d4fd12ca17dc641c4.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-619d4fd12ca17dc641c4.jpg",
       "sha256": "619d4fd12ca17dc641c4d39c01eca468ce7b42f06d56b7d7f9ed876cce303f3d",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15201,7 +15224,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-bb0f05f96993ddd28fef",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-bb0f05f96993ddd28fef.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-bb0f05f96993ddd28fef.jpg",
       "sha256": "bb0f05f96993ddd28fef5ac8ca71fb1a3f5a7a7e47f5b680f856631aca39e558",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15216,7 +15239,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-31215136403667735300",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-31215136403667735300.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-31215136403667735300.jpg",
       "sha256": "3121513640366773530098ed816a1a75bb30d1ec49effa3eeacccc0a8ed5fbb0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15231,7 +15254,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-af339b1579bbb148d501",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-af339b1579bbb148d501.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-af339b1579bbb148d501.jpg",
       "sha256": "af339b1579bbb148d50199b8bbefa74c2318b78e275faee5b871228939c28b16",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15263,7 +15286,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-b71b15d56a0ad0f72765",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b71b15d56a0ad0f72765.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-b71b15d56a0ad0f72765.jpg",
       "sha256": "b71b15d56a0ad0f727657b400b1f6e2c9c88721ea439bcda8034bd49154a086d",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15278,7 +15301,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-cbbc0d2aaeefeeb8a48a",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-cbbc0d2aaeefeeb8a48a.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-cbbc0d2aaeefeeb8a48a.jpg",
       "sha256": "cbbc0d2aaeefeeb8a48a73a3b10b5bd4cddd02cc0fa8ab6d0b8040a14b4ef0bd",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15293,7 +15316,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-903e458d0f54fd03afba",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-903e458d0f54fd03afba.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-903e458d0f54fd03afba.jpg",
       "sha256": "903e458d0f54fd03afbae900e8033eb486403a0384ae859758c0c5b6f12c835a",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15308,7 +15331,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1654df776aa97d58575d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-1654df776aa97d58575d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-1654df776aa97d58575d.jpg",
       "sha256": "1654df776aa97d58575d454b97c8808246ae14c82f4f29812d82df77fae3327d",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15323,7 +15346,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-541f599f543e3405b311",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-з-колективом-541f599f.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-з-колективом-541f599f.jpg",
       "sha256": "541f599f543e3405b3119ffb0a0748c73c4bd8b2afa9049d24abed53112f87fc",
       "mimeType": "image/jpeg",
       "title": "Наталія Іванівна Чабан з колективом",
@@ -15340,11 +15363,11 @@
     },
     {
       "id": "media-unidentified-stara-sil-55fd14e1846cfad13a82",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-55fd14e1846cfad13a82.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-55fd14e1846cfad13a82.jpg",
       "sha256": "55fd14e1846cfad13a8274aa6b7f7ef5d540a2c105c36987c37eb0c74f9f6d6f",
       "mimeType": "image/jpeg",
-      "title": "Ярослав Чабан і Валентина",
-      "description": "Ярослав Чабан і Валентина. 1967 рік.",
+      "title": "Ярослав Чабан і Валентина 1967",
+      "description": "Ярослав Чабан і Валентина.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15356,11 +15379,11 @@
     },
     {
       "id": "media-unidentified-stara-sil-4165b15a8672beb49e41",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-4165b15a8672beb49e41.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-4165b15a8672beb49e41.jpg",
       "sha256": "4165b15a8672beb49e41489f03cf23068c6201361edecfd06bfd2161fc680dfe",
       "mimeType": "image/jpeg",
-      "title": "Ярослав Чабан і Валентина",
-      "description": "Ярослав Чабан і Валентина. 1967 рік.",
+      "title": "Ярослав Чабан і Валентина 1967",
+      "description": "Ярослав Чабан і Валентина.",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
@@ -15372,7 +15395,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-cf18c96291eb00088d3e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-cf18c96291eb00088d3e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-cf18c96291eb00088d3e.jpg",
       "sha256": "cf18c96291eb00088d3eef9878463ae431c03c4f24b0fa6363e8153b67e16ec0",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15387,7 +15410,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-2dfdb2bb8e35cf82143f",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Семен-Чабан-і-Тетьяна-2dfdb2bb.jpg",
+      "path": "assets/photos/Стара-Сіль/Весілля-Семен-Чабан-і-Тетьяна-2dfdb2bb.jpg",
       "sha256": "2dfdb2bb8e35cf82143f3e7a5e3215b44a9afe2c06f51ec67f4c9a1b1e1304cb",
       "mimeType": "image/jpeg",
       "title": "Весілля",
@@ -15404,7 +15427,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-2741bedb3f3834874b61",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-2741bedb3f3834874b61.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-2741bedb3f3834874b61.jpg",
       "sha256": "2741bedb3f3834874b615df59020f8f9d263cfb776e7cfb7f28199816ef8da51",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15419,7 +15442,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-3ce5940f501eb3b01a0d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-3ce5940f501eb3b01a0d.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-3ce5940f501eb3b01a0d.jpg",
       "sha256": "3ce5940f501eb3b01a0d7c6fde99455994d0031ccff71dd9a492d269787a8239",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15434,7 +15457,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-96f428c5b05e5ec1de24",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-96f428c5b05e5ec1de24.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-96f428c5b05e5ec1de24.jpg",
       "sha256": "96f428c5b05e5ec1de242fc7363a490e4ff7fcfd340b820d8e32b43d2e97ffe1",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15449,7 +15472,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-2c2f274c9c79c60b7b64",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-2c2f274c9c79c60b7b64.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-2c2f274c9c79c60b7b64.jpg",
       "sha256": "2c2f274c9c79c60b7b645d50f2fc7ca4680918898f1e06783727de2b8d41bf07",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15464,7 +15487,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-7a17e598e074c0a82eff",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-7a17e598e074c0a82eff.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-7a17e598e074c0a82eff.jpg",
       "sha256": "7a17e598e074c0a82eff470be897260ad3b78aafbb1c891b1358e4b31684ae58",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15479,7 +15502,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-eb7e9096ad3d8872e3a3",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-eb7e9096ad3d8872e3a3.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-eb7e9096ad3d8872e3a3.jpg",
       "sha256": "eb7e9096ad3d8872e3a3ba5f39a4809a47ad5bf70223fd5ddeb8ee09ff58f2fc",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15494,7 +15517,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-be4b9de8b1f53787caa3",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-be4b9de8b1f53787caa3.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-be4b9de8b1f53787caa3.jpg",
       "sha256": "be4b9de8b1f53787caa3a7233919eb59bd0994b213285c534358e8af1f278a72",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15509,7 +15532,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-518be42f42735e5657f4",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-518be42f42735e5657f4.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-518be42f42735e5657f4.jpg",
       "sha256": "518be42f42735e5657f403e4f329b543aca0e53ab98f9254e596cb49fa96de16",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15524,7 +15547,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-e94ac9375e3204ca94a1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-e94ac9375e3204ca94a1.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-e94ac9375e3204ca94a1.jpg",
       "sha256": "e94ac9375e3204ca94a1f7d909f4cae8fe3211a3c702ec00b231dcaec357a5c2",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15539,7 +15562,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-56234e93d318614fd0c7",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-56234e93d318614fd0c7.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-56234e93d318614fd0c7.jpg",
       "sha256": "56234e93d318614fd0c78e9eacdfa1d14b457282743bb1a3b85259cd20bde134",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15570,7 +15593,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-553f2e184d9ef9297b10",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-553f2e184d9ef9297b10.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-553f2e184d9ef9297b10.jpg",
       "sha256": "553f2e184d9ef9297b10d13daf93d4bc7bfc790d1f2195ad5eb950d22cc66346",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15585,7 +15608,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-cd697ce9cbc13c0e3ff2",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-cd697ce9cbc13c0e3ff2.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-cd697ce9cbc13c0e3ff2.jpg",
       "sha256": "cd697ce9cbc13c0e3ff2985fb746a48a6eabc90b2d4a4f35564d2cf40d6ead9e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15600,7 +15623,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-ffb9631077632a5df327",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ffb9631077632a5df327.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-ffb9631077632a5df327.jpg",
       "sha256": "ffb9631077632a5df3274ee129fc54f1e2702a0e6516fcb26531ce9fd68ad497",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15615,7 +15638,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1070001c260eb844f818",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-1070001c260eb844f818.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-1070001c260eb844f818.jpg",
       "sha256": "1070001c260eb844f818bee55a899ea347daab3bdafc895992f9c9f08605fda6",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15630,13 +15653,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-75638e1a174ac8a5483b",
-      "path": "assets/photos/Стара-Сіль/Чабани/Весілля-Тарас-Чабан-і-Наталія-75638e1a.jpg",
+      "path": "assets/photos/Сучасність/Весілля-Тарас-Чабан-і-Наталія-75638e1a.jpg",
       "sha256": "75638e1a174ac8a5483b74709398269400d201680a607fe9311f0d9f4e414ae7",
       "mimeType": "image/jpeg",
       "title": "Весілля",
       "description": "Весілля: Тарас Чабан і Наталія.",
       "photoPlace": "Копейськ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -15663,7 +15689,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-daeedf242cef96dcd926",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-daeedf242cef96dcd926.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-daeedf242cef96dcd926.jpg",
       "sha256": "daeedf242cef96dcd926a718baafefbc0598d94640d337af166469b503bcebba",
       "mimeType": "image/jpeg",
       "title": "Чабани, Челябінськ, 1958",
@@ -15680,7 +15706,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-c4d7fe44632d956b021c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-c4d7fe44632d956b021c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-c4d7fe44632d956b021c.jpg",
       "sha256": "c4d7fe44632d956b021c469dec835bbfde601b3d2b86c6d53ae04201bcf3fc60",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15712,7 +15738,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-f6aca89acaaad51e4e68",
-      "path": "assets/photos/Стара-Сіль/Чабани/Ілля-Чабан-і-його-дружина-Марія-Іванівна-Чабан-f6aca89a.jpg",
+      "path": "assets/photos/Стара-Сіль/Ілля-Чабан-і-його-дружина-Марія-Іванівна-Чабан-f6aca89a.jpg",
       "sha256": "f6aca89acaaad51e4e681a413e17d8d9f3d401b569bb3f043a4a57167d249d09",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -15729,7 +15755,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-46e993235875fe732e9e",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-46e993235875fe732e9e.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-46e993235875fe732e9e.jpg",
       "sha256": "46e993235875fe732e9eb6eff070a2a4c4d85c0c27e6e803da258afd4277d915",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15761,7 +15787,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0b4d83621831f79f308b",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0b4d83621831f79f308b.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0b4d83621831f79f308b.jpg",
       "sha256": "0b4d83621831f79f308bf57a1eea392eb8357d28a1113e55d29ee869835c662f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15776,7 +15802,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-22e8d26cbeee19ea63a9",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-22e8d26cbeee19ea63a9.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-22e8d26cbeee19ea63a9.jpg",
       "sha256": "22e8d26cbeee19ea63a99eb97f7ab05df8906a2897ed3cc439e4da5d3b9a67f4",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15791,7 +15817,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0d14f889d69bae76b255",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0d14f889d69bae76b255.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-0d14f889d69bae76b255.jpg",
       "sha256": "0d14f889d69bae76b2550a50b8e602659f76cbe158f608e763e5b9b717d53bb8",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15806,7 +15832,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-57ea3799acbd91326210",
-      "path": "assets/photos/Стара-Сіль/Чабани/Михайло-Антонович-Чабан-57ea3799.jpg",
+      "path": "assets/photos/Стара-Сіль/Михайло-Антонович-Чабан-57ea3799.jpg",
       "sha256": "57ea3799acbd913262107e92039795fe3cfb5b5577b62d27f95462410ae515c7",
       "mimeType": "image/jpeg",
       "title": "Михайло Антонович Чабан",
@@ -15823,7 +15849,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-fe5edfc8bf1e48628e29",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-fe5edfc8bf1e48628e29.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-fe5edfc8bf1e48628e29.jpg",
       "sha256": "fe5edfc8bf1e48628e29d4012fb3d58b43a7bf914534ea4ca457862f96d39eff",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15838,7 +15864,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-1ed303e70500f21cf96c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-1ed303e70500f21cf96c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-1ed303e70500f21cf96c.jpg",
       "sha256": "1ed303e70500f21cf96cd350d871343618e2c9bf4227b3d2aaf79578202a895f",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -15853,7 +15879,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-87253b5ff8b4603e2c9c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-87253b5ff8b4603e2c9c.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-87253b5ff8b4603e2c9c.jpg",
       "sha256": "87253b5ff8b4603e2c9c330440babc0bf690978aa25742f7459f2ce729db4209",
       "mimeType": "image/jpeg",
       "title": "Михайло Чабан",
@@ -15869,7 +15895,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-f8d2a8e5d7c93d8e59ae",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-f8d2a8e5d7c93d8e59ae.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-f8d2a8e5d7c93d8e59ae.jpg",
       "sha256": "f8d2a8e5d7c93d8e59aefa701354e5209df337b87dcb4e76b7376270848981d8",
       "mimeType": "image/jpeg",
       "title": "Михайло і Семен Чабани з пасіями",
@@ -15885,7 +15911,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-e942c7e308b623153f38",
-      "path": "assets/photos/Стара-Сіль/Чабани/Василь-Антонович-Чабан-e942c7e3.jpg",
+      "path": "assets/photos/Стара-Сіль/Василь-Антонович-Чабан-e942c7e3.jpg",
       "sha256": "e942c7e308b623153f386daabe6fcf0ad521a775ef7120cdc35faf90240bb450",
       "mimeType": "image/jpeg",
       "title": "Василь Антонович Чабан з Омська",
@@ -15901,7 +15927,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-64bab2daae4027e3957b",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-з-подругою-64bab2da.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-з-подругою-64bab2da.jpg",
       "sha256": "64bab2daae4027e3957b1f90043d1f56b307e9f2554a347207bba90fdf87048a",
       "mimeType": "image/jpeg",
       "title": "Марія Чабан з подругою",
@@ -15935,7 +15961,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-6200fd5c036069a1456b",
-      "path": "assets/photos/Стара-Сіль/Чабани/Наталія-Іванівна-Чабан-з-братами-6200fd5c.jpg",
+      "path": "assets/photos/Стара-Сіль/Наталія-Іванівна-Чабан-з-братами-6200fd5c.jpg",
       "sha256": "6200fd5c036069a1456b19fa27019a532be5df0578aa9e19b0ff006af31d0d2d",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -15969,7 +15995,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-0e54dc74784aa9ba04d7",
-      "path": "assets/photos/Стара-Сіль/Чабани/Іван-Чабан-і-Марія-Чабан-0e54dc74.jpg",
+      "path": "assets/photos/Стара-Сіль/Іван-Чабан-і-Марія-Чабан-0e54dc74.jpg",
       "sha256": "0e54dc74784aa9ba04d7626b7f97ff2cfcf8dafd0bea67e1ba9d04afe25b1676",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -15986,7 +16012,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-34a9356bbb039876c5a9",
-      "path": "assets/photos/Стара-Сіль/Чабани/Марія-Чабан-з-мамою-Кароліною-34a9356b.jpg",
+      "path": "assets/photos/Стара-Сіль/Марія-Чабан-з-мамою-Кароліною-34a9356b.jpg",
       "sha256": "34a9356bbb039876c5a99493a2a944dba7b23dfcf17d51d9a55a2e3e5319b97c",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
@@ -16141,7 +16167,7 @@
     },
     {
       "id": "chapliivka-added-b466b0f817279516",
-      "path": "assets/photos/НеІдентикованіЧапліївка/chapliivka-added-b466b0f817279516.png",
+      "path": "assets/photos/Чапліївка/НеІдентиковані/chapliivka-added-b466b0f817279516.png",
       "sha256": "b466b0f8172795166caef893652684ab7f9f672ff83d84370ef4a2786aa40dcd",
       "dimensions": {
         "width": 1051,
@@ -17395,7 +17421,7 @@
     },
     {
       "id": "chapliivka-added-906da0243cd70679f4c5",
-      "path": "assets/photos/НеІдентикованіЧапліївка/chapliivka-added-906da0243cd70679f4c5.png",
+      "path": "assets/photos/Чапліївка/НеІдентиковані/chapliivka-added-906da0243cd70679f4c5.png",
       "sha256": "906da0243cd70679f4c5c46a25d3f8fa39c9d84e20a5e709687b6a9791e95838",
       "dimensions": {
         "width": 1024,
@@ -17476,7 +17502,7 @@
     },
     {
       "id": "chapliivka-added-a56a6a34328ca60a0992",
-      "path": "assets/photos/НеІдентикованіЧапліївка/chapliivka-added-a56a6a34328ca60a0992.png",
+      "path": "assets/photos/Чапліївка/НеІдентиковані/chapliivka-added-a56a6a34328ca60a0992.png",
       "sha256": "a56a6a34328ca60a099263845bda28700e116f713012b2e975234c19612ca6f2",
       "dimensions": {
         "width": 1077,
@@ -19120,7 +19146,7 @@
     },
     {
       "id": "i29-kyiv-2026-06-12-f395b5b6231d",
-      "path": "assets/photos/i29-kyiv-2026-06-12-f395b5b6231d.png",
+      "path": "assets/photos/Сучасність/i29-kyiv-2026-06-12-f395b5b6231d.png",
       "sha256": "f395b5b6231dbe5345cf563f7c2d18c13a1156bb1a83e033a985e50eafc88ffc",
       "dimensions": {
         "width": 1496,
@@ -19130,7 +19156,10 @@
       "title": "Наталія Іванівна",
       "description": "12.06.2026",
       "photoPlace": "Київ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19141,7 +19170,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-f2eadd4627deb5f6b4dc",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-f2eadd4627deb5f6b4dc.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-f2eadd4627deb5f6b4dc.jpg",
       "sha256": "f2eadd4627deb5f6b4dc780e668851f584722df3fc3fe5c6173c1bf2ec165328",
       "mimeType": "image/jpeg",
       "title": "Ірина Іванівна Керницька, Наталія Зубенко та Сегрій Зубенко",
@@ -19157,7 +19186,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-39e0c6efc96620b64172",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-39e0c6efc96620b64172.jpg",
+      "path": "assets/photos/Стара-Сіль/stara-sil-unidentified-39e0c6efc96620b64172.jpg",
       "sha256": "39e0c6efc96620b641727493e39eea4689500e955755826339a6913b97b4335a",
       "mimeType": "image/jpeg",
       "title": "Ярослав Чабан, Наталія Зубенко та Сегрій Зубенко",
@@ -19173,12 +19202,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-23afa552d32e4cc42646",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-23afa552d32e4cc42646.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-23afa552d32e4cc42646.jpg",
       "sha256": "23afa552d32e4cc42646d0befecdf327c6f8b4a82bdcd1922d161e3e678232fa",
       "mimeType": "image/jpeg",
       "title": "Наталія Іванівна Чабан",
       "description": "Наталія Іванівна Чабан.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19189,7 +19221,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-13260b025cd1f6c2bc70",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-13260b025cd1f6c2bc70.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-13260b025cd1f6c2bc70.jpg",
       "sha256": "13260b025cd1f6c2bc7025adad8dd3b5a2d4dfa8cbb9252365a286f9b442ecb3",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -19204,13 +19236,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-0b9bd95788369eeafcc1",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-0b9bd95788369eeafcc1.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-0b9bd95788369eeafcc1.jpg",
       "sha256": "0b9bd95788369eeafcc1898c3a323aadb904fe5ea9681b783b8230c3ede29b4a",
       "mimeType": "image/jpeg",
       "title": "В гостях у Гавалів",
       "description": "2008",
       "photoPlace": "Гребінки",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19221,13 +19256,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-a8c70fdcab82782731aa",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-a8c70fdcab82782731aa.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-a8c70fdcab82782731aa.jpg",
       "sha256": "a8c70fdcab82782731aa3b1ddd9670c2584f4ad64d16997277ed05f1d5a2c0b8",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
       "description": "Оксана Іванівна Керницька, Оксана Чабан та її донька Надія Андрюхов, Наталія Іванівна Чабан, Ірина Іванівна Керницька та Любов Іванівна Керницька.\n2007",
       "photoPlace": "Аскольдова могила, Київ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19238,12 +19276,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-19e064fdc6db3d0515f8",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-19e064fdc6db3d0515f8.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-19e064fdc6db3d0515f8.jpg",
       "sha256": "19e064fdc6db3d0515f8c97f9938856b07603877cb6fb96d72b16811429d3b93",
       "mimeType": "image/jpeg",
       "title": "Весілля Тараса Чабана і Наталії",
       "description": "Весілля: Тарас Чабан і Наталія.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19254,12 +19295,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-4efc9c71394abe89e619",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-4efc9c71394abe89e619.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-4efc9c71394abe89e619.jpg",
       "sha256": "4efc9c71394abe89e61933fad67aa072e75d2ae575b4f9a353535d838099411b",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
       "description": "Тарас Чабан і Наталія (дружина Тараса), Андрій Чабан і Наталія (дружина Андрія).",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19270,12 +19314,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-a27d3c20a361a0b584bd",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-a27d3c20a361a0b584bd.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-a27d3c20a361a0b584bd.jpg",
       "sha256": "a27d3c20a361a0b584bdc3ce8ab89b2cd53c2e677f2b003c60ed89284e4c0ed9",
       "mimeType": "image/jpeg",
       "title": "Весілля Тараса Чабана і Наталії",
       "description": "Весілля: Тарас Чабан і Наталія.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19286,12 +19333,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-c686d2bf5fd9a527cc0c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-c686d2bf5fd9a527cc0c.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-c686d2bf5fd9a527cc0c.jpg",
       "sha256": "c686d2bf5fd9a527cc0ccbf910476781fa666f9f0c17d67b63fd15ee06cb3a23",
       "mimeType": "image/jpeg",
       "title": "Богдан і Михайло Чабани",
       "description": "Богдан Чабан і Михайло Чабан.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19302,12 +19352,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-09bb546b0f6961f1c534",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-09bb546b0f6961f1c534.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-09bb546b0f6961f1c534.jpg",
       "sha256": "09bb546b0f6961f1c5348ec4dd064b3a07d4474a468407c16fd8e4d416b11217",
       "mimeType": "image/jpeg",
       "title": "Ярослав Чабан",
       "description": "Ярослав Чабан.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19318,13 +19371,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-ceb5bfbef1afcd98c785",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-ceb5bfbef1afcd98c785.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-ceb5bfbef1afcd98c785.jpg",
       "sha256": "ceb5bfbef1afcd98c785df983f4c5381ff5cea8854ee2e663cc1b555da5d1e39",
       "mimeType": "image/jpeg",
       "title": "Богдан Чабан",
       "description": "Богдан Чабан.",
       "photoPlace": "Бахмут",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19335,12 +19391,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-58e83138949104ec5d93",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-58e83138949104ec5d93.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-58e83138949104ec5d93.jpg",
       "sha256": "58e83138949104ec5d934124570f4b1143c8f365644404646b3d9fb923438457",
       "mimeType": "image/jpeg",
       "title": "Оксана Чабан",
       "description": "Оксана Чабан.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19351,13 +19410,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-b17843efb10411fa8f75",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-b17843efb10411fa8f75.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-b17843efb10411fa8f75.jpg",
       "sha256": "b17843efb10411fa8f754dde9ec16df9f69e9b94bfc06acfb98f096e89ade09b",
       "mimeType": "image/jpeg",
       "title": "Михайло Чабан",
       "description": "Михайло Чабан.",
       "photoPlace": "Бахмут",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19368,13 +19430,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-56f6a17a42e3a4e4ec0d",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-56f6a17a42e3a4e4ec0d.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-56f6a17a42e3a4e4ec0d.jpg",
       "sha256": "56f6a17a42e3a4e4ec0d6fc44b0b44cec9f7c1f18342986809ae7f2d5ae4bc12",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
       "description": "Семен Чабан, Михайло Чабан, Ярослав Іванович Чабан та Наталія Іванівна Чабан.",
       "photoPlace": "Бахмут",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19385,7 +19450,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-36a730396bb2627b9294",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-36a730396bb2627b9294.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-36a730396bb2627b9294.jpg",
       "sha256": "36a730396bb2627b9294e3c2912d6bc622ebf1fce69b23930b96ce19a30fd940",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -19400,13 +19465,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-3adda448e53f573869f6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-3adda448e53f573869f6.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-3adda448e53f573869f6.jpg",
       "sha256": "3adda448e53f573869f6e53ded8ccf0c2cd92af254ee853ed1c12ce183ac7a75",
       "mimeType": "image/jpeg",
       "title": "Наталія Іванівна Чабан",
       "description": "Наталія Іванівна Чабан.",
       "photoPlace": "Аскольдова могила, Київ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19417,7 +19485,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-948a63b371baf5d1bbc6",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-948a63b371baf5d1bbc6.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-948a63b371baf5d1bbc6.jpg",
       "sha256": "948a63b371baf5d1bbc6cefda781e3c827ff444f41b4d3489db75c51315e663b",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -19432,12 +19500,15 @@
     },
     {
       "id": "media-unidentified-stara-sil-68cd54e44e8c75240d32",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-68cd54e44e8c75240d32.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-68cd54e44e8c75240d32.jpg",
       "sha256": "68cd54e44e8c75240d322867d7d70286cc7f559a739916ee4225138c08291465",
       "mimeType": "image/jpeg",
       "title": "Одруження Андрія та Юлії",
       "description": "Андрій Мосякін та Юлія.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19448,7 +19519,7 @@
     },
     {
       "id": "media-unidentified-stara-sil-13f78e533d528971300c",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-13f78e533d528971300c.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/stara-sil-unidentified-13f78e533d528971300c.jpg",
       "sha256": "13f78e533d528971300c2237d29964bb92d1e0809820d27a83f1fb7e2a0d269e",
       "mimeType": "image/jpeg",
       "title": "Фотографія без опису",
@@ -19463,13 +19534,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-289f23b9747cad3277b0",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-289f23b9747cad3277b0.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-289f23b9747cad3277b0.jpg",
       "sha256": "289f23b9747cad3277b0ca49f1b7e3c2bffbabfa1ce8799b1818f6a89b36f9bd",
       "mimeType": "image/jpeg",
       "title": "Родинна фотографія",
       "description": "Ярослав Іванович Чабан, Семен Чабан, його дружина Тетяна та їхні діти: Олена Чабан і їхній син Ярослав Чабан.",
       "photoPlace": "Бахмут",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19480,13 +19554,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-72df2b564f47bfbd8bb4",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-72df2b564f47bfbd8bb4.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-72df2b564f47bfbd8bb4.jpg",
       "sha256": "72df2b564f47bfbd8bb4616e4f0aac4c3ad79cf15da386debbfb80373e51c2c8",
       "mimeType": "image/jpeg",
       "title": "Іван Корой, Тарас Корой та Сегрій Зубенко",
       "description": "Іван Корой, Тарас Корой та Сегрій Зубенко.",
       "photoPlace": "Ватутіне",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19497,11 +19574,14 @@
     },
     {
       "id": "media-unidentified-stara-sil-13f733f8dcc8fc86b16f",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-13f733f8dcc8fc86b16f.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-13f733f8dcc8fc86b16f.jpg",
       "sha256": "13f733f8dcc8fc86b16fa893048c80a91d9baa7aa36a05d627a3d07a7d854c6d",
       "mimeType": "image/jpeg",
       "title": "Сімейна фотографія",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19512,13 +19592,16 @@
     },
     {
       "id": "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b",
-      "path": "assets/photos/НеІдентикованіЧабани/stara-sil-unidentified-14bf4a5c39e6d9fce39b.jpg",
+      "path": "assets/photos/Сучасність/stara-sil-unidentified-14bf4a5c39e6d9fce39b.jpg",
       "sha256": "14bf4a5c39e6d9fce39bfa645256e707bd34db8b4983a692abc5dd652516f9bb",
       "mimeType": "image/jpeg",
       "title": "Бабуся з онуками",
       "description": "Бабуся з онуками. Січень 2007 року.",
       "photoPlace": "Київ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19529,7 +19612,7 @@
     },
     {
       "id": "media-zemlyanska-kateryna-mykhailo-9b60c4f410232083",
-      "path": "assets/photos/Стара-Сіль/Чабани/kateryna-zemlyanska-z-synom-9b60c4f410232083.png",
+      "path": "assets/photos/Стара-Сіль/kateryna-zemlyanska-z-synom-9b60c4f410232083.png",
       "sha256": "9b60c4f4102320835efb67dd1ee5d6f104883f2a1a5994630c31bece9b3242bb",
       "mimeType": "image/png",
       "title": "Катерина Землянська з сином Михайлом",
@@ -19545,7 +19628,7 @@
     },
     {
       "id": "media-zemlyanska-kateryna-dity-dfffa5a5072ce357",
-      "path": "assets/photos/Стара-Сіль/Чабани/kateryna-zemlyanska-z-ditmy-dfffa5a5072ce357.png",
+      "path": "assets/photos/Стара-Сіль/kateryna-zemlyanska-z-ditmy-dfffa5a5072ce357.png",
       "sha256": "dfffa5a5072ce357883cce2ccaf70a05703ce53e5bfecc238c230144dbbe7952",
       "mimeType": "image/png",
       "title": "Катерина Землянська з дітьми",
@@ -19561,7 +19644,7 @@
     },
     {
       "id": "media-maria-henia-5564b44a7d7d3e96",
-      "path": "assets/photos/Стара-Сіль/Чабани/maria-henia-5564b44a7d7d3e96.png",
+      "path": "assets/photos/Стара-Сіль/maria-henia-5564b44a7d7d3e96.png",
       "sha256": "5564b44a7d7d3e96298e5d96310d4fdcefc21266edbbbdc316edb0b8d8640634",
       "mimeType": "image/png",
       "title": "Марія Степанівна Чаба з донькою Генею",
@@ -19577,7 +19660,7 @@
     },
     {
       "id": "media-henia-zhenykh-fd0f298501fc68d7",
-      "path": "assets/photos/Стара-Сіль/Чабани/henia-zhenykh-fd0f298501fc68d7.png",
+      "path": "assets/photos/Стара-Сіль/henia-zhenykh-fd0f298501fc68d7.png",
       "sha256": "fd0f298501fc68d75552d92934038b850465c0b48b9ab389493eb62def6a3f4f",
       "mimeType": "image/png",
       "title": "Геня і жених",
@@ -19593,11 +19676,14 @@
     },
     {
       "id": "media-i211-rybalka-4f07314c3e326cb8",
-      "path": "assets/photos/Стара-Сіль/Чабани/volodymyr-kurhak-4f07314c3e326cb8.png",
+      "path": "assets/photos/Сучасність/volodymyr-kurhak-4f07314c3e326cb8.png",
       "sha256": "4f07314c3e326cb81fbaf55a853eac6174710a97fa055098b48e2f6f2e7cf7bc",
       "mimeType": "image/png",
       "title": "Володимир Кургак на риболовлі",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19622,11 +19708,14 @@
     },
     {
       "id": "media-i210-photo-ad2fbfe35727c10f",
-      "path": "assets/photos/Стара-Сіль/Чабани/olha-i210-ad2fbfe35727c10f.png",
+      "path": "assets/photos/Сучасність/olha-i210-ad2fbfe35727c10f.png",
       "sha256": "ad2fbfe35727c10fd5f705e3e49da93c6e4aa99ff163367f1f4a96e335dd14b0",
       "mimeType": "image/png",
       "title": "Ольга Миколавна Гаваль",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19651,12 +19740,15 @@
     },
     {
       "id": "media-i212-granddaughter-9130b697c6367802",
-      "path": "assets/photos/Стара-Сіль/Чабани/halyna-i212-onuchka-9130b697c6367802.png",
+      "path": "assets/photos/Сучасність/halyna-i212-onuchka-9130b697c6367802.png",
       "sha256": "9130b697c6367802adfd9c726e3d8744ba61f93397b496e9d50ce5f8ba7065a0",
       "mimeType": "image/png",
       "title": "Галина Миколаївна Гаваль з онучкою",
       "description": "Галина Миколаївна Гаваль з онучкою.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19681,12 +19773,15 @@
     },
     {
       "id": "media-i211-i55-i210-4623f41933d03bbb",
-      "path": "assets/photos/Стара-Сіль/Чабани/simeine-foto-4623f41933d03bbb.png",
+      "path": "assets/photos/Сучасність/simeine-foto-4623f41933d03bbb.png",
       "sha256": "4623f41933d03bbb3ac1a833cb8d3fe17058e8e8c89fb1ce107ae64827bbe4a8",
       "mimeType": "image/png",
       "title": "Володимир Кургак, Стефанія Чабан та Ольга Гаваль",
       "description": "Володимир Кургак, Стефанія Іллівна Чабан та Ольга Миколавна Гаваль.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19697,11 +19792,14 @@
     },
     {
       "id": "media-i211-photo-3abb98472449d665",
-      "path": "assets/photos/Стара-Сіль/Чабани/volodymyr-kurhak-3abb98472449d665.png",
+      "path": "assets/photos/Сучасність/volodymyr-kurhak-3abb98472449d665.png",
       "sha256": "3abb98472449d665bf6d56adcc5c86128e26cc79f4b831261485a80c47ad95bb",
       "mimeType": "image/png",
       "title": "Володимир Кургак",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19712,11 +19810,14 @@
     },
     {
       "id": "media-i55-i210-20de297fccc3bfea",
-      "path": "assets/photos/Стара-Сіль/Чабани/stefaniia-olha-20de297fccc3bfea.png",
+      "path": "assets/photos/Сучасність/stefaniia-olha-20de297fccc3bfea.png",
       "sha256": "20de297fccc3bfea464066b046e66cd8bd6e6665ce075214d0e48e841dd8021a",
       "mimeType": "image/png",
       "title": "Стефанія Іллівна Чабан та Ольга Миколавна Гаваль",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19727,11 +19828,14 @@
     },
     {
       "id": "media-i55-i212-2239b835022d0660",
-      "path": "assets/photos/Стара-Сіль/Чабани/stefaniia-halyna-2239b835022d0660.png",
+      "path": "assets/photos/Сучасність/stefaniia-halyna-2239b835022d0660.png",
       "sha256": "2239b835022d0660d8328286096aa5495668dccc84170fcf42ea615513684254",
       "mimeType": "image/png",
       "title": "Стефанія Іллівна Чабан та Галина Миколаївна Гаваль",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -19756,11 +19860,10 @@
     },
     {
       "id": "media-i275-photo-88c2c8e93370b5e8",
-      "path": "assets/photos/Стара-Сіль/Чабани/yevhen-demtsio-88c2c8e93370b5e8.png",
+      "path": "assets/photos/Аватарки/yevhen-demtsio-88c2c8e93370b5e8.png",
       "sha256": "88c2c8e93370b5e843cf5145137375c103bd63c1b5bad5fba3f7a7fa24cb4d36",
       "mimeType": "image/png",
       "title": "Євген Демцьо",
-      "identifiedPhotoBranch": "kernytski",
       "provenance": [
         {
           "kind": "supplement",
@@ -19771,7 +19874,7 @@
     },
     {
       "id": "media-i29-i58-i55-5a771a13cc0692b2",
-      "path": "assets/photos/Стара-Сіль/Чабани/simeine-foto-5a771a13cc0692b2.png",
+      "path": "assets/photos/Стара-Сіль/simeine-foto-5a771a13cc0692b2.png",
       "sha256": "5a771a13cc0692b2770a227ab1e5a27617b42cecf14505acdd45617dac604ea1",
       "mimeType": "image/png",
       "title": "Наталія Іванівна, Марія Степанівна Чабан та Стефанія Іллівна Чабан",
@@ -19786,7 +19889,7 @@
     },
     {
       "id": "media-i29-friends-a60070b8a063d936",
-      "path": "assets/photos/Стара-Сіль/Чабани/nataliia-z-podruhamy-a60070b8a063d936.png",
+      "path": "assets/photos/Стара-Сіль/nataliia-z-podruhamy-a60070b8a063d936.png",
       "sha256": "a60070b8a063d9364dafa0eadf7d0ba092182f03b14d109a6fd91dd1389ee574",
       "mimeType": "image/png",
       "title": "Наталія Іванівна з подругами",
@@ -19801,7 +19904,7 @@
     },
     {
       "id": "media-i327-pershe-prychastia-6e910996d8786282",
-      "path": "assets/photos/Стара-Сіль/Чабани/henia-pershe-prychastia-6e910996d8786282.png",
+      "path": "assets/photos/Стара-Сіль/henia-pershe-prychastia-6e910996d8786282.png",
       "sha256": "6e910996d8786282beb486e3928cf7329b57f2eb05ea153ff8556d17e9b06cff",
       "mimeType": "image/png",
       "title": "Перше причастя Гені (Євгенії)",
@@ -19818,11 +19921,11 @@
     },
     {
       "id": "media-i3-i213-9e4ff95d31fb5a02",
-      "path": "assets/photos/Стара-Сіль/Чабани/pershotravensk-1970-9e4ff95d31fb5a02.png",
+      "path": "assets/photos/Стара-Сіль/pershotravensk-1970-9e4ff95d31fb5a02.png",
       "sha256": "9e4ff95d31fb5a0283fa768f9a6e056ee9d58a4860f1caf3d0a1ef6a100cc6c6",
       "mimeType": "image/png",
       "title": "Ірина та Оля Керницькі",
-      "description": "1970 Першотравенськ Дніпр.обл.",
+      "description": "1970",
       "photoPlace": "Першотравенськ, Дніпропетровська область",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19835,11 +19938,11 @@
     },
     {
       "id": "media-i3-i213-i214-4c590f686f5fd086",
-      "path": "assets/photos/Стара-Сіль/Чабани/pershotravensk-1970-4c590f686f5fd086.png",
+      "path": "assets/photos/Стара-Сіль/pershotravensk-1970-4c590f686f5fd086.png",
       "sha256": "4c590f686f5fd086ac2f9dfb921c9d9310e53c0d7765b6f40291dd5f5fc34b1b",
       "mimeType": "image/png",
       "title": "Ірина, Оля та Оксана Керницькі",
-      "description": "1970 Першотравенськ Дніпропетровська обл.",
+      "description": "1970",
       "photoPlace": "Першотравенськ, Дніпропетровська область",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19852,11 +19955,11 @@
     },
     {
       "id": "media-i3-i213-i214-054eba6219895f35",
-      "path": "assets/photos/Стара-Сіль/Чабани/pershotravensk-1970-054eba6219895f35.png",
+      "path": "assets/photos/Стара-Сіль/pershotravensk-1970-054eba6219895f35.png",
       "sha256": "054eba6219895f35728770323d6b47884e60f76cc3c77d34d7890b1b34a59a7f",
       "mimeType": "image/png",
       "title": "Ірина, Оля та Оксана Керницькі",
-      "description": "1970 Першотравенськ Дніпропетровська обл.",
+      "description": "1970",
       "photoPlace": "Першотравенськ, Дніпропетровська область",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19869,11 +19972,11 @@
     },
     {
       "id": "media-i213-i214-3ce71c437f4a7a1c",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohacheve-1976-3ce71c437f4a7a1c.png",
+      "path": "assets/photos/Стара-Сіль/bohacheve-1976-3ce71c437f4a7a1c.png",
       "sha256": "3ce71c437f4a7a1cec56cae646b7de1b59cdfb486aeb60cbb67a8a846003469d",
       "mimeType": "image/png",
       "title": "Оля та Оксана Керницькі",
-      "description": "1976 (Ватутіте) Богачеве",
+      "description": "1976",
       "photoPlace": "Богачеве (Ватутіне)",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19886,11 +19989,11 @@
     },
     {
       "id": "media-i214-i215-455dcbe81cd88c19",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohacheve-1977-455dcbe81cd88c19.png",
+      "path": "assets/photos/Стара-Сіль/bohacheve-1977-455dcbe81cd88c19.png",
       "sha256": "455dcbe81cd88c1954c1b74cb6867eca917a1f8f9136a8d6c855ffbf62ba0cc7",
       "mimeType": "image/png",
       "title": "Оксана та Любов Керницькі",
-      "description": "1977 (Ватутіне) Богачеве",
+      "description": "1977",
       "photoPlace": "Богачеве (Ватутіне)",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19903,11 +20006,11 @@
     },
     {
       "id": "media-i213-i215-96b630d4e2b71961",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohacheve-1977-96b630d4e2b71961.png",
+      "path": "assets/photos/Стара-Сіль/bohacheve-1977-96b630d4e2b71961.png",
       "sha256": "96b630d4e2b71961abf428f7813ea95471555837e110efe59dc68d782534548d",
       "mimeType": "image/png",
       "title": "Оля та Любов Керницькі",
-      "description": "1977 (Ватутіне) Богачеве",
+      "description": "1977",
       "photoPlace": "Богачеве (Ватутіне)",
       "identifiedPhotoBranch": "kernytski",
       "provenance": [
@@ -19920,13 +20023,15 @@
     },
     {
       "id": "media-i3-i213-i214-i215-1d3354daf95f4e32",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohacheve-1982-1d3354daf95f4e32.png",
+      "path": "assets/photos/Чотири-сестри/bohacheve-1982-1d3354daf95f4e32.png",
       "sha256": "1d3354daf95f4e328f9307c4bb5db3d1ac01335beb5fdf792f2ce666631dc490",
       "mimeType": "image/png",
-      "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "description": "1982 (Ватутіне) Богачеве",
+      "title": "Ірина, Оля, Оксана та Любов Керницькі 1982",
       "photoPlace": "Богачеве (Ватутіне)",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -19937,13 +20042,13 @@
     },
     {
       "id": "media-i3-i213-i214-i215-e295c9cd5377fb3a",
-      "path": "assets/photos/Стара-Сіль/Чабани/chapliivka-1985-e295c9cd5377fb3a.png",
+      "path": "assets/photos/Чапліївка/chapliivka-1985-e295c9cd5377fb3a.png",
       "sha256": "e295c9cd5377fb3a1bc5aef73c8b2521c24ec5021ccab8db14c54a58fd108193",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "description": "1985 Чапліївка Сумська обл.",
+      "description": "Ірина, Оля та Любов Керницькі",
       "photoPlace": "Чапліївка, Сумська область",
-      "identifiedPhotoBranch": "kernytski",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -19954,13 +20059,13 @@
     },
     {
       "id": "media-i3-i2-i215-e9a1c93cdc8cbc05",
-      "path": "assets/photos/Стара-Сіль/Чабани/chapliivka-1985-e9a1c93cdc8cbc05.png",
+      "path": "assets/photos/Чапліївка/chapliivka-1985-e9a1c93cdc8cbc05.png",
       "sha256": "e9a1c93cdc8cbc0532df4705e0b4947154e82f2f07725a94ddf1d3a0c239159a",
       "mimeType": "image/png",
       "title": "Ірина Керницька, Петро Зубенко та Любов Керницька",
-      "description": "1985 Чапліївка Сумська обл.",
+      "description": "1985",
       "photoPlace": "Чапліївка, Сумська область",
-      "identifiedPhotoBranch": "kernytski",
+      "identifiedPhotoBranch": "zubenko",
       "provenance": [
         {
           "kind": "supplement",
@@ -19971,13 +20076,15 @@
     },
     {
       "id": "media-i3-i213-i214-i215-e476cd399c58c123",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohacheve-1989-e476cd399c58c123.png",
+      "path": "assets/photos/Чотири-сестри/bohacheve-1989-e476cd399c58c123.png",
       "sha256": "e476cd399c58c12327a39bf097422fc8d25ffd8ca86032a1ae32608f578dc02e",
       "mimeType": "image/png",
-      "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "description": "1989 (Ватутіне) Богачеве",
+      "title": "Ірина, Оля, Оксана та Любов Керницькі 1989",
       "photoPlace": "Богачеве (Ватутіне)",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -19988,7 +20095,7 @@
     },
     {
       "id": "media-chabany-kazymyr-2f3efcb99259acda",
-      "path": "assets/photos/Стара-Сіль/Чабани/chabany-zemlianskyi-2f3efcb99259acda.png",
+      "path": "assets/photos/Стара-Сіль/chabany-zemlianskyi-2f3efcb99259acda.png",
       "sha256": "2f3efcb99259acda01fc2f813958c3886f0349af3969dda74e7833a14c17ed01",
       "mimeType": "image/png",
       "title": "Чабани, сусідка та Казимир Землянський",
@@ -20004,7 +20111,7 @@
     },
     {
       "id": "media-i52-photo-799c5c1676b237b0",
-      "path": "assets/photos/Стара-Сіль/Чабани/bohdan-chaban-799c5c1676b237b0.png",
+      "path": "assets/photos/Стара-Сіль/bohdan-chaban-799c5c1676b237b0.png",
       "sha256": "799c5c1676b237b065811b3cb65519edfda9e4552c8b15dda0a9f3886dead605",
       "mimeType": "image/png",
       "title": "Богдан Іванович Чабан",
@@ -20019,11 +20126,15 @@
     },
     {
       "id": "media-four-kernytski-9e62fb1867de6842",
-      "path": "assets/photos/Стара-Сіль/Чабани/kernytski-9e62fb1867de6842.png",
+      "path": "assets/photos/Чотири-сестри/kernytski-9e62fb1867de6842.png",
       "sha256": "9e62fb1867de6842ab9afb880a28372254948674780844dad68dfd933cdb6163",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "identifiedPhotoBranch": "kernytski",
+      "photoPlace": "Українка, дача",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -20034,11 +20145,15 @@
     },
     {
       "id": "media-four-kernytski-1a86db331c68ad4b",
-      "path": "assets/photos/Стара-Сіль/Чабани/kernytski-1a86db331c68ad4b.png",
+      "path": "assets/photos/Чотири-сестри/kernytski-1a86db331c68ad4b.png",
       "sha256": "1a86db331c68ad4be7a4e90edfb806688e70ce2c65a21823f06b129160713b80",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "identifiedPhotoBranch": "kernytski",
+      "photoPlace": "Українка, дача",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -20049,11 +20164,14 @@
     },
     {
       "id": "media-i214-i215-a8cf364e2e79f59e",
-      "path": "assets/photos/Стара-Сіль/Чабани/oksana-liubov-a8cf364e2e79f59e.png",
+      "path": "assets/photos/Сучасність/oksana-liubov-a8cf364e2e79f59e.png",
       "sha256": "a8cf364e2e79f59e2d94a2990ea393fabef7f1b86e6d88d523f7adbf44ba8108",
       "mimeType": "image/png",
       "title": "Оксана та Любов Керницькі",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -20064,13 +20182,15 @@
     },
     {
       "id": "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
-      "path": "assets/photos/Стара-Сіль/Чабани/kyiv-b657a8ebd6a2bbc3.png",
+      "path": "assets/photos/Чотири-сестри/kyiv-b657a8ebd6a2bbc3.png",
       "sha256": "b657a8ebd6a2bbc31bfcb2624b3004f184a23e8143a9a943ebe1645a8cd916ad",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "description": "Київ",
       "photoPlace": "Київ",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -20081,13 +20201,16 @@
     },
     {
       "id": "media-kyiv-2008-5c3724d480929d20",
-      "path": "assets/photos/НеІдентикованіЧабани/kyiv-2008-5c3724d480929d20.png",
+      "path": "assets/photos/Сучасність/kyiv-2008-5c3724d480929d20.png",
       "sha256": "5c3724d480929d203928d326064ac90760ee953a6870ee509d696958004132af",
       "mimeType": "image/png",
       "title": "Київ, 2008 рік",
       "description": "Київ, 2008 рік",
       "photoPlace": "Київ",
-      "unidentifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -20098,13 +20221,16 @@
     },
     {
       "id": "media-odesa-2005-9598e552b94b532d",
-      "path": "assets/photos/НеІдентикованіЧабани/odesa-2005-9598e552b94b532d.png",
+      "path": "assets/photos/Сучасність/odesa-2005-9598e552b94b532d.png",
       "sha256": "9598e552b94b532def16cc2b1c51add8349750b6fdce5319efa84003723febab",
       "mimeType": "image/png",
       "title": "Одеса, 2005 рік",
       "description": "Одеса, 2005 рік",
       "photoPlace": "Одеса",
-      "unidentifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
       "provenance": [
         {
           "kind": "supplement",
@@ -20115,12 +20241,14 @@
     },
     {
       "id": "media-four-kernytski-584f5197e0fc095c",
-      "path": "assets/photos/Стара-Сіль/Чабани/kernytski-584f5197e0fc095c.png",
+      "path": "assets/photos/Чотири-сестри/kernytski-584f5197e0fc095c.png",
       "sha256": "584f5197e0fc095c12fa364ec4194c770ad8e9adc7749c4fd6d0672776717af1",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "description": "На фотографії зазначено: 03 травня 2026 р. 14:28.",
-      "identifiedPhotoBranch": "kernytski",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
@@ -20131,16 +20259,154 @@
     },
     {
       "id": "media-four-kernytski-a5f51817cae10ab6",
-      "path": "assets/photos/Стара-Сіль/Чабани/kernytski-a5f51817cae10ab6.png",
+      "path": "assets/photos/Чотири-сестри/kernytski-a5f51817cae10ab6.png",
       "sha256": "a5f51817cae10ab6e5973c645054a7a5b6bdffdb9a30d465acb9a02cf4e0da89",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
-      "identifiedPhotoBranch": "kernytski",
+      "description": "2025",
+      "photoPlace": "Гнідин",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
       "provenance": [
         {
           "kind": "supplement",
           "file": "E:/RodovidZubenko/People/simeini-photo/photo-a5f51817cae10ab6.png",
           "entryId": "media-four-kernytski-a5f51817cae10ab6"
+        }
+      ]
+    },
+    {
+      "id": "media-i3-i213-1984-odesa-857fd297677ebafa",
+      "path": "assets/photos/Стара-Сіль/1984-Одесса-Ірина-Оля-857fd297677ebafa.png",
+      "sha256": "857fd297677ebafac4fc7b7ff5e004089b0dade81c8ae6a20f28a12be7d51883",
+      "mimeType": "image/png",
+      "title": "Ірина та Оля",
+      "description": "1984",
+      "photoPlace": "Одесса",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "codex-clipboard-58e7ae57-d887-43ab-9dc6-b673c3a369f9.png",
+          "entryId": "media-i3-i213-1984-odesa-857fd297677ebafa"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-1b1b272c07ea7832e67c",
+      "path": "assets/photos/Чотири-сестри/1b1b272c07ea7832e67c.png",
+      "sha256": "1b1b272c07ea7832e67ccf826d3b72f94e54553b812ac870b162d856e44162ef",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2023",
+      "photoPlace": "Київ",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/1b1b272c07ea7832e67c.png",
+          "entryId": "four-sisters-1b1b272c07ea7832e67c"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-f920c71d8630647a8cc4",
+      "path": "assets/photos/Чотири-сестри/f920c71d8630647a8cc4.png",
+      "sha256": "f920c71d8630647a8cc4db082b6cdba16b7fb345a5d608f0357b304751a727cb",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2025",
+      "photoPlace": "Гнідин",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/f920c71d8630647a8cc4.png",
+          "entryId": "four-sisters-f920c71d8630647a8cc4"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-ea74df745dbbd9722100",
+      "path": "assets/photos/Сучасність/ea74df745dbbd9722100.png",
+      "sha256": "ea74df745dbbd9722100b5c384617c6d12ebec7de81cf5bc528a1d6652148d27",
+      "mimeType": "image/png",
+      "title": "Одеса, 2025",
+      "description": "Одеса, 2025",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/ea74df745dbbd9722100.png",
+          "entryId": "four-sisters-ea74df745dbbd9722100"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-98b10f0ff9da65b454c4",
+      "path": "assets/photos/Сучасність/98b10f0ff9da65b454c4.png",
+      "sha256": "98b10f0ff9da65b454c4efcf28da1bc635f6a50240de8af8fec6ba51e44e3272",
+      "mimeType": "image/png",
+      "title": "Краків, 2025",
+      "description": "Краків, 2025",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/98b10f0ff9da65b454c4.png",
+          "entryId": "four-sisters-98b10f0ff9da65b454c4"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-fbc3243f3e2def8b11e7",
+      "path": "assets/photos/Чотири-сестри/fbc3243f3e2def8b11e7.png",
+      "sha256": "fbc3243f3e2def8b11e7bd09763f9fa6487e64c8b3544a6f71f4c094d859db66",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2025",
+      "photoPlace": "Краків",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/fbc3243f3e2def8b11e7.png",
+          "entryId": "four-sisters-fbc3243f3e2def8b11e7"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-photo-ee7eebebecd686238e6a",
+      "path": "assets/photos/Чотири-сестри/four-sisters-ee7eebebecd686238e6a.jpg",
+      "sha256": "ee7eebebecd686238e6ae45a33e15318b97c310a76b865937e4549ad0a93a95f",
+      "mimeType": "image/jpeg",
+      "title": "Чотири сестри",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "four-sisters-photo-ee7eebebecd686238e6a"
         }
       ]
     }

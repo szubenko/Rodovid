@@ -113,7 +113,7 @@ export const mediaSchema = z.strictObject({
   thumbnail: z.strictObject({
     path: assetPath, mimeType: z.enum(['image/jpeg', 'image/png']),
   }).optional(),
-  title: z.string(), description: text.optional(), photoPlace: text.optional(),
+  title: z.string(), description: text.optional(), photoPlace: text.optional(), photoDate: text.optional(),
   photoCategories: z.array(z.enum(['zubenko-selected', 'four-sisters', 'contemporary'])).optional(),
   unidentifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters', 'contemporary']).optional(), identifiedPhotoBranch: z.enum(['kernytski', 'zubenko', 'zubenko-selected', 'four-sisters', 'contemporary']).optional(), provenance,
 }).refine((media) => !media.unidentifiedPhotoBranch || media.mimeType.startsWith('image/'), {

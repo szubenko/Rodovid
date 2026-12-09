@@ -6973,6 +6973,7 @@
       },
       "mimeType": "image/png",
       "title": "Чотири сестри",
+      "photoDate": "2011",
       "photoCategories": [
         "four-sisters"
       ],
@@ -9804,11 +9805,11 @@
     },
     {
       "id": "media-unidentified-test-photo",
-      "path": "assets/photos/Стара-Сіль/nevidoma-fotohrafiia-test.jpg",
+      "path": "assets/photos/Стара-Сіль/НеІдентиковані/nevidoma-fotohrafiia-test.jpg",
       "sha256": "b32bb3041695169ea04fc6dacc1e361bfc8efbe9c1fda9eda093d7433d48fb13",
       "mimeType": "image/jpeg",
       "thumbnail": {
-        "path": "assets/photos/Стара-Сіль/nevidoma-fotohrafiia-test.jpg",
+        "path": "assets/photos/Стара-Сіль/НеІдентиковані/nevidoma-fotohrafiia-test.jpg",
         "mimeType": "image/jpeg"
       },
       "title": "Іван Керницький",
@@ -19154,8 +19155,8 @@
       },
       "mimeType": "image/png",
       "title": "Наталія Іванівна",
-      "description": "12.06.2026",
       "photoPlace": "Київ",
+      "photoDate": "12.06.2026",
       "photoCategories": [
         "contemporary"
       ],
@@ -20204,9 +20205,9 @@
       "path": "assets/photos/Сучасність/kyiv-2008-5c3724d480929d20.png",
       "sha256": "5c3724d480929d203928d326064ac90760ee953a6870ee509d696958004132af",
       "mimeType": "image/png",
-      "title": "Київ, 2008 рік",
-      "description": "Київ, 2008 рік",
+      "title": "Родинне фото",
       "photoPlace": "Київ",
+      "photoDate": "2008",
       "photoCategories": [
         "contemporary"
       ],
@@ -20224,9 +20225,9 @@
       "path": "assets/photos/Сучасність/odesa-2005-9598e552b94b532d.png",
       "sha256": "9598e552b94b532def16cc2b1c51add8349750b6fdce5319efa84003723febab",
       "mimeType": "image/png",
-      "title": "Одеса, 2005 рік",
-      "description": "Одеса, 2005 рік",
+      "title": "Родинне фото",
       "photoPlace": "Одеса",
+      "photoDate": "2005",
       "photoCategories": [
         "contemporary"
       ],
@@ -20245,6 +20246,8 @@
       "sha256": "584f5197e0fc095c12fa364ec4194c770ad8e9adc7749c4fd6d0672776717af1",
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
+      "description": "2026",
+      "photoPlace": "Київ",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20315,32 +20318,13 @@
       ]
     },
     {
-      "id": "four-sisters-f920c71d8630647a8cc4",
-      "path": "assets/photos/Чотири-сестри/f920c71d8630647a8cc4.png",
-      "sha256": "f920c71d8630647a8cc4db082b6cdba16b7fb345a5d608f0357b304751a727cb",
-      "mimeType": "image/png",
-      "title": "Родинне фото",
-      "description": "2025",
-      "photoPlace": "Гнідин",
-      "photoCategories": [
-        "four-sisters"
-      ],
-      "identifiedPhotoBranch": "four-sisters",
-      "provenance": [
-        {
-          "kind": "supplement",
-          "file": "E:/RodovidZubenko/People/simeini-photo/f920c71d8630647a8cc4.png",
-          "entryId": "four-sisters-f920c71d8630647a8cc4"
-        }
-      ]
-    },
-    {
       "id": "four-sisters-ea74df745dbbd9722100",
       "path": "assets/photos/Сучасність/ea74df745dbbd9722100.png",
       "sha256": "ea74df745dbbd9722100b5c384617c6d12ebec7de81cf5bc528a1d6652148d27",
       "mimeType": "image/png",
-      "title": "Одеса, 2025",
-      "description": "Одеса, 2025",
+      "title": "Родинне фото",
+      "photoPlace": "Одеса",
+      "photoDate": "2025",
       "photoCategories": [
         "contemporary"
       ],
@@ -20358,8 +20342,9 @@
       "path": "assets/photos/Сучасність/98b10f0ff9da65b454c4.png",
       "sha256": "98b10f0ff9da65b454c4efcf28da1bc635f6a50240de8af8fec6ba51e44e3272",
       "mimeType": "image/png",
-      "title": "Краків, 2025",
-      "description": "Краків, 2025",
+      "title": "Родинне фото",
+      "photoPlace": "Краків",
+      "photoDate": "2025",
       "photoCategories": [
         "contemporary"
       ],
@@ -20393,11 +20378,13 @@
       ]
     },
     {
-      "id": "four-sisters-photo-ee7eebebecd686238e6a",
-      "path": "assets/photos/Чотири-сестри/four-sisters-ee7eebebecd686238e6a.jpg",
-      "sha256": "ee7eebebecd686238e6ae45a33e15318b97c310a76b865937e4549ad0a93a95f",
-      "mimeType": "image/jpeg",
+      "id": "four-sisters-53249cc1ad5c061bb2b",
+      "path": "assets/photos/Чотири-сестри/four-sisters-53249cc1ad5c061bb2b.png",
+      "sha256": "53249cc1ad5c061bb2b59c9b6e3ddfa4403c2330fcd1d81a3e1e654335292f71",
+      "mimeType": "image/png",
       "title": "Чотири сестри",
+      "photoPlace": "Київ",
+      "photoDate": "08.05.2026",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20406,7 +20393,172 @@
         {
           "kind": "supplement",
           "file": "Data/annotations.json",
-          "entryId": "four-sisters-photo-ee7eebebecd686238e6a"
+          "entryId": "four-sisters-53249cc1ad5c061bb2b"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-d852ae9a3ddbb0e19f3f",
+      "path": "assets/photos/Сучасність/contemporary-d852ae9a3ddbb0e19f3f.png",
+      "sha256": "d852ae9a3ddbb0e19f3f212519c29ac574005a4be091439b3b0358c14a2c741c",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2018",
+      "photoPlace": "Гнідин",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-d852ae9a3ddbb0e19f3f"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-ff7b310265e836c277b0",
+      "path": "assets/photos/Чотири-сестри/contemporary-ff7b310265e836c277b0.png",
+      "sha256": "ff7b310265e836c277b0e1ffeabfef614f16bc19205d56ecc9c3c2d7965c9c09",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "photoPlace": "Гнідин",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-ff7b310265e836c277b0"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-530bbe5cb5abba5dfee8",
+      "path": "assets/photos/Сучасність/contemporary-530bbe5cb5abba5dfee8.png",
+      "sha256": "530bbe5cb5abba5dfee8a27a38821a48a353d4c24bfcbc569bbb270b11840a26",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2021",
+      "photoPlace": "Одеса",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-530bbe5cb5abba5dfee8"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-366fed317eb30e1056b5",
+      "path": "assets/photos/Чотири-сестри/contemporary-366fed317eb30e1056b5.png",
+      "sha256": "366fed317eb30e1056b5a13b9c7383f75c9c82380ba2a66107c542b2112a317b",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-366fed317eb30e1056b5"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-fd0c93ac3e4ee5baebee",
+      "path": "assets/photos/Сучасність/contemporary-fd0c93ac3e4ee5baebee.png",
+      "sha256": "fd0c93ac3e4ee5baebee0e67cb15392511605f657a1db3e317d8e040c1b5ebe6",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "photoPlace": "Богачеве",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-fd0c93ac3e4ee5baebee"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-2ed0944c4122015653c8",
+      "path": "assets/photos/Чотири-сестри/contemporary-2ed0944c4122015653c8.png",
+      "sha256": "2ed0944c4122015653c8cc4d01e7d50f8de433dd2c321e6f1e1c71bac3e7c7ec",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2015",
+      "photoPlace": "Одеса",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-2ed0944c4122015653c8"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-60131cd95551fa24f044",
+      "path": "assets/photos/Сучасність/contemporary-60131cd95551fa24f044.png",
+      "sha256": "60131cd95551fa24f044112e5a5693bf629516bab22f2be1146f7a27a146b21b",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-60131cd95551fa24f044"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-6174980cbc0f706c0461",
+      "path": "assets/photos/Чотири-сестри/contemporary-6174980cbc0f706c0461.png",
+      "sha256": "6174980cbc0f706c046178c25b545066213a9b68c09849826013fb8890645b3b",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "2018",
+      "photoPlace": "Гнідин",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-6174980cbc0f706c0461"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-af7661d0de7910ece67e",
+      "path": "assets/photos/Чотири-сестри/contemporary-af7661d0de7910ece67e.png",
+      "sha256": "af7661d0de7910ece67e45cec1572683328bd4c0ccf0dbfb051f08be0150996d",
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "photoPlace": "Одеса",
+      "photoDate": "2015",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "contemporary-af7661d0de7910ece67e"
         }
       ]
     }

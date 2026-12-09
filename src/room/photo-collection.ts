@@ -43,7 +43,7 @@ function removeRepeatedTitle(body: string, title: string): string {
 export function photoCollectionCaption(photo: CollectedPhoto) {
   const originalTitle = photo.media.title
   const place = photo.media.photoPlace
-  const year = photoYear([originalTitle, ...photo.descriptions].join('\n'))
+  const year = photoYear(photo.media.photoDate ?? '') ?? photoYear([originalTitle, ...photo.descriptions].join('\n'))
   if (year === null) return {
     title: originalTitle,
     dates: place ? [place] : [],
@@ -52,7 +52,7 @@ export function photoCollectionCaption(photo: CollectedPhoto) {
 
   const parts = photo.descriptions.map(description => photoDescriptionParts(description, place))
   const dateInBody = parts.some(({ body }) => photoYear(body) === year)
-  const detailedDates = [...new Set(parts.flatMap(({ date }) => date && date !== String(year) ? [date] : []))]
+  const detailedDates = photo.media.photoDate ? [photo.media.photoPlace ? `${photo.media.photoDate} ${photo.media.photoPlace}` : photo.media.photoDate] : [...new Set(parts.flatMap(({ date }) => date && date !== String(year) ? [date] : []))]
   const fallbackDate = [place, dateInBody ? null : year].filter(Boolean).join(' ')
   const dates = detailedDates.length ? detailedDates : [fallbackDate].filter(Boolean)
   const normalizeDate = (text: string) => text.replace(/[,\s]+/g, ' ').trim().replace(/^(\d{4}) (.+)$/u, '$2 $1')

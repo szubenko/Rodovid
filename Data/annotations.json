@@ -6831,6 +6831,20 @@
   ],
   "media": [
     {
+      "id": "audio-chapliivka-zubenko-family",
+      "path": "assets/audio/chapliivka.mp3",
+      "sha256": "02d8422b6828b15bfb0be50a5c57a0288dad040d95a70ffccb0555c23479b49a",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія спогадів про Чапліївку",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-chapliivka-zubenko-family"
+        }
+      ]
+    },
+    {
       "id": "media-i209-nadiia-avatar",
       "path": "assets/photos/Аватарки/nadiia-i209-avatar.png",
       "sha256": "37d404e9c91d99d335cdf856198fedd27b2af15ce6bfa2eb6ed36999c4fa6978",
@@ -21480,7 +21494,8 @@
       "title": "Чапліївка рід Зубенків",
       "mediaIds": [
         "chapliivka-assumption-church-1910",
-        "chapliivka-family-map"
+        "chapliivka-family-map",
+        "audio-chapliivka-zubenko-family"
       ],
       "provenance": [
         {

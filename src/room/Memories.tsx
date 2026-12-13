@@ -32,11 +32,11 @@ export function Memories({ personId, headingExtra }: { personId: string; heading
           if (!image || paths.has(image.path) || (portrait && displayedPortraitPaths.has(image.path))) return []
           paths.add(image.path)
           if (portrait) displayedPortraitPaths.add(image.path)
-          return [image]
+          return [{ image, portrait }]
         })
         return <article key={memory.id} className={`${styles.memory} ${styles.memoryStory} ${memory.id === 'memory-rodyna-khrystyny-sidir-vasylia-pykhun' ? styles.familyPortraits : ''}`} aria-label={memory.title}>
         {!/^біографія(?:\s|:|$)/iu.test(memory.title.trim()) && <h3>{memory.title}</h3>}{memory.author && <p>Автор: {memory.author}</p>}
-        {images.map(image => <a key={image.id} className={styles.memoryPortrait} href={`${import.meta.env.BASE_URL}${image.path}`} target="_blank" rel="noopener noreferrer">
+        {images.map(({ image, portrait }) => <a key={image.id} className={`${styles.memoryPortrait} ${portrait ? styles.personPortrait : ''}`} href={`${import.meta.env.BASE_URL}${image.path}`} target="_blank" rel="noopener noreferrer">
             <img src={`${import.meta.env.BASE_URL}${image.path}`} alt={image.title} width={image.dimensions?.width} height={image.dimensions?.height} />
           </a>)}
         <Suspense fallback={<p>Відкриваємо спогад…</p>}><MemoryText markdown={withoutRepeatedMemoryName(memory.markdown, [personFullName(family, personId), personName(family, personId), ...(memory.personIds.length === 1 && /^біографія:\s*/iu.test(memory.title) ? [memory.title.replace(/^біографія:\s*/iu, '')] : [])], memory.personIds.length === 1)} /></Suspense>

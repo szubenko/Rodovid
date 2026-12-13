@@ -1288,7 +1288,8 @@
         "media-unidentified-stara-sil-14bf4a5c39e6d9fce39b",
         "media-unidentified-stara-sil-13f733f8dcc8fc86b16f",
         "media-i29-i58-i55-5a771a13cc0692b2",
-        "media-i29-friends-a60070b8a063d936"
+        "media-i29-friends-a60070b8a063d936",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i29-avatar"
     },
@@ -1519,7 +1520,9 @@
       "personId": "I176",
       "photoIds": [
         "media-chabany-havali-kopeysk-1958",
-        "media-unidentified-stara-ropa-teshcha-b46ffdc0d176"
+        "media-unidentified-stara-ropa-teshcha-b46ffdc0d176",
+        "media-i55-i176-stara-sil-359de722d08f3c37",
+        "media-i55-i176-stara-sil-094c83c38130b7e3"
       ],
       "portraitId": "media-i176-kopeysk-1958-portrait"
     },
@@ -1534,7 +1537,12 @@
         "media-i211-i55-i210-4623f41933d03bbb",
         "media-i55-i210-20de297fccc3bfea",
         "media-i55-i212-2239b835022d0660",
-        "media-i29-i58-i55-5a771a13cc0692b2"
+        "media-i29-i58-i55-5a771a13cc0692b2",
+        "media-i55-i176-stara-sil-359de722d08f3c37",
+        "media-i55-i176-stara-sil-094c83c38130b7e3",
+        "contemporary-a06a04f9ff93f0d25e0c",
+        "contemporary-6bf2f37287311e332988",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i55-avatar-372a71a705681574"
     },
@@ -1595,7 +1603,9 @@
         "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
         "media-four-kernytski-584f5197e0fc095c",
         "media-four-kernytski-a5f51817cae10ab6",
-        "media-i3-i213-1984-odesa-857fd297677ebafa"
+        "media-i3-i213-1984-odesa-857fd297677ebafa",
+        "contemporary-a06a04f9ff93f0d25e0c",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i3-iryna-avatar"
     },
@@ -1619,7 +1629,8 @@
         "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
         "media-four-kernytski-584f5197e0fc095c",
         "media-four-kernytski-a5f51817cae10ab6",
-        "media-i3-i213-1984-odesa-857fd297677ebafa"
+        "media-i3-i213-1984-odesa-857fd297677ebafa",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i213-olia-avatar"
     },
@@ -1644,7 +1655,8 @@
         "media-i214-i215-a8cf364e2e79f59e",
         "media-i3-i213-i214-i215-b657a8ebd6a2bbc3",
         "media-four-kernytski-584f5197e0fc095c",
-        "media-four-kernytski-a5f51817cae10ab6"
+        "media-four-kernytski-a5f51817cae10ab6",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i214-oksana-avatar"
     },
@@ -1898,7 +1910,10 @@
         "media-unidentified-stara-ropa-teshcha-6658f56a1701",
         "media-i210-photo-ad2fbfe35727c10f",
         "media-i211-i55-i210-4623f41933d03bbb",
-        "media-i55-i210-20de297fccc3bfea"
+        "media-i55-i210-20de297fccc3bfea",
+        "contemporary-a06a04f9ff93f0d25e0c",
+        "contemporary-6bf2f37287311e332988",
+        "contemporary-4edf7be55d0a87fa3e1e"
       ],
       "portraitId": "media-i210-avatar-2a21b295aff5c7b9"
     },
@@ -6840,6 +6855,213 @@
     }
   ],
   "media": [
+    {
+      "id": "contemporary-a06a04f9ff93f0d25e0c",
+      "path": "assets/photos/Сучасність/contemporary-a06a04f9ff93f0d25e0c.png",
+      "sha256": "a06a04f9ff93f0d25e0cd2bef9687ba68c6a7b0a0e09f0c58e26fd1a9d759a50",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "Ірина Іванівна Керницька, Стефанія Іллівна Чабан та Ольга Миколавна Гаваль.",
+      "photoPlace": "Гребінки",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/contemporary-a06a04f9ff93f0d2.png",
+          "entryId": "contemporary-a06a04f9ff93f0d25e0c"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-6bf2f37287311e332988",
+      "path": "assets/photos/Сучасність/contemporary-6bf2f37287311e332988.png",
+      "sha256": "6bf2f37287311e3329881d609e0da3fa3f9f7ae5c835f742baf94b4e5f73ac91",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "Стефанія Іллівна Чабан та Ольга Миколавна Гаваль.",
+      "photoPlace": "Гребінки",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/contemporary-6bf2f37287311e33.png",
+          "entryId": "contemporary-6bf2f37287311e332988"
+        }
+      ]
+    },
+    {
+      "id": "contemporary-4edf7be55d0a87fa3e1e",
+      "path": "assets/photos/Сучасність/contemporary-4edf7be55d0a87fa3e1e.png",
+      "sha256": "4edf7be55d0a87fa3e1e273fb2ab718cb9b0fdb809366a0081ad46ef26079b2b",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "mimeType": "image/png",
+      "title": "Родинне фото",
+      "description": "Гавалі, Наталія Іванівна Чабан, Ірина Іванівна Керницька, Оля Іванівна Керницька та Оксана Іванівна Керницька.",
+      "photoPlace": "Гребінки",
+      "photoDate": "07.01.2008",
+      "photoCategories": [
+        "contemporary"
+      ],
+      "identifiedPhotoBranch": "contemporary",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/contemporary-4edf7be55d0a87fa.png",
+          "entryId": "contemporary-4edf7be55d0a87fa3e1e"
+        }
+      ]
+    },
+    {
+      "id": "media-i55-i176-stara-sil-094c83c38130b7e3",
+      "path": "assets/photos/Стара-Сіль/media-i55-i176-stara-sil-094c83c38130b7e3.png",
+      "sha256": "094c83c38130b7e3d3aae78a6903f2e962d04f3e203e20f8460f44813556007b",
+      "dimensions": {
+        "width": 1122,
+        "height": 1402
+      },
+      "mimeType": "image/png",
+      "title": "Стефанія Іллівна Чабан і Микола Гаваль",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/stefaniia-i55/photo-094c83c38130b7e3.png",
+          "entryId": "media-i55-i176-stara-sil-094c83c38130b7e3"
+        }
+      ]
+    },
+    {
+      "id": "media-i55-i176-stara-sil-359de722d08f3c37",
+      "path": "assets/photos/Стара-Сіль/media-i55-i176-stara-sil-359de722d08f3c37.png",
+      "sha256": "359de722d08f3c3763228f375530029d617fe09f3a78dd48e5d952e59b6f64d3",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "mimeType": "image/png",
+      "title": "Стефанія Іллівна Чабан і Микола Гаваль",
+      "identifiedPhotoBranch": "kernytski",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/stefaniia-i55/photo-359de722d08f3c37.png",
+          "entryId": "media-i55-i176-stara-sil-359de722d08f3c37"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-11b668d853ff632b3017",
+      "path": "assets/photos/Чотири-сестри/four-sisters-11b668d853ff632b3017.png",
+      "sha256": "11b668d853ff632b3017188fa10af56f45cfb80ea6a14cd8291a207423210e80",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoPlace": "Харківське шоссе Київ",
+      "photoDate": "2003",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-11b668d853ff632b.png",
+          "entryId": "four-sisters-11b668d853ff632b3017"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-742556d7868af8699028",
+      "path": "assets/photos/Чотири-сестри/four-sisters-742556d7868af8699028.png",
+      "sha256": "742556d7868af8699028c6281ed5ce72ce1fd205a796ab82bc96d6ba1aabd91c",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoPlace": "Ревуцького Київ",
+      "photoDate": "2005",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-742556d7868af869.png",
+          "entryId": "four-sisters-742556d7868af8699028"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-0c83c0e69557313c62a5",
+      "path": "assets/photos/Чотири-сестри/four-sisters-0c83c0e69557313c62a5.png",
+      "sha256": "0c83c0e69557313c62a514e199d0bfe3f833c7552c1652e2dced2e0ddbf9d6da",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoPlace": "Дача Українка",
+      "photoDate": "2008 05",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-0c83c0e69557313c.png",
+          "entryId": "four-sisters-0c83c0e69557313c62a5"
+        }
+      ]
+    },
+    {
+      "id": "four-sisters-b585b75e5b755dfef561",
+      "path": "assets/photos/Чотири-сестри/four-sisters-b585b75e5b755dfef561.png",
+      "sha256": "b585b75e5b755dfef5619545bfd761ded97814514e41a630edf777276bb5a168",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "mimeType": "image/png",
+      "title": "Чотири сестри",
+      "photoPlace": "Співоче поле Київ",
+      "photoDate": "2006",
+      "photoCategories": [
+        "four-sisters"
+      ],
+      "identifiedPhotoBranch": "four-sisters",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/photo-b585b75e5b755dfe.png",
+          "entryId": "four-sisters-b585b75e5b755dfef561"
+        }
+      ]
+    },
     {
       "id": "media-i219-danylo-avatar",
       "path": "assets/photos/Аватарки/danylo-pavlenko-i219-avatar.png",
@@ -20335,6 +20557,7 @@
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
       "photoPlace": "Українка, дача",
+      "photoDate": "08 2015",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20354,6 +20577,7 @@
       "mimeType": "image/png",
       "title": "Ірина, Оля, Оксана та Любов Керницькі",
       "photoPlace": "Українка, дача",
+      "photoDate": "08 2015",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20763,6 +20987,272 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "contemporary-af7661d0de7910ece67e"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i31-kateryna-fedorivna-sydir",
+      "path": "assets/audio/family/i31-kateryna-fedorivna-sydir.mp3",
+      "sha256": "98826adf884086521bc46d82671187b3d90e132e3fa80dee74bd5542d83ce2eb",
+      "mimeType": "audio/mpeg",
+      "title": "Катерина Федорівна Сидір",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Катерина Федорівна Сидір.mp3",
+          "entryId": "audio-biography-i31-kateryna-fedorivna-sydir"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i105-kateryna-illivna-chaban",
+      "path": "assets/audio/family/i105-kateryna-illivna-chaban.mp3",
+      "sha256": "e27964381e7d528c4ff63c5533c7f0e185ffbc17e760f7f20d31227413e68e90",
+      "mimeType": "audio/mpeg",
+      "title": "Катерина Іллівна Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Катерина Іллівна Чабан.mp3",
+          "entryId": "audio-biography-i105-kateryna-illivna-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-memory-i109-khrystyna-sydir",
+      "path": "assets/audio/family/i109-khrystyna-sydir.mp3",
+      "sha256": "c6a9b5074189310c35a63f059a049357d7f23c744f3962cbbeef8c1c75e8542a",
+      "mimeType": "audio/mpeg",
+      "title": "Khrystyna Sydir",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Khrystyna_Sydir.mp3",
+          "entryId": "audio-memory-i109-khrystyna-sydir"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i34-ivan-illivych-chaban",
+      "path": "assets/audio/family/i34-ivan-illivych-chaban.mp3",
+      "sha256": "d4e3c5fbcd07d12056c352459ecaae7b359e0915f80808fa058667aceb51ac5e",
+      "mimeType": "audio/mpeg",
+      "title": "Іван Ілліч Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Іван Ілліч Чабан.mp3",
+          "entryId": "audio-biography-i34-ivan-illivych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i108-vasyl-antonovych-chaban",
+      "path": "assets/audio/family/i108-vasyl-antonovych-chaban.mp3",
+      "sha256": "3334250a98e3fb004787d519aa5fd3ed08166f72223fb194ce3a26d78511b81c",
+      "mimeType": "audio/mpeg",
+      "title": "Василь Антонович Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Василь Антонович Чабан.mp3",
+          "entryId": "audio-biography-i108-vasyl-antonovych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i54-mykhailo-illivych-chaban",
+      "path": "assets/audio/family/i54-mykhailo-illivych-chaban.mp3",
+      "sha256": "73d28c32f5da720d7e86ec7d5c103a3765f081277522571c425a661650d00d3c",
+      "mimeType": "audio/mpeg",
+      "title": "Mykhailo Chaban",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Mykhailo_Chaban.mp3",
+          "entryId": "audio-biography-i54-mykhailo-illivych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-memory-i42-anton-chaban-karolina",
+      "path": "assets/audio/family/i42-anton-chaban-karolina.mp3",
+      "sha256": "a0f08e17c7577784ca6715c16f9d68a609d82940fa71c04fb152174b31d0b2dc",
+      "mimeType": "audio/mpeg",
+      "title": "Антон Чабан і Кароліна",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Антон Чабан і Кароліна.mp3",
+          "entryId": "audio-memory-i42-anton-chaban-karolina"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i41-illia-stepanovych-chaban",
+      "path": "assets/audio/family/i41-illia-stepanovych-chaban.mp3",
+      "sha256": "fd97eab34e59e162dfe1bcce9f750a57eef1922ffd85ecdb49b39ac812012dad",
+      "mimeType": "audio/mpeg",
+      "title": "Ілля Степанович Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Ілля Степанович Чабан.mp3",
+          "entryId": "audio-biography-i41-illia-stepanovych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i43-mariia-ivanivna-chaban",
+      "path": "assets/audio/family/i43-mariia-ivanivna-chaban.mp3",
+      "sha256": "b663071280ca06b87af46232646fb128b9c57bb0a353fc79804a7b57ee54a402",
+      "mimeType": "audio/mpeg",
+      "title": "Чабан Марія Іванівна",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Чабан Марія Іванівна.mp3",
+          "entryId": "audio-biography-i43-mariia-ivanivna-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i58-mariia-stepanivna-chaban",
+      "path": "assets/audio/family/i58-mariia-stepanivna-chaban.mp3",
+      "sha256": "c4aa4cd9ba30f73bf7f3c5de1ae6246394de85c54e20fd3aa47bfb9f91571b6d",
+      "mimeType": "audio/mpeg",
+      "title": "Марія Степанівна Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Марія Степанівна Чабан.mp3",
+          "entryId": "audio-biography-i58-mariia-stepanivna-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i30-mykola-yosypovych-kernytskyi",
+      "path": "assets/audio/family/i30-mykola-yosypovych-kernytskyi.mp3",
+      "sha256": "442f64993b83e8d254632d6e4d850c477e2f40ecd7084c123c80d61d81572958",
+      "mimeType": "audio/mpeg",
+      "title": "Микола Йосипович Керницький",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Микола Йосипович Керницький.mp3",
+          "entryId": "audio-biography-i30-mykola-yosypovych-kernytskyi"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i55-stefaniia-illivna-chaban",
+      "path": "assets/audio/family/i55-stefaniia-chaban.mp3",
+      "sha256": "c8153832931a11089525893f5ac1808adf2db2bf8243994220d7fe2905b8c3f4",
+      "mimeType": "audio/mpeg",
+      "title": "Stefaniia Chaban",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Stefaniia_Chaban.mp3",
+          "entryId": "audio-biography-i55-stefaniia-illivna-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i47-vasyl-mykolaiovych-kernytskyi",
+      "path": "assets/audio/family/i47-vasyl-mykolaiovych-kernytskyi.mp3",
+      "sha256": "d95e590e12331b7eacd9790d7e7b62e2f8555580da77b25d341a069c3a3bc0d0",
+      "mimeType": "audio/mpeg",
+      "title": "Василь Миколайович Керницький",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Василь Миколайович Керницький.mp3",
+          "entryId": "audio-biography-i47-vasyl-mykolaiovych-kernytskyi"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i48-mariia-mykolaivna-kernytska",
+      "path": "assets/audio/family/i48-mariia-mykolaivna-kernytska.mp3",
+      "sha256": "0a790621d88ed6431d2de3de85b64f62710daa8b5b4ff20bb47c922ba670cb7b",
+      "mimeType": "audio/mpeg",
+      "title": "Марія Миколаївна Керницька",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Марія Миколаївна Керницька.mp3",
+          "entryId": "audio-biography-i48-mariia-mykolaivna-kernytska"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i52-bohdan-ivanovych-chaban",
+      "path": "assets/audio/family/i52-bohdan-ivanovych-chaban.mp3",
+      "sha256": "5fc8c8f918bf7e9b4e8e9c3da46b4330c49ed51c30170ce7170b85c8c8e6eef0",
+      "mimeType": "audio/mpeg",
+      "title": "Богдан Іванович Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Богдан Іванович Чабан.mp3",
+          "entryId": "audio-biography-i52-bohdan-ivanovych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i49-petro-mykolaiovych-kernytskyi",
+      "path": "assets/audio/family/i49-petro-mykolaiovych-kernytskyi.mp3",
+      "sha256": "7aefe0865c089ed98b8f2e0e5edb4707fba26999f90f1c9a012089880231b2d3",
+      "mimeType": "audio/mpeg",
+      "title": "Петро Миколайович Керницький",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Петро Миколайович Керницький.mp3",
+          "entryId": "audio-biography-i49-petro-mykolaiovych-kernytskyi"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i103-yaroslav-ivanovych-chaban",
+      "path": "assets/audio/family/i103-yaroslav-ivanovych-chaban.mp3",
+      "sha256": "f5c3dbae2b96f2c2a407026f52e4c45e3f696b2e9427b9a4625726a4a46b8175",
+      "mimeType": "audio/mpeg",
+      "title": "Yaroslav Chaban",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Yaroslav_Chaban.mp3",
+          "entryId": "audio-biography-i103-yaroslav-ivanovych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i104-mykhailo-ivanovych-chaban",
+      "path": "assets/audio/family/i104-mykhailo-ivanovych-chaban.mp3",
+      "sha256": "a47075be26e8465736c43d0ea4becd31e61f16fe3b392571a5f09bf4858f68c3",
+      "mimeType": "audio/mpeg",
+      "title": "Михайло Іванович Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Михайло Іванович Чабан.mp3",
+          "entryId": "audio-biography-i104-mykhailo-ivanovych-chaban"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i53-semen-ivanovych-chaban",
+      "path": "assets/audio/family/i53-semen-ivanovych-chaban.mp3",
+      "sha256": "0684c4c705dd3333f61caf1e5b519e0db2aa761623058f71065140d182b8baa7",
+      "mimeType": "audio/mpeg",
+      "title": "Семен Іванович Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "C:/Users/kievo/Downloads/Семен Іванович Чабан.mp3",
+          "entryId": "audio-biography-i53-semen-ivanovych-chaban"
         }
       ]
     }
@@ -21669,7 +22159,8 @@
       ],
       "title": "Розповідь про родину Христини (Сидір) і Василя Пихун",
       "mediaIds": [
-        "media-i191-stefaniia-avatar"
+        "media-i191-stefaniia-avatar",
+        "audio-memory-i109-khrystyna-sydir"
       ],
       "provenance": [
         {
@@ -21720,10 +22211,13 @@
     {
       "id": "biography-i34-chaban-ivan",
       "personIds": [
-        "I34"
+        "I34",
+        "I32"
       ],
       "title": "Біографія: Іван Ілліч Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i34-ivan-illivych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21736,6 +22230,7 @@
     {
       "id": "biography-i32-chaban-mariia",
       "personIds": [
+        "I34",
         "I32"
       ],
       "title": "Біографія: Марія Антонівна Чабан",
@@ -21772,7 +22267,9 @@
         "I105"
       ],
       "title": "Біографія: Катерина Іллівна Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i105-kateryna-illivna-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21820,7 +22317,9 @@
         "I108"
       ],
       "title": "Біографія: Василь Антонович Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i108-vasyl-antonovych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21836,7 +22335,9 @@
         "I104"
       ],
       "title": "Біографія: Михайло Іванович Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i104-mykhailo-ivanovych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21852,7 +22353,9 @@
         "I52"
       ],
       "title": "Біографія: Богдан Іванович Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i52-bohdan-ivanovych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21868,7 +22371,9 @@
         "I53"
       ],
       "title": "Біографія: Семен Іванович Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i53-semen-ivanovych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21884,7 +22389,9 @@
         "I30"
       ],
       "title": "Біографія: Микола Йосипович Керницький",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i30-mykola-yosypovych-kernytskyi"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21900,7 +22407,9 @@
         "I31"
       ],
       "title": "Біографія: Катерина Федорівна Керницька (Сидір)",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i31-kateryna-fedorivna-sydir"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21934,7 +22443,9 @@
         "I47"
       ],
       "title": "Біографія: Василь Миколайович Керницький",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i47-vasyl-mykolaiovych-kernytskyi"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21950,7 +22461,9 @@
         "I49"
       ],
       "title": "Біографія: Петро Миколайович Керницький",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i49-petro-mykolaiovych-kernytskyi"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21966,7 +22479,9 @@
         "I48"
       ],
       "title": "Біографія: Марія Миколаївна Керницька",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i48-mariia-mykolaivna-kernytska"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21982,7 +22497,9 @@
         "I41"
       ],
       "title": "Біографія: Ілля Степанович Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i41-illia-stepanovych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21998,7 +22515,9 @@
         "I43"
       ],
       "title": "Біографія: Марія Іванівна Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i43-mariia-ivanivna-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -22014,7 +22533,9 @@
         "I58"
       ],
       "title": "Біографія: Марія Степанівна Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i58-mariia-stepanivna-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -22031,7 +22552,9 @@
         "I39"
       ],
       "title": "Біографія: Антон Чабан і Кароліна",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-memory-i42-anton-chaban-karolina"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -22047,7 +22570,9 @@
         "I54"
       ],
       "title": "Біографія: Михайло Ілліч Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i54-mykhailo-illivych-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -22063,7 +22588,9 @@
         "I55"
       ],
       "title": "Біографія: Стефанія Іллівна Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i55-stefaniia-illivna-chaban"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -22202,7 +22729,8 @@
       ],
       "title": "Біографія Ярослава Івановича Чабана",
       "mediaIds": [
-        "media-i103-history-photo"
+        "media-i103-history-photo",
+        "audio-biography-i103-yaroslav-ivanovych-chaban"
       ],
       "provenance": [
         {

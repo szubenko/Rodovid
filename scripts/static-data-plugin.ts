@@ -7,6 +7,7 @@ import type { Plugin, ResolvedConfig } from 'vite'
 import { familyDataSchema } from '../src/data/schema.ts'
 import { mediaFiles, readAsset } from './assets.ts'
 import { parseByteRange } from '../cloudflare/byte-range.mjs'
+import { optimizeLargePng } from './optimize-large-png.ts'
 
 const exec = promisify(execFile)
 const converter = fileURLToPath(new URL('./convert-data.ts', import.meta.url))
@@ -52,7 +53,10 @@ export function staticDataPlugin(): Plugin {
     async buildStart() {
       if (config.command !== 'build') return
       for (const [fileName, file] of await prepare(config.root, false)) {
-        this.emitFile({ type: 'asset', fileName, source: file.bytes })
+        // Keep the archival file and its source hash intact; only the deployed photo is recompressed.
+        const bytes = fileName.startsWith('assets/photos/') && file.mimeType === 'image/png' && file.bytes.length > 25 * 1024 * 1024
+          ? optimizeLargePng(file.bytes) : file.bytes
+        this.emitFile({ type: 'asset', fileName, source: bytes })
       }
     },
     async configureServer(server) {

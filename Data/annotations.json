@@ -7529,13 +7529,13 @@
     },
     {
       "id": "four-sisters-1f31587e85de2297e1f1",
-      "path": "assets/photos/Чотири-сестри/four-sisters-1f31587e85de2297e1f1.jpg",
-      "sha256": "1f31587e85de2297e1f1063a6dcd75b6c3eea575853e685ffb6ca533972a2a9a",
+      "path": "assets/photos/Чотири-сестри/four-sisters-b1815a9a69b3a9445547.png",
+      "sha256": "b1815a9a69b3a9445547458fbbe8c5c65606ddc2bccc360a17ae4727405b1462",
       "dimensions": {
         "width": 5184,
         "height": 3456
       },
-      "mimeType": "image/jpeg",
+      "mimeType": "image/png",
       "title": "Чотири сестри — 11 серпня 2012 року",
       "photoCategories": [
         "four-sisters"
@@ -7546,6 +7546,11 @@
           "kind": "supplement",
           "file": "Data/annotations.json",
           "entryId": "four-sisters-1f31587e85de2297e1f1"
+        },
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/simeini-photo/four-sisters-2012-replacement-b1815a9a69b3a944.png",
+          "entryId": "four-sisters-1f31587e85de2297e1f1-replacement-b1815a9a69b3a944"
         }
       ]
     },

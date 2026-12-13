@@ -6831,6 +6831,146 @@
   ],
   "media": [
     {
+      "id": "audio-biography-i5-zubenko-yakov-makarovych",
+      "path": "assets/audio/Zubenko_Yakiv.mp3",
+      "sha256": "29234314303434729efdbfa42add66b568f17172a677c85868a8db3406a78151",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія Якова Макаровича Зубенка",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i5-zubenko-yakov-makarovych"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i4-deikalo-olha-petrivna",
+      "path": "assets/audio/Deikalo_Olga.mp3",
+      "sha256": "e5d22c2c9b15064a787c449cd3bed0950c8f2177d226ebe4778a55ada8e5d06e",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія Ольги Петрівни Дейкало",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i4-deikalo-olha-petrivna"
+        }
+      ]
+    },
+    {
+      "id": "audio-memory-i80-zaprysa-odesa-tram",
+      "path": "assets/audio/Zaprusa.mp3",
+      "sha256": "75f5d17ac5be0388ec85392075e1fdd4bff0fd18aa2f638d27ecf1f5674230b9",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Із історії одеського трамвая — спогади Миколи Заприси",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-memory-i80-zaprysa-odesa-tram"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i6-zaprysar-nataliia-semenova",
+      "path": "assets/audio/Zaprusa-Natalia.mp3",
+      "sha256": "84bf1e24908a09464ccc341c7a5b2abe5a5cfe27c2fd323bd80aa5470d886ddd",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія Наталії Семенової Заприсар",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i6-zaprysar-nataliia-semenova"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i9-zubenko-makarii-ilianov",
+      "path": "assets/audio/Zubenko_Makar.mp3",
+      "sha256": "96652a89f25df17e7677c4917a7bbbc307e93907e954b1dff46f656fa9c8d119",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія Макарія Ільянова Зубенка",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i9-zubenko-makarii-ilianov"
+        }
+      ]
+    },
+    {
+      "id": "audio-family-story-chabany-kernytski-stara-sil-ropa",
+      "path": "assets/audio/Intro_stara_sil.mp3",
+      "sha256": "d08048ea3e1a7e3ee2c7f96a4f25be9a2b58ae5a0cc7c505c3467ffc690b555f",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Рід Чабанів і Керницьких",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-family-story-chabany-kernytski-stara-sil-ropa"
+        }
+      ]
+    },
+    {
+      "id": "audio-memory-nataliia-childhood-stara-sil",
+      "path": "assets/audio/sant_nicolas.mp3",
+      "sha256": "b8868f815efe3e02600462835f8a84fe75a7c3fb53b477c0c644765a62f1c29c",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Спогади бабусі Наталі про дитинство (Стара Сіль)",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-memory-nataliia-childhood-stara-sil"
+        }
+      ]
+    },
+    {
+      "id": "audio-family-story-kernytski-deportation-1947",
+      "path": "assets/audio/operation_zahid.mp3",
+      "sha256": "b11031789ee337f19bce9f519f2fbf879d7d21c15933def65f79f492b8e5c3ac",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Вивезення на Урал, операції «Захід» 1947 року",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-family-story-kernytski-deportation-1947"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i28-kernytskyi-ivan",
+      "path": "assets/audio/Ivan_Kernytskyi.mp3",
+      "sha256": "09f71ac7bd49c9354d88123423c69b3a7c898d635b6e8d05ff5e00d9e4d7673f",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія: Іван Миколайович Керницький",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i28-kernytskyi-ivan"
+        }
+      ]
+    },
+    {
+      "id": "audio-biography-i29-chaban-nataliia",
+      "path": "assets/audio/Natalia_Ivanivna.mp3",
+      "sha256": "e255ea4a3b9d637363e3d7af98b718ba731179d0b5f236fea635e58678013bdb",
+      "mimeType": "audio/mpeg",
+      "title": "Аудіоверсія: Біографія: Наталія Чабан",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "Data/annotations.json",
+          "entryId": "audio-biography-i29-chaban-nataliia"
+        }
+      ]
+    },
+    {
       "id": "audio-chapliivka-zubenko-family",
       "path": "assets/audio/chapliivka.mp3",
       "sha256": "02d8422b6828b15bfb0be50a5c57a0288dad040d95a70ffccb0555c23479b49a",
@@ -21409,7 +21549,9 @@
       "personIds": [],
       "branch": "kernytski",
       "title": "Рід Чабанів і Керницьких",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-family-story-chabany-kernytski-stara-sil-ropa"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21424,7 +21566,9 @@
       "personIds": [],
       "branch": "kernytski",
       "title": "Спогади бабусі Наталі про дитинство (Стара Сіль)",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-memory-nataliia-childhood-stara-sil"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21440,7 +21584,8 @@
       "branch": "kernytski",
       "title": "Вивезення на Урал, операції «Захід» 1947 року",
       "mediaIds": [
-        "kernytski-deportation-image"
+        "kernytski-deportation-image",
+        "audio-family-story-kernytski-deportation-1947"
       ],
       "provenance": [
         {
@@ -21512,7 +21657,9 @@
         "I29"
       ],
       "title": "Біографія: Наталія Чабан",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i29-chaban-nataliia"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21721,7 +21868,9 @@
         "I28"
       ],
       "title": "Біографія: Іван Миколайович Керницький",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i28-kernytskyi-ivan"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21914,7 +22063,9 @@
         "I80"
       ],
       "title": "Із історії одеського трамвая — спогади Миколи Заприси",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-memory-i80-zaprysa-odesa-tram"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21930,7 +22081,9 @@
         "I9"
       ],
       "title": "Біографія Макарія Ільянова Зубенка",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i9-zubenko-makarii-ilianov"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21946,7 +22099,9 @@
         "I6"
       ],
       "title": "Біографія Наталії Семенової Заприсар",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i6-zaprysar-nataliia-semenova"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21962,7 +22117,9 @@
         "I5"
       ],
       "title": "Біографія Якова Макаровича Зубенка",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i5-zubenko-yakov-makarovych"
+      ],
       "provenance": [
         {
           "kind": "supplement",
@@ -21978,7 +22135,9 @@
         "I4"
       ],
       "title": "Біографія Ольги Петрівни Дейкало",
-      "mediaIds": [],
+      "mediaIds": [
+        "audio-biography-i4-deikalo-olha-petrivna"
+      ],
       "provenance": [
         {
           "kind": "supplement",

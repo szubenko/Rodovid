@@ -3,6 +3,7 @@ import { useFamily } from '../navigation/context'
 import { personFullName, personName } from '../data/person-name'
 import { withoutRepeatedMemoryName } from './memory-heading'
 import styles from './Room.module.css'
+import { StoryAudio } from './StoryAudio'
 const MemoryText = lazy(() => import('./MemoryText'))
 
 export function Memories({ personId, headingExtra }: { personId: string; headingExtra?: ReactNode }) {
@@ -10,8 +11,15 @@ export function Memories({ personId, headingExtra }: { personId: string; heading
   const memories = family.memories.filter(memory => memory.personIds.includes(personId))
   if (memories.length === 0) return null
   const displayedPortraitPaths = new Set<string>()
+  const audio = memories.flatMap(memory => memory.mediaIds.flatMap(id => {
+    const item = family.media.find(media => media.id === id && media.mimeType.startsWith('audio/'))
+    return item ? [item] : []
+  }))
   return <section className={`${styles.paper} ${styles.memorySection}`} id="memories" aria-label="Спогади">
-    <h2 className={headingExtra ? styles.memoryHeadingWithPerson : undefined}>{headingExtra ?? 'Спогади'}</h2>
+    {audio.length ? <header className={styles.familyStoryHeading}>
+      <h2 className={headingExtra ? styles.memoryHeadingWithPerson : undefined}>{headingExtra ?? 'Спогади'}</h2>
+      {audio.map(item => <StoryAudio item={item} key={item.id} />)}
+    </header> : <h2 className={headingExtra ? styles.memoryHeadingWithPerson : undefined}>{headingExtra ?? 'Спогади'}</h2>}
     {memories.map(memory => {
         const portraitPersonIds = memory.id === 'biography-i103-chaban-yaroslav-ivanovych' ? [] : memory.personIds
         const imageIds = [...portraitPersonIds.flatMap(id => {

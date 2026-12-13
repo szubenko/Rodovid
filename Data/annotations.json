@@ -334,6 +334,16 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i219",
+      "personId": "I219",
+      "portraitId": "media-i219-danylo-avatar"
+    },
+    {
+      "id": "person-media-i218",
+      "personId": "I218",
+      "portraitId": "media-i218-andrii-avatar"
+    },
+    {
       "id": "person-media-i209",
       "personId": "I209",
       "portraitId": "media-i209-nadiia-avatar"
@@ -6831,6 +6841,44 @@
   ],
   "media": [
     {
+      "id": "media-i219-danylo-avatar",
+      "path": "assets/photos/Аватарки/danylo-pavlenko-i219-avatar.png",
+      "sha256": "4b81ff58868823c0ee8977740bdbbcae0817513a87c3155905bbc5006a75f36b",
+      "dimensions": {
+        "width": 336,
+        "height": 326
+      },
+      "mimeType": "image/png",
+      "title": "Данило Павленко — аватар",
+      "description": "Фотографію надано власником 13.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/danylo-pavlenko-i219/аватар-наданий-власником-2026-12-13.png",
+          "entryId": "owner-i219-avatar-2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "media-i218-andrii-avatar",
+      "path": "assets/photos/Аватарки/andrii-pavlenko-i218-avatar.png",
+      "sha256": "3ed46c7c59362a964c04434d592adfc99d386f0643e0268bbfe21c2148d5fc13",
+      "dimensions": {
+        "width": 310,
+        "height": 342
+      },
+      "mimeType": "image/png",
+      "title": "Андрій Павленко — аватар",
+      "description": "Фотографію надано власником 13.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/andrii-pavlenko-i218/аватар-наданий-власником-2026-12-13.png",
+          "entryId": "owner-i218-avatar-2026-12-13"
+        }
+      ]
+    },
+    {
       "id": "audio-biography-i5-zubenko-yakov-makarovych",
       "path": "assets/audio/Zubenko_Yakiv.mp3",
       "sha256": "29234314303434729efdbfa42add66b568f17172a677c85868a8db3406a78151",
@@ -7289,7 +7337,7 @@
       },
       "mimeType": "image/png",
       "title": "Чотири сестри",
-      "photoDate": "2006",
+      "photoDate": "08 2009",
       "photoCategories": [
         "four-sisters"
       ],

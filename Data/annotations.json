@@ -334,6 +334,16 @@
   ],
   "personMedia": [
     {
+      "id": "person-media-i359",
+      "personId": "I359",
+      "portraitId": "media-i359-volodymyr-avatar"
+    },
+    {
+      "id": "person-media-i217",
+      "personId": "I217",
+      "portraitId": "media-i217-andrii-avatar"
+    },
+    {
       "id": "person-media-i219",
       "personId": "I219",
       "portraitId": "media-i219-danylo-avatar"
@@ -6856,6 +6866,44 @@
   ],
   "media": [
     {
+      "id": "media-i359-volodymyr-avatar",
+      "path": "assets/photos/Аватарки/volodymyr-klymenko-i359-avatar.png",
+      "sha256": "8031b11894884533aec4394570f3fc941a1f72bb201053bcc49a914757eefee7",
+      "dimensions": {
+        "width": 672,
+        "height": 675
+      },
+      "mimeType": "image/png",
+      "title": "Володимир Клименко — аватар",
+      "description": "Фотографію надано власником 14.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/volodymyr-klymenko-i359/аватар-наданий-власником-2026-12-14.png",
+          "entryId": "owner-i359-avatar-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "media-i217-andrii-avatar",
+      "path": "assets/photos/Аватарки/andrii-i217-avatar.png",
+      "sha256": "8cb6101df9384f038a7356f5f64e0cd02ab90e2d80946bd1ac8742b613ad0d15",
+      "dimensions": {
+        "width": 1080,
+        "height": 1198
+      },
+      "mimeType": "image/png",
+      "title": "Андрія Клименко — аватар",
+      "description": "Фотографію надано власником 14.12.2026.",
+      "provenance": [
+        {
+          "kind": "supplement",
+          "file": "E:/RodovidZubenko/People/andrii-i217/аватар-наданий-власником-2026-12-14.png",
+          "entryId": "owner-i217-avatar-2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "contemporary-a06a04f9ff93f0d25e0c",
       "path": "assets/photos/Сучасність/contemporary-a06a04f9ff93f0d25e0c.png",
       "sha256": "a06a04f9ff93f0d25e0cd2bef9687ba68c6a7b0a0e09f0c58e26fd1a9d759a50",
@@ -7420,6 +7468,7 @@
       },
       "mimeType": "image/png",
       "title": "Чотири сестри",
+      "photoDate": "2000",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20856,6 +20905,7 @@
       "mimeType": "image/png",
       "title": "Родинне фото",
       "photoPlace": "Гнідин",
+      "photoDate": "2016",
       "photoCategories": [
         "four-sisters"
       ],
@@ -20892,6 +20942,7 @@
       "sha256": "366fed317eb30e1056b5a13b9c7383f75c9c82380ba2a66107c542b2112a317b",
       "mimeType": "image/png",
       "title": "Родинне фото",
+      "photoDate": "2016",
       "photoCategories": [
         "four-sisters"
       ],
